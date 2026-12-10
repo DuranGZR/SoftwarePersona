@@ -1,0 +1,144 @@
+WEDO — MOBİL UYGULAMA GÖRSEL REFERANS ARAŞTIRMASI
+10 Aralık 2026
+
+Kapsam: 10 farklı uygulamadan 14 görsel. Görseller tarayıcıda açılarak incelendi.
+Post, hareketli reklam karesi, açıkhava afişi ve marka varlığı türleri ayrı belirtildi.
+Bu çalışma ek rakip analizi veya reklam performans araştırması değildir.
+Amaç: Kullanıcının reddettiği tekdüze fotoğraf–ekran şablonunun yerine farklı tasarım yönleri bulmak.
+Ücretli araç veya kredi kullanılmadı. Yeni reklam üretilmedi.
+
+Görsel pano: WEDO_GORSEL_REFERANS_PANOSU.html (görseller internetten yüklenir).
+Pano, kaynak görsellerin yerel kopyalarını içermez.
+
+ÖNCELİKLİ YÖNLER
+1. Paired: Tanıdık bir soru + tek görsel; “O linki kim atmıştı?”
+2. Bumble: Büyük, gerçek ürün ayrıntısı; fotoğraf olmadan da güçlü tanıtım.
+3. Partiful: Planın kendisini etkinlik afişine dönüştürmek; “Pazar planı belli.”
+4. Notion: Dağınık fikirlerin ortak listede birleştiği özgün illüstrasyon.
+Bunlar tasarım değerlendirmesidir; test edilmiş sonuç veya başarı vaadi değildir.
+
+01. Paired — Soru soran sosyal postlar
+Tür: Sosyal medya tasarım serisi
+Gözlem: Aynı seride düz renk üstünde soru, küçük illüstrasyon ve gündelik fotoğraf kullanılıyor. Her post tek konuya odaklanıyor.
+WeDo uyarlaması: “O linki kim atmıştı?” sorusu, tek küçük kaydetme illüstrasyonu ve WeDo imzası. Bu tasarımda ekran göstermemiz gerekmiyor.
+Sınır: Mor paleti, karakterleri veya ilişki danışmanlığı söylemini taşımayalım.
+Değerlendirme: Öncelikli
+Kaynak: https://www.jacquilee.com/case-studies/paired-rebrand
+Doğrudan görsel: https://images.squarespace-cdn.com/content/v1/53987a62e4b0eff32c9e5421/2d4f729e-7e5d-4694-8066-25a4eeb8ca20/76.png?format=1500w
+
+02. Bumble — Büyük başlık + tek ürün özelliği
+Tür: Ürün kampanyası görseli
+Gözlem: Düz sarı zemin, dar ve güçlü başlık, kadrajdan taşan büyük telefon. Ekranda yalnızca tek özelliğin ayrıntısı okunuyor.
+WeDo uyarlaması: Krem zeminde “Fikirler ortak. Planlar belli.” başlığı; büyük bir gerçek liste ekranı ve öne çıkarılan plan kartı. Fotoğrafı tamamen çıkarabiliriz.
+Sınır: Kaynağın reklam metnini veya renklerini kopyalamayalım. Örnek, kampanyanın performansına ya da bütün söylemine onay değildir.
+Değerlendirme: Öncelikli
+Kaynak: https://brandfetch.com/blog/bumble-new-logo-and-brand
+Doğrudan görsel: https://images.prismic.io/brandfetch/Zoei9x5LeNNTwz0v_bumble.jpg?auto=format%2Ccompress%3Fauto%3Dcompress%2Cformat
+
+03. Partiful — Davetiye, bilet ve etkinlik afişi
+Tür: Marka sistemi / sticker ve afiş çalışmaları; doğrudan post değil
+Gözlem: Bilet biçimleri, tipografi, etiketler ve farklı afiş siluetleri planın kendisini bir görsel nesneye dönüştürüyor.
+WeDo uyarlaması: “Pazar planı belli.” yazan krem–bronz bir piknik afişi. Tarih ve yer örnek senaryo olarak kullanılır; WeDo küçük bir imzayla yer alır.
+Sınır: Neon, holografik efekt ve çok sayıda sticker marka kimliğimize taşınmasın. RSVP gibi WeDo’da doğrulanmamış özellikler eklenmesin.
+Değerlendirme: Öncelikli
+Kaynak: https://aither.co/projects/partiful
+Doğrudan görsel: https://assets.aither.co/Section%209-3_10%3A21%3A2024.jpg
+
+04. Notion — Ekranı değil fikri görselleştirmek
+Tür: Think it. Make it. kampanyası / açıkhava afişi
+Gözlem: Büyük bir insan profili ve zihni temsil eden simgeler var. Kısa mesaj, ekran göstermeden ürünün fikirle ilişkisini anlatıyor.
+WeDo uyarlaması: Dağınık kahve, piknik ve bowling fikirlerinin iki kişinin ortak listesinde birleştiği özgün bir illüstrasyon. Başlık: “Aklınızdakiler aynı yerde.”
+Sınır: Notion’ın çizgi karakterlerini, kompozisyonunu ve sloganını birebir kullanmayalım.
+Değerlendirme: Öncelikli
+Kaynak: https://buck.co/work/notion-think-it-make-it
+Doğrudan görsel: https://cdn.sanity.io/images/uk7b627p/production/eb61a4b5229ecce43de7fb198e85d178357e2ebc-2736x2800.png?auto=format&q=95&w=600
+
+05. Headspace — Tek duygu, tek illüstrasyon
+Tür: Paid social portfolyosundaki reklam
+Gözlem: Karakter grubu, kısa başlık ve bol boşlukla birlikte olma duygusu kuruluyor. Ürün ekranı yok.
+WeDo uyarlaması: Birbirini tamamlayan iki özgün ayraç figürü veya iki kişinin ortak planı etrafında sade bir çizim; tek cümlelik mesaj.
+Sınır: Karakterleri ve kullanıcı sayısını taşımayalım; WeDo için sahte sosyal kanıt üretmeyelim.
+Değerlendirme: Güçlü alternatif
+Kaynak: https://myamccann.com/headspace-ads
+Doğrudan görsel: https://images.squarespace-cdn.com/content/v1/5d40cb87ca99980001effd03/1568231946027-TY6QF7QJT8UBGMBLKYNF/better_together_updatedUA_Meditate_Time_1080x1080_static%402x.png
+
+06. Headspace — Tek sistem, farklı ritimler
+Tür: Sosyal reklam serisi
+Gözlem: Üç reklam aynı şekil ve yazı dilini koruyor; metin, renk ve yerleşim değişiyor. Aynı şablonun kopyaları gibi görünmüyor.
+WeDo uyarlaması: Üç gönderide tek marka sistemi: bir soru afişi, bir ürün ayrıntısı, bir hafta sonu illüstrasyonu. Üçünü kahve fotoğrafıyla tekrarlamayalım.
+Sınır: Kaynak reklamdaki sağlık ve sayısal fayda iddiaları WeDo’ya uyarlanamaz.
+Değerlendirme: Seri kurmak için güçlü
+Kaynak: https://corbett.me/headspace
+Doğrudan görsel: https://images.squarespace-cdn.com/content/v1/5c645a993560c32a372ca77e/1605502469877-48OBASQP8NHRJ35B6C5Y/image-asset.jpeg
+
+07. Calm — Tanıdık bir anla başlayan tipografi
+Tür: Tasarımcı portfolyosunda sosyal tasarım; yayın durumu ayrıca doğrulanmadı
+Gözlem: Gündelik bir sıkıntı zarif tipografiyle anlatılıyor. Süsleme arka planda; mesaj postun ana konusu.
+WeDo uyarlaması: “Grupta herkes bir yer önerdiğinde…” gibi tanıdık bir an; devamında tek bir ortak liste görseli. Daha sakin ve editoryal bir yön.
+Sınır: İnce yazıyı telefon boyutunda kaybetmeyelim. Bu örneği doğrulanmış canlı reklam diye sunmayalım.
+Değerlendirme: Alternatif
+Kaynak: https://www.nicolebutela.com/design-work/calm-holiday-social
+Doğrudan görsel: https://images.squarespace-cdn.com/content/v1/66915bb74c94d40e3fbfe930/2d8f6750-3d87-4538-8b1e-d0e26548bdc0/Screenshot%2B2024-07-23%2Bat%2B1.53.42%E2%80%AFPM.jpg
+
+08. Calm — Soyut görsel + kısa mesaj
+Tür: Sponsored reklamlardan kareler; sabit post olarak doğrulanmadı
+Gözlem: Siyah alan, altın renkli akışkan ve tek cümle; ürün arayüzüne ihtiyaç duymadan dikkat alan bir görsel kuruluyor.
+WeDo uyarlaması: Ayrı fikir parçalarının tek bir ayraç formunda toplanması. Kısa animasyon için daha uygun; bugünkü ilk post için öncelikli değil.
+Sınır: Anlaşılması zor soyut bir görüntünün ürün anlatımının önüne geçmesine izin vermeyelim.
+Değerlendirme: Video için alternatif
+Kaynak: https://maryna-voloshchenko.medium.com/calm-user-acquisition-strategy-faf133ccf2b4
+Doğrudan görsel: https://miro.medium.com/v2/resize%3Afit%3A1400/1%2A5v8up4UBVZEF2mu7KOSneg.png
+
+09. Cupla — Telefon çevresinde ortak hayat kolajı
+Tür: Resmî site tanıtım görseli; sosyal post değil
+Gözlem: Fotoğraflar cihazın dışına taşıyor; insan ilişkisi ve uygulama aynı kompozisyonda bağlanıyor.
+WeDo uyarlaması: Birlikte yapılacak üç fikrin fotoğraf kartları, ortada gerçek WeDo ortak listesi. Sabit iki sütun yerine katmanlı bir kompozisyon.
+Sınır: Rakibin yerleşimini aynen kopyalamayalım. Yapay çift fotoğrafları gerçek kullanıcı gibi sunulmasın.
+Değerlendirme: Ürün tanıtımı için alternatif
+Kaynak: https://cupla.app/
+Doğrudan görsel: https://cdn.fastpixel.io/fp/ret_img%2Bv_1f43%2Bw_728%2Bh_1050%2Bq_lossy%2Bto_webp/cupla.app%2Fwp-content%2Fuploads%2F2024%2F02%2Fcupla-hero-image.png
+
+10. Airbnb — Çok belirli bir ihtiyaca göre liste
+Tür: Ajansın TikTok çalışmasından kare
+Gözlem: Mekân fotoğrafının üstüne belirli bir insan ihtiyacını anlatan liste başlığı yerleştirilmiş. Ürün ekranı yerine içerik seçkisi öne çıkıyor.
+WeDo uyarlaması: “Bu hafta sonu birlikte yapabileceğiniz 3 şey.” Piknik, bowling ve evde pizza akşamını üç parçalı içerik seçkisiyle anlatabiliriz.
+Sınır: Gerçek mekân tavsiyesi veriyorsak bilgiyi doğrulamalıyız. Hayalî mekânı gerçek işletme gibi göstermeyelim.
+Değerlendirme: Arkadaş senaryosu için güçlü
+Kaynak: https://www.rosewoodcreative.com/work/airbnb
+Doğrudan görsel: https://image.mux.com/ob9Ro6zdyzT7Gb61HoB7QZ7mNqSVYY00IUDh01U02vIqFs/thumbnail.jpg?time=3.892151
+
+11. Tinder — Hikâyenin içine giren tipografi
+Tür: Resmî It Starts With A Swipe kampanya afişi
+Gözlem: Yazı, sahnenin bir parçası gibi yerleştirilmiş; bir özellik listesi yerine birlikte yaşanacak an gösteriliyor.
+WeDo uyarlaması: Bowling sahnesinin skor ekranı ya da piknikteki küçük bir kart, başlık için doğal yüzey olabilir. Fotoğraf ile metin gerçekten bütünleşir.
+Sınır: Neon yoğunluğunu ve flört uygulaması çağrışımını WeDo’ya taşımayalım.
+Değerlendirme: Sahne üretimi için alternatif
+Kaynak: https://au.tinderpressroom.com/itstartswithaswipe1
+Doğrudan görsel: https://filecache.mediaroom.com/mr5mr_tinder_au/179480/Feel%20Alive%20ISWAS__thumbnail_2.png
+
+12. Monzo — Marka rengini fotoğraf dünyasına taşımak
+Tür: Resmî site kampanya görseli
+Gözlem: Mercan rengi yalnızca zeminde değil; kıyafet, ışık ve sahnenin bütününde kullanılıyor. Fotoğraf ile marka aynı dünyaya ait.
+WeDo uyarlaması: Krem masa örtüsü, bronz termos ve doğal ışıkla WeDo’ya ait bir piknik sahnesi. Rastgele stok fotoğraf üstüne logo eklemekten daha bütünlüklü.
+Sınır: Kaynağın yan yana yerleşimi kullanıcı tarafından reddedilen ilk seriye benziyor; sadece renk ve sahne yönetimini referans alalım.
+Değerlendirme: Renk yönetimi için referans
+Kaynak: https://monzo.com/pots
+Doğrudan görsel: https://images.ctfassets.net/ro61k101ee59/1GelvUDgtDpNjHIEqFPpC4/06941bb1f1830c4d76eb560f4699d11b/Open_Graph_monzo.com.jpg
+
+13. Paired — Tutarlı insan illüstrasyonları
+Tür: Marka illüstrasyon sistemi; doğrudan post değil
+Gözlem: Farklı çiftlerin çizimleri tek bir karakter ve renk sistemi içinde tutarlı. Seri üretimde ortak bir anlatım dili kuruluyor.
+WeDo uyarlaması: Aynı çizgi üslubuyla bir çift ve bir arkadaş grubunu kahve, piknik ve bowling senaryolarında kullanabiliriz.
+Sınır: Karakterleri kopyalamayalım. Her görselde farklı bir AI çizim üslubuna kaymayalım.
+Değerlendirme: İllüstrasyon serisi için güçlü
+Kaynak: https://www.jacquilee.com/case-studies/paired-rebrand
+Doğrudan görsel: https://images.squarespace-cdn.com/content/v1/53987a62e4b0eff32c9e5421/0388aa72-686d-4fe4-955b-f723d4681182/75.png?format=1500w
+
+14. Partiful — Dramatik ürün lansmanı
+Tür: Resmî After Party tanıtım görseli
+Gözlem: İki eğik telefon, büyük merkez başlığı ve karanlık sahne lansman hissi veriyor. Kartlar düz bir rapor gibi sunulmuyor.
+WeDo uyarlaması: İleride tasarım güncellemesi duyurusunda iki gerçek WeDo ekranıyla daha güçlü bir ürün kompozisyonu kurulabilir.
+Sınır: Özet istatistikleri, kullanıcı sayıları veya WeDo’da olmayan yıl sonu özelliği eklenmesin. Mor parıltıyı taklit etmeyelim.
+Değerlendirme: Güncelleme duyurusu için alternatif
+Kaynak: https://partiful.com/blog/post/your-year-in-parties-the-partiful-2025-after-party-recap
+Doğrudan görsel: https://framerusercontent.com/images/w05pkVG0R8S92F2i4LaTg2MVKg.jpg

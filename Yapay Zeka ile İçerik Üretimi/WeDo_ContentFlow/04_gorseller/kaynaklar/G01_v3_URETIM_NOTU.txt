@@ -1,0 +1,22 @@
+G01 v3 — TASARIM İYİLEŞTİRMESİ
+Araç: Yerleşik Imagegen, v2 kompozisyonu ve özgün logo/ekran referansları.
+Başlık üç satıra ayrıldı; logo küçültüldü; krem alan ile fotoğraf geçişi
+temizlendi. Kart yalnızca tarih, başlık ve plan durumuna odaklandı.
+Uygulamanın alt eylem satırı reklam kompozisyonuna alınmadı.
+Bu kart kaynak arayüze dayalı AI kompozisyonudur; değişmemiş ekran değildir.
+Kişi, tarih ve fotoğraf temsilidir. Yeni ürün özelliği eklenmedi.
+Türkçe başlık, kart etiketleri, logo ve yerleşim görsel olarak incelendi.
+Dosya yeni sürüm olarak saklandı; kullanıcı kabulü bekleniyor.
+Diğer iki tasarımda ve yayın durumunda değişiklik yapılmadı.
+
+İSTEM
++Use case: ads-marketing / compositing refinement.
+Image 1 is the EDIT TARGET, the current WeDo coffee advertisement. Image 2 is the exact supporting brand logo. Image 3 is the supporting actual scenario screenshot, the authority for the plan UI. Refine the existing ad into a professionally art-directed final-quality campaign image, preserving its concept, coffee scene, brand and exact Turkish message. Portrait 4:5, ideally 1080x1350.
+
+Specific refinements:
+1. Establish a precise 80–90 px safe margin shared by logo, headline and product card. Smaller WeDo logo at upper left, approximately 190 px wide on a 1080 px canvas, with generous clear space. Preserve the exact original logo proportions and symbol.
+2. The existing headline is too crowded and extremely heavy. Replace that typesetting with refined bold modern sans-serif, slightly less weight, naturally spaced letters, no horizontal compression. Use three carefully balanced lines EXACTLY: "O kahve fikri" / "bir plana" / "dönüşsün." First line near-black, next two deep muted bronze around #806348. Approximately 86–92 px type on 1080-wide canvas. Maintain generous interline spacing and clear separation from the photograph. All text left aligned. Let empty space at right breathe. Cream background #F6F4F0. No artificial vignette or blurry fade around the headline.
+3. Keep the atmospheric seaside coffee photo as one full-width scene below the headline, but make the light more natural, slightly less orange, less contrasty and less oversaturated. Preserve two coffee cups, sea and cafe context. The boundary between cream typography area and photo must be deliberate and clean, not a smeared photographic fade.
+4. Place ONE large straight front-facing floating UI excerpt across the lower portion of the photograph, below the cups so both cups stay visible. Show only the TOP SUMMARY PORTION of the screenshot's existing plan card: date box "4" / "ARA", title "Sahil kahvesi", "Cuma · 11:30", green dot and "Planlandı", and the actual edit icon. This is a CROPPED EXCERPT of the supplied card. EXCLUDE the entire lower action row with "Takvime ekle", "İptal et", "Tamamlandı": those controls distract from the campaign. Do not replace with new controls or invent new UI. Preserve the existing native rounded date tile, white card, exact labels and product typography. Use a restrained soft short shadow, not a giant dark floating shadow. Card width approximately 900 px, height about 210 px, generous internal padding, corners ~34 px. Render the summary clearly and accurately. No extra headings.
+5. Finish with a clean cream footer, exact line "Birlikte kaydet, birlikte planla." in medium-weight sans-serif around 33 px, centered with ample space above and below. Not bold billboard typography. Keep the card well clear of footer; no overlap or cramped bottom.
+No additional words, footnotes, decorative symbols, badges, borders around the photograph, phone mockup or second screenshot. Do not make a document or a two-column layout. The final must look like a carefully spaced premium editorial mobile app campaign. Text and logo must be crisp; retain Turkish characters exactly.

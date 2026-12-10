@@ -1,0 +1,121 @@
+WEDO — VİDEO REFERANSLARI VE TASARIM KARARLARI
+10 Aralık 2026
+
+KAPSAM VE İNCELEME YÖNTEMİ
+Beş dış reklam referansı ve WeDo'nun mevcut v7 kullanım videosu incelendi.
+Dış videolar tarayıcı oynatıcısında açıldı; seçili başlangıç, orta bölüm ve
+sonlara yakın kareler karşılaştırıldı. Tam kesintisiz izleme, tam transkript
+ve kaynak ses/müzik incelemesi yapılmış sayılmıyor. Bu çalışma görsel anlatım,
+kadraj ve ürün sunumu üzerinedir; ses önerileri WeDo için tasarım kararıdır.
+Kaynak video/ses indirilmedi, reklamlardan parça alınmadı. Performans testi yok.
+Oynatıcı önündeki ayrı reklamlar kaynak film sanılmadı. Pinterest'in asıl
+filmi 30 sn; önündeki 15 sn üçüncü taraf reklam analize alınmadı.
+Vimeo doğrudan doğrulama istedi; aşılmadı. Notion filmi yapımcı BUCK'ın
+resmî portfolyo oynatıcısında incelendi.
+
+01 — HEADSPACE / THE EVERYDAY APP FOR WALKING IT OFF
+Kaynak: https://www.youtube.com/watch?v=oHyxQjg9KJ8
+Yayıncı: Headspace. Oynatıcı süresi yaklaşık 15 sn.
+Gözlenen kareler: Başlangıç; yaklaşık 7,5 sn; yaklaşık 12 sn.
+Gözlem: Evde gündelik bir durumla başlıyor. Orta bölümde insan ve yaşadığı
+durum önde; 12 sn civarında sahne üstüne kısa ürün mesajı geliyor.
+İşlev: Önce tanıdık bir an, ardından ürünün o ana verdiği karşılık.
+WeDo karşılığı: Açılışta “O linki kim atmıştı?”; ilk üç saniyede ihtiyacı
+gösterip dördüncü saniyeden itibaren kaydetme akışına geçmek.
+Alınmayacak: Sağlık iddiaları, orange dot ve karakter dünyası, özgün müzik.
+Öncelik: Açılış ve kısa anlatı için yüksek.
+
+02 — BUMBLE / SHOW THEM WHAT YOU'RE INTO WITH INTEREST BADGES
+Video: https://www.youtube.com/watch?v=V936HHUhItU
+Yapım bağlamı: https://www.mirachelala.com/bumble-mktg-campaign
+Yayıncı: Bumble. Oynatıcı süresi yaklaşık 30 sn.
+Gözlenen kareler: Yaklaşık 5 sn'de telefon/ilgi rozeti; 15 sn'de koşan kişi.
+Tasarımcının açıklaması da rozet seçiminin büyütülüp ekrandan çıkarıldığını,
+iki kişinin ortak ilgi üzerinden paralel anlatıldığını doğruluyor.
+İşlev: Küçük bir arayüz kontrolü, hikâyenin görsel eylemine dönüşüyor.
+WeDo karşılığı: Kaydedilen tek fikir kartı ortak listeye yerleşsin; aynı
+kartın tarih alanı ve plan özeti bir sonraki sahnenin odağı olsun.
+Alınmayacak: Eşleşme, ilgi rozetleri ve otomatik öneri işlevleri; WeDo'da
+olmayan kontrol veya etkileşim gösterilmeyecek.
+Öncelik: Ürün ayrıntısına yaklaşma ve geçiş mantığı için yüksek.
+
+03 — NOTION / THINK IT. MAKE IT. / BUCK
+Kaynak: https://buck.co/work/notion-think-it-make-it
+Film bağlantısı: https://vimeo.com/936270052 (doğrudan erişim doğrulama istedi).
+BUCK sayfasındaki animasyon oynatıcısında yaklaşık 30 sn görüldü.
+Gözlem: Siyah çizgi insan figürleri, kâğıt/dosya/işaret gibi fikir nesneleri
+ve büyük geometrik biçimler aynı çizim dünyasında birleşiyor. İncelenen
+orta karelerde çevre ve nesneler dönüşerek yeni bir sahne kuruyor.
+İşlev: Ürünü, çok sayıda küçük ekran yazısıyla anlatmak yerine fikri hareketle
+somutlaştırmak. Yapımcının metni de kavramsal illüstrasyon yönünü açıklıyor.
+WeDo karşılığı: Onaylanan G01'deki fikir kâğıtlarından birini ayırıp ortak
+liste sahnesine taşımak. Kâğıt, liste ve plan kartı arasında şekil eşleme.
+Alınmayacak: Notion karakterleri, çizim dili ve sloganı aynen kullanılmaz.
+Öncelik: İllüstrasyonlu açılışın hareketlendirilmesi için yüksek.
+
+04 — PINTEREST / SPACE TO DREAM / IT'S POSSIBLE
+Kaynak: https://www.youtube.com/watch?v=LUYUcbNSdYU
+Yayıncı: Pinterest. Asıl videonun oynatıcı süresi yaklaşık 30 sn.
+Gözlenen kareler: Başlangıçta Pinterest simgesi ve arama alanı; 15 sn
+civarında uzay sahnesi; 24 sn'de yiyecek; 27 sn'de insan ve sahne yakın planı.
+İşlev: Üründeki küçük bir fikir/arama, hayal edilen bir deneyime dönüşüyor.
+WeDo karşılığı: Piknik fikri kartından kısa bir piknik afişi/sonuç sahnesine
+geçmek. Dijital fikir ile birlikte yapılacak şey arasında görsel bağ kurmak.
+Alınmayacak: Uzay seti, yoğun VFX ve orijinal karakter/sahne; 18 saniyelik
+WeDo videosunda bunlar ürün akışını gereksiz yere uzatır.
+Öncelik: Fikirden yaşanacak ana geçiş için destekleyici.
+
+05 — DUOLINGO / DO YOUR LESSON, NO BUTS.
+Video: https://www.youtube.com/watch?v=QPjgXWm7F6c
+Yapım açıklaması: https://blog.duolingo.com/super-bowl-commercial-2024/
+Yayıncı: Duolingo. Oynatıcı süresi yaklaşık 5 sn.
+Gözlem: Beyaz zemin üstünde tek baskın maskot; çok az görsel öğe ve tek
+görsel espri. Açılış ve yaklaşık 2,5 sn karesi incelendi. Kapanıştaki
+tam metin veya ses bu incelemede birebir alıntılanmıyor.
+İşlev: Çok kısa sürede tek fikre odaklanmak. Beş saniyelik süre resmî
+yapım açıklamasıyla da doğrulanıyor.
+WeDo karşılığı: İlk üç saniyede tek soru. Bir sahnede aynı anda birden
+fazla başlık, uzun paragraf veya özellik listesi göstermemek.
+Alınmayacak: Maskot, espri ve kışkırtıcı ton; WeDo'nun sıcak/sade dili korunur.
+Öncelik: Mesaj sayısını sınırlamak için yardımcı.
+
+06 — MEVCUT WEDO TIKTOK KULLANIM KURGUSU v7
+Yerel dosya: C:/Users/duran/Desktop/WeDo/output/tiktok-kullanim/WeDo-TikTok-Edit-v7-Son-Kurgu.mp4
+İncelenen kanıt: Aynı klasördeki v7-kurgu-kontrol.jpg ve v7-validation.json.
+Kayıtlı teknik süre 21,9 sn; çözünürlük 828×1792. Bu aşamada MP4 baştan sona
+yeniden oynatılmadı; kurgu kontrol görseli incelendi.
+Gözlem: Paylaş menüsü, WeDo seçimi, liste seçimi, not, kaydetme ve başarı
+adımları var. Kontaktsızlaştırılmış paylaşım satırı kontrol görselinde görülüyor.
+Çıkarım: WeDo'nun doğrulanmış kaydetme akışı için yararlı bir iç referans.
+Karar: Yeni zorunlu video olarak doğrudan kullanılmayacak; 20 sn sınırını
+aşıyor ve yeni serinin temsili senaryosundan farklı içerikler içeriyor.
+Üçüncü taraf TikTok içeriği veya eski film sesi yeni videoya taşınmayacak.
+
+WEDO İÇİN SEÇİLEN BİRLEŞİM
+Headspace: gündelik ihtiyaçla açılış.
+Notion: fikir kâğıdından içerik kartına görsel dönüşüm.
+Bumble: ürün kartına yaklaşma ve tek eylemi anlaşılır gösterme.
+Pinterest: seçilen fikrin birlikte yapılacak plana dönüşmesi.
+Duolingo: bir sahne / bir ana mesaj disiplini.
+
+GÖRSEL VE HAREKET KURALLARI
+Krem #F6F4F0, bronz #9E7F60, koyu metin ve özgün WeDo logosu.
+18 saniyede tek örnek: ortak listeye kaydedilen piknik fikrinin planlanması.
+Onaylanan illüstrasyon ve afiş dili korunur; üç JPG'nin sırayla gösterildiği
+bir slayt gösterisi yapılmaz. Metinler ve UI ayrı katmanlarda net tutulur.
+AI üretimi bir video modeline Türkçe UI yazılarını yeniden çizdirme.
+Ana hareket: tek kartın kayması, yerleşmesi ve tarihli plan olarak görünmesi.
+Kamera: sınırlı yaklaşma; okunmayı bozacak dönme, sarsıntı ve sert zoom yok.
+Ekran başlığı en fazla iki kısa satır; ürün kartı en az 3 sn okunabilir.
+Son 3 sn: logo, slogan ve tek CTA. Gerçek düğme tıklaması izlenimi yaratma.
+Kaynak reklamların video, ses, müzik ve karakterleri kullanılmayacak.
+
+SES TASARIMI KARARI (KAYNAK FİLMLERİN SES ANALİZİ DEĞİLDİR)
+Türkçe, sıcak, doğal TTS; hazırlanan taslak 27 kelime, aralarda görsel okuma payı.
+İzinsiz ses klonlama yok. Kullanım hakkı ve maliyet üretimden önce kontrol edilir.
+Kaydetme ve plan geçişinde çok hafif özgün tık/kâğıt sesi düşünülebilir.
+Lisansı belirsiz müzik eklenmez. Müzik zorunlu değildir; konuşma önde tutulur.
+
+DURUM
+Referans araştırması ve kurgu taslağı hazır. Nihai MP4 veya TTS bu dosyayla
+tamamlanmış sayılmaz. Üretim, oynatma ve dinleme kontrolleri sıradaki iştir.

@@ -1,0 +1,80 @@
+WEDO — LEONARDO İLE YENİ TASARIM SERİSİ v2
+10 Aralık 2026
+
+Üç ayrı tasarım fikri için ayrı profesyonel istemler girildi. Önceki kahve
+afişi referans olarak kullanılmadı. Araştırmadan yalnızca genel anlatım
+yaklaşımları alındı; başka markaların görselleri Leonardo'ya yüklenmedi.
+
+Araç: Leonardo.Ai web uygulaması / Free.
+Model: Auto Image seçiminden sonra çıktı kayıtlarında Seedream 5.0 Flash.
+Ayar: Style None; Instagram 4:5 seçimi; her çağrıda bir görsel.
+İndirilen kaynak ölçüsü: 1024×1320 JPG. Bunlar 1080×1350 PNG değildir.
+İçerik sonradan yerel görüntü düzenleme araçlarıyla değiştirilmedi.
+Private Mode açık görüldü; Make Public işlemi yapılmadı.
+Başlangıç ücretsiz bakiye 130; bitiş 30. Beş üretim × 20 = 100 token.
+Ücretli teklif Maybe later ile kapatıldı; ödeme, abonelik veya kredi alımı yok.
+
+G01 — LINK FİKRİ / Instagram / SM01
+Dosya: G01_Link_Fikri.jpg
+Yaklaşım: Paired ve Headspace araştırmalarındaki kısa soru + özgün illüstrasyon.
+Referans: Sadece mevcut WeDo logosu.
+RTF rol: Türkçe mobil uygulama kampanyası için kıdemli sanat yönetmeni.
+RTF görev: Mesajlarda kaybolan ortak fikir ihtiyacını iki kişi, kâğıt fikir
+parçaları ve ortak ayraç metaforuyla göster; uygulama arayüzü uydurma.
+RTF format: Krem/bronz/ink siyah; büyük iki satır soru; alt bölümde özgün
+editoryal insan illüstrasyonu; tek marka cümlesi; ek rozet/istatistik yok.
+İstemdeki tam başlık: "O linki" / "kim atmıştı?"
+İstemdeki tam alt metin: "Birlikte kaydet, birlikte planla."
+Üretim:
+https://app.leonardo.ai/generation/image/create-original-finished-turkish-instagram-a574ad83-6c5e-433f-9430-bc1a2e0deb65
+
+G02 — PİKNİK AFİŞİ / Instagram / SM02
+Dosya: G02_Piknik_Afisi.jpg
+Yaklaşım: Partiful araştırmasındaki etkinlik afişi / davetiye anlatımı.
+Referans: İlk üretimde mevcut WeDo logosu; düzeltmede üretilen afiş.
+RTF görev: Örnek bir arkadaş planını, bronz davetiye ve krem piknik
+nesneleriyle premium bir stüdyo afişi olarak göster. Uygulama ekranı değil.
+RTF format: Büyük iki satır başlık, tek bilet, kısa etkinlik adı ve saat,
+sepet/kupa/örtü; geniş boşluk; tek alt eylem çağrısı.
+İstemdeki başlık: "Pazar planı" / "belli."
+Etkinlik adı ve saati: "PİKNİK", "Pazar · 11:30".
+İlk alt yazı görsel kontrolde şüpheli bulundu; tek düzeltme istendi:
+"REPLACING THE ENTIRE EXISTING FOOTER with exactly Ortak listeni oluştur."
+Son alt yazı: "Ortak listeni oluştur."
+Not: Sepet sapı tarih satırının küçük bir bölümüne denk gelir; saat okunur.
+İlk üretim:
+https://app.leonardo.ai/generation/image/create-original-finished-turkish-social-campaign-466f8ed4-9d48-4a54-9b6d-4d8192b1a2c5
+Seçilen düzeltme:
+https://app.leonardo.ai/generation/image/make-precise-professional-typography-correction-8b153890-c391-41d3-b0ed-5f98c26ea9d4
+
+G03 — ORTAK PLAN / LinkedIn / SM03
+Dosya: G03_Ortak_Plan.jpg
+Yaklaşım: Bumble araştırmasındaki büyük ürün ayrıntısı ve güçlü başlık.
+Referans: ciftler_ana_sayfa_v1.png; düzeltmede ilk ürün tasarımı.
+RTF görev: Ortak kaydetme ve tarihli planı tek büyük ürün ayrıntısıyla anlat.
+RTF format: Krem zemin, bronz ayraç, tek büyük beyaz plan özeti kartı,
+iki satır başlık ve ayrı alt slogan. Yeni uygulama özelliği ekleme.
+İlk üretimde telefonun küçük UI yazıları bozuldu ve alt slogan UI içine girdi.
+İlk üretim nihai seçilmedi. Düzeltme isteminde telefon ve küçük arayüzün
+tamamen kaldırılması, tek okunaklı plan özetine geçilmesi açıkça belirtildi.
+Başlık: "Fikirler ortak." / "Planlar belli."
+Kart etiketleri: "4", "ARA", "Sahil kahvesi", "Cuma · 11:30", "Planlandı".
+Alt slogan: "Birlikte kaydet, birlikte planla."
+İkinci tasarımda düz marka adı WeDo yazısı var; diğer iki tasarımda sembollü
+logo bulunur. Kullanıcı yönü seçtikten sonra logo kullanımını eşitlemek gerekir.
+İlk üretim:
+https://app.leonardo.ai/generation/image/create-original-premium-mobile-app-product-7333e910-9036-4935-ab26-ba6c6a962758
+Seçilen düzeltme:
+https://app.leonardo.ai/generation/image/redesign-product-composition-image1-while-93ecd795-f0c9-44a8-a5eb-9c9018ef3b9b
+
+ORTAK KONTROL VE DURUM
+Üç seçilen çıktı yerel dosyada tam boy açıldı. Başlık, Türkçe karakterler,
+eylem çağrıları ve plan özetindeki ürün etiketleri kontrol edildi.
+AI kompozisyonu olan ürün kartı değişmemiş gerçek ekran görüntüsü değildir.
+Kişiler, etkinlik, saat ve içerikler temsilidir; gerçek kullanıcı deneyimi,
+satılan etkinlik bileti veya gerçekleşmiş plan olarak sunulmaz.
+Görsellerde üretim açıklaması yok; bu notta ve teslim açıklamasında tutulur.
+Kullanıcının tasarım değerlendirmesi bekleniyor. Aşama 6 tamamlandı sayılmadı.
+Son teslimde seçilen görsellerin ortak logo kullanımı, kesin çıktı ölçüsü,
+gönderi başlıkları ve yayın açıklamaları birlikte tamamlanacak.
+Hiçbiri yayımlanmadı. Tarayıcı sekmesi kapatıldı ve açık sekme kalmadığı doğrulandı.

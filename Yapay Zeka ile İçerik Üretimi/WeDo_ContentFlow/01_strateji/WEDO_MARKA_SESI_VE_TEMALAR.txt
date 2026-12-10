@@ -1,0 +1,95 @@
+WeDo marka sesi rehberi ve içerik temaları
+Software Persona, Yapay Zeka ile İçerik Üretimi
+Duran Gezer
+10 Aralık 2026
+
+Onaylı marka söylemleri
+
+Ana mesaj: Birlikte kaydet, birlikte planla.
+Marka vaadi: WeDo, birlikte kaydetmeyi ve plan yapmayı kolaylaştırır.
+Destekleyici söylem: Birlikte yapacaklarınızı planlamanın sade yolu.
+
+Marka sesi
+
+WeDo, birlikte yapılacakları konuşan bir arkadaşın sıcaklığıyla, anlaşılır ve
+özenli bir dille konuşur. Fikrin nasıl kaydedileceğini ve plana nasıl bağlanacağını
+somut bir örnekle anlatır. Kolaylık ve sadelik, bu kullanım akışıyla görünür olur.
+
+Hitap ve yazım
+
+Kullanıcıya "sen" diye hitap edilir: "ortak listene kaydet", "arkadaşlarınla
+paylaş", "gününü belirle". Aynı metinde sen/siz arasında geçiş yapılmaz. Onaylı
+sabit marka söylemleri yukarıdaki biçimleriyle korunur. Ürün adı her zaman
+"WeDo" yazılır. Alan ve liste adları tırnak içinde verilir. Kısa cümleler,
+açık fiiller ve içerik başına tek bir temel eylem çağrısı kullanılır.
+
+Kelime seçimi ve düzeltme örnekleri
+
+Kullan: Birlikte, ortak liste, kaydet, fikir, plan, gününü belirle.
+Kaçın: En iyi, tek, kusursuz, hayatını değiştirir, herkes kullanıyor.
+
+  "İlhamını aksiyona dönüştür." yerine:
+  "Beğendiğin fikri kaydet, gününü birlikte belirle."
+
+  "Birlikte vakit geçirmek artık hiç zor değil!" yerine:
+  "Birlikte yapmak istediklerini ortak listende tut."
+
+  "Rakiplerinden daha kolay." yerine:
+  "WeDo, birlikte kaydetmeyi ve plan yapmayı kolaylaştırır."
+
+Kanala göre anlatım
+
+Instagram: Günlük bir anı kısa cümlelerle anlat. Bir ihtiyaç ve tek CTA seç.
+Örnek: "O kahve fikri mesajlarda kalmasın. Ortak listene kaydet."
+
+LinkedIn: Kullanıcı problemini ve ürünün çözümünü açıkla. Teknik ayrıntıyı
+gerektiğinde kullan; geliştirici deneyimini Duran'ın doğrulanmış bilgisine dayandır.
+Örnek: "WeDo, paylaşılan bağlantıyı ortak liste ve tarihli planla aynı akışta
+buluşturur."
+
+Blog: Adımları örneklerle açıkla; başlığı ve alt başlıkları okuyucunun sorusuna
+göre kur. Doğal anahtar kelime kullan, arama hacmi veya SEO başarısı uydurma.
+Örnek: "Arkadaşlarınla planladığın pikniğe ait bağlantıyı 'Gidilecek Yerler'
+listesinde tutabilir, gününü belirlediğinde aynı içerik için plan oluşturabilirsin."
+
+Video ve TTS: Konuşma diline uygun kısa cümleler kullan. Sesi sıcak, sakin ve
+doğal tut. WeDo'nun telaffuzunu dinleyerek kontrol et; aşırı reklam coşkusundan kaçın.
+Örnek: "Bir yer gördün, birlikte gitmek istedin. WeDo'ya kaydet, gününü birlikte
+belirle."
+
+Dört içerik teması
+
+1. Mesajlarda kaybolan fikirler
+   Amaç: Bağlantıyı yeniden arama ihtiyacını görünür kılmak.
+   Örnek konu: "O kahve yerinin bağlantısı neredeydi?"
+   Kullanım: Instagram giriş mesajı ve blogun problem bölümü.
+   Eylem çağrısı: "Bir sonraki fikrini ortak listene kaydet."
+
+2. Birlikte kaydetme ve düzenleme
+   Amaç: İçeriğin seçilen alana ve listeye nasıl bağlandığını anlatmak.
+   Örnek konu: "Hafta sonu fikirleri aynı listede."
+   Kullanım: Gerçek arayüze dayanan liste görseli ve kısa kullanım açıklaması.
+   Eylem çağrısı: "Arkadaşlarınla ortak listeni oluştur."
+
+3. Fikirden tarihli plana
+   Amaç: Kaydedilen içerik için gün ve saat belirleme faydasını göstermek.
+   Örnek konu: "Sahil kahvesinin günü belli."
+   Kullanım: Yaklaşan plan kartı ve 15–20 saniyelik tanıtım videosu.
+   Eylem çağrısı: "Kaydettiğin fikrin gününü birlikte belirle."
+
+4. Birlikte yapılacaklar
+   Amaç: Aynı akışın çiftler ve arkadaşlar için kullanımını somutlaştırmak.
+   Örnek konu: Elif ve Deniz'in kahve planı; Ece ve Mert'in piknik önerisi.
+   Kullanım: Senaryo görselleri, blog örnekleri ve LinkedIn ürün anlatımı.
+   Eylem çağrısı: "Birlikte yapmak istediğin bir fikri kaydet."
+
+Üretim kontrolü
+
+Her içerik bir hedef kitleye ve ana temaya bağlanır; tek CTA taşır. Kullanıcı
+sayısı, yorum, deneyim ve ürün özelliği uydurulmaz. Örnek kişiler ve düzenlenmiş
+ekranlar temsili olarak belirtilir. AI, içerik üretim aracıdır; WeDo'ya
+doğrulanmamış bir AI ürün özelliği atfedilmez.
+
+Bu dosya rehberin düzenlenebilir metnidir; aynı içeriğin kısa, tek sayfalık
+uygulama özeti WeDo_Marka_Sesi_Rehberi.pdf dosyasında yer alır. Kanal örnekleri
+nihai blog veya üç sosyal medya gönderisinin yerine geçmez.

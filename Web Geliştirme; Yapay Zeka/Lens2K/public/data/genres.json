@@ -1,0 +1,92 @@
+[
+  {
+    "id": 12,
+    "nameEn": "Adventure",
+    "nameTr": "Macera"
+  },
+  {
+    "id": 14,
+    "nameEn": "Fantasy",
+    "nameTr": "Fantastik"
+  },
+  {
+    "id": 16,
+    "nameEn": "Animation",
+    "nameTr": "Animasyon"
+  },
+  {
+    "id": 18,
+    "nameEn": "Drama",
+    "nameTr": "Dram"
+  },
+  {
+    "id": 27,
+    "nameEn": "Horror",
+    "nameTr": "Korku"
+  },
+  {
+    "id": 28,
+    "nameEn": "Action",
+    "nameTr": "Aksiyon"
+  },
+  {
+    "id": 35,
+    "nameEn": "Comedy",
+    "nameTr": "Komedi"
+  },
+  {
+    "id": 36,
+    "nameEn": "History",
+    "nameTr": "Tarih"
+  },
+  {
+    "id": 37,
+    "nameEn": "Western",
+    "nameTr": "Vahşi Batı"
+  },
+  {
+    "id": 53,
+    "nameEn": "Thriller",
+    "nameTr": "Gerilim"
+  },
+  {
+    "id": 80,
+    "nameEn": "Crime",
+    "nameTr": "Suç"
+  },
+  {
+    "id": 99,
+    "nameEn": "Documentary",
+    "nameTr": "Belgesel"
+  },
+  {
+    "id": 878,
+    "nameEn": "Science Fiction",
+    "nameTr": "Bilim-Kurgu"
+  },
+  {
+    "id": 9648,
+    "nameEn": "Mystery",
+    "nameTr": "Gizem"
+  },
+  {
+    "id": 10402,
+    "nameEn": "Music",
+    "nameTr": "Müzik"
+  },
+  {
+    "id": 10749,
+    "nameEn": "Romance",
+    "nameTr": "Romantik"
+  },
+  {
+    "id": 10751,
+    "nameEn": "Family",
+    "nameTr": "Aile"
+  },
+  {
+    "id": 10752,
+    "nameEn": "War",
+    "nameTr": "Savaş"
+  }
+]

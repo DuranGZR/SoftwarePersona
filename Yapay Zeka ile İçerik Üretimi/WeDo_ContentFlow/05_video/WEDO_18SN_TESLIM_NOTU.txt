@@ -1,0 +1,66 @@
+WEDO — 18 SANİYELİK FİNAL VİDEO TESLİMİ
+10 Aralık 2026
+
+V01: WeDo_V01_Final_18sn.mp4
+18,000 saniye · 1080×1920 · 30 fps · H.264 / AAC · dikey 9:16.
+540 kare baştan sona çözümlendi; boş kare ve dosya hatası bulunmadı.
+Ses: -17,8 LUFS bütünleşik seviye; yaklaşık -3,0 dBFS true peak.
+
+S01: WeDo_S01_Turkce_Seslendirme.wav ve .mp3
+Her biri 18 saniyelik zaman çizelgesine yerleştirilmiş Türkçe TTS.
+WAV: 48 kHz, 16 bit, mono. MP3: 128 kbit/s.
+Altyazı: WeDo_18sn_Altyazi.srt (UTF-8).
+Kapak: WeDo_18sn_Kapak.png.
+Kontrol panosu: WeDo_18sn_Final_Kontrol.jpg.
+
+AKIŞ
+00,00–03,20: Kling’de üretilen çift illüstrasyonunun tam kadrajı.
+03,20–07,20: Arkadaşların temsili ortak listesindeki özgün içerik kartı.
+07,20–11,30: Temsili ana sayfadan tarihli Pazar pikniği planı; kart büyütme.
+11,30–14,90: Onaylanan Leonardo piknik afişinden bilet kompozisyonu.
+14,90–18,00: Özgün logo, marka sözü ve App Store çağrısı.
+
+SON SES METNİ — 22 KELİME
+O linki kim atmıştı? Fikirlerini WeDo’da ortak listene kaydet. Gününü ve saatini birlikte belirle. Fikirler ortak planlara dönüşsün. Birlikte kaydet, birlikte planla.
+
+ÜRETİM
+İlk 3,2 saniyede önceki ücretsiz Kling 4.0 denemesi kullanıldı.
+Yeni Kling üretimi yapılmadı; kalan 16 kredi harcanmadı.
+Diğer sahneler mevcut AI görselleri, temsili uygulama ekranları ve yerel
+katman animasyonu ile hazırlandı. Videonun tümü Kling tarafından üretilmedi.
+Özgün kaynaklar ve önceki beş saniyelik deneme korunuyor.
+Kling filigranı kaldırılmadı; girişte kaynak karenin tamamı kullanıldı.
+Son dosya 1080×1920; Kling kaynak videosu 852×1064 çözünürlüğündedir.
+
+TTS: edge-tts üzerinden tr-TR-EmelNeural, +%8 hız, -2 Hz perde.
+Bu bir ses klonlama çalışması değildir. Marka telaffuzu için TTS girdisinde
+“Vidu’da” yazıldı; görünen yazılarda “WeDo’da” korundu.
+Yapay sessizlikler baş/sondan kısaltıldı; konuşma bölümleri ölçülerek
+sahnelere yerleştirildi. Ses dosyasının kalan bölümleri görsel okuma payıdır.
+Arka plandaki çok hafif tonlar yerel olarak sentezlendi; dış müzik,
+başka uygulamaların reklam görüntüsü veya sesi kullanılmadı.
+
+MALİYET
+Bu final üretiminde ödeme, ücretli abonelik veya kredi alımı yapılmadı.
+Yeni ücretli API çağrısı yapılmadı. Toplam yeni ödeme: 0.
+
+KONTROLÜN SINIRI
+Son MP4’ün altı örnek karesi, kartın hareket ettiği ara kare ve metin
+yerleşimi görsel olarak incelendi. Tüm 540 kare teknik olarak çözümlendi.
+Sesin süresi, varlığı ve seviyesi kontrol edildi; bu ortamda ses girdisi
+desteklenmediğinden ses işitilerek değerlendirilmedi. Son dinlemede Türkçe
+akıcılık ve WeDo telaffuzu kullanıcı tarafından kontrol edilmelidir.
+Fiziksel telefon ve gerçek Instagram oynatıcısı üzerinde test yapılmadı.
+TTS servisinin yayın bağlamına ilişkin lisans kontrolü, Aşama 8’de açık kalır.
+Dosyalar oluşturuldu; sosyal medyada yayımlanmadı.
+
+YAYIN AÇIKLAMASI TASLAĞI
+Birlikte yapmak istediğin fikri ortak listene kaydet, gününü birlikte belirle.
+WeDo’yu App Store’da incele:
+https://apps.apple.com/us/app/wedo-save-together/id6823755849
+Görseller ve plan verileri temsili senaryodur; AI desteğiyle hazırlanmıştır.
+
+YENİDEN ÜRETİM
+Kurgu betiği: tmp/asama7/render_final.py
+Teknik kontrol: tmp/asama7/validate_final.py
+Ses zamanları: tmp/asama7/timings.json

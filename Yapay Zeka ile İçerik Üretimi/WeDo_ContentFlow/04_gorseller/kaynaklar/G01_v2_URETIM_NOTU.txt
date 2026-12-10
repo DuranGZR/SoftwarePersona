@@ -1,0 +1,19 @@
+G01 v2 — YENİ TASARIM ADAYI
+Araç: Yerleşik Imagegen, üç yerel görsel referansıyla kompozisyon.
+Kaynaklar: ciftler_ana_sayfa_v1.png, WeDo brand-logo.png ve G01_AI_Fotograf.png.
+Kullanıcının reddettiği yan yana yerleşim yerine bütünleşik fotoğraf,
+büyük plan kartı ve kısa başlık kullanıldı. Diğer iki görsel değiştirilmedi.
+Bu bir önizlemedir; kullanıcı kabulü ve son ölçülendirme henüz yapılmadı.
+Plan kartı kaynak ekrana dayanır; çıktı AI kompozisyonudur, piksel düzeyinde
+değişmemiş bir uygulama ekranı olarak tanımlanmaz. Kişiler, tarih ve fotoğraf
+temsilidir. Üretim açıklaması sanat çalışmasına yazılmadı; proje notunda tutuldu.
+Nihai yayın açıklamasında temsili senaryo olduğu belirtilebilir.
+
+İSTEM
++Use case: ads-marketing / compositing. Create ONE finished premium Turkish Instagram ad for WeDo. Portrait 4:5 composition, ideally 1080x1350. Completely new art direction, not a document or a side-by-side comparison.
+Input 1 is a supporting insert: the WeDo screenshot. Extract and faithfully reproduce ONLY its existing large rounded white "Sahil kahvesi" plan card (date "4 ARA", "Cuma · 11:30", green "Planlandı", existing lower actions "Takvime ekle", "İptal et", "Tamamlandı" and edit icon). This card must remain a recognizable faithful piece of the supplied UI with correct Turkish spelling. Do not invent any other UI. Input 2 is the actual WeDo logo, supporting brand insert. Input 3 is the supporting coffee photo, use it as the cinematic setting.
+
+Art direction: a single cohesive editorial product advertisement. Upper approximately 38 percent is clean warm cream #F6F4F0 with beautifully set massive near-black bold modern sans-serif typography, carefully spaced and left aligned, generous margins. Small actual WeDo logo near upper left, not an oversized masthead. The headline is exactly TWO lines: "O kahve fikri" / "bir plana dönüşsün." Set the second line in deep muted bronze #806348 if suitable. NO other explanatory copy in the upper area.
+Lower approximately 62 percent is one full-width immersive seaside cafe photograph flowing to the bottom edge, with two coffee cups visible, warm natural sunlight, softly out of focus sea. Seam between cream and photograph should look deliberately art-directed and clean, no boxed photo, no grid. The real UI plan card floats prominently across the photograph, lower-middle foreground, nearly full width with generous side margins, straight and front-facing, large legible text, subtle physically plausible shadow. One hero UI card only, no phone frame, no full screenshot thumbnail, no duplicate card. Keep the cups visible behind/above the card. The headline, photo and product card form ONE coherent story.
+Place the exact short brand line "Birlikte kaydet, birlikte planla." discretely but clearly readable at the bottom on a calm cream strip or naturally clear area. No other text. No audience labels, no footnotes, no AI production disclosure on artwork, no "ekran ayrıntısı", no badges, no app store badge, no decorative arrows, no document rules, no buttons outside supplied actual UI.
+Overall: striking product campaign, restrained and sophisticated, tactile warm photographic realism, bold typography and one big clear product moment. Preserve actual WeDo logo identity. All Turkish characters exact.

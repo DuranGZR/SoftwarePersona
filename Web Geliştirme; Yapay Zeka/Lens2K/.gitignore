@@ -1,0 +1,22 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & secrets (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+
+# Python pipeline cache & virtualenvs
+pipeline/__pycache__/
+pipeline/.cache/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS clutter
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,165 @@
+================================================================================
+SOFTWARE PERSONA — WEB GELİŞTİRME & YAPAY ZEKA PROJE YOL HARİTASI
+================================================================================
+Proje Adı   : Lens2K — İnteraktif WebGL2 En İyi 2.000 Film Galaksisi
+Geliştirici : Duran Gezer (durangezer.com)
+Kapsam      : Kişisel kürasyonlu "En İyi 2.000 Film" veri seti üzerinde sıfır
+              backend bağımlılığıyla 60 FPS çalışan küresel balık gözü (fisheye)
+              WebGL2 poster galaksisi, anlık yerel arama ve LocalStorage izleme listesi.
+Veri Kaynağı: TMDB API v3/v4 (yalnızca build/hazırlık aşamasında tek seferlik
+              çevrimdışı kürasyon & WebP atlas üretimi için kullanılır; canlı
+              uygulamada API anahtarı bulunmaz).
+Referans    : Web Geliştirme; Yapay Zeka Proje Yönergesi.2026.pdf
+================================================================================
+
+
+0. TESLİM ŞARTLARI VE KALİTE KAPILARI (YÖNERGE + FORM KONTROL LİSTESİ)
+--------------------------------------------------------------------------------
+Resmi yönerge ve Google Form teslim alanlarına göre zorunlu çıktılar:
+  [1] Canlı Yayın URL     : Vercel / Netlify / GitHub Pages üzerinde %100 statik
+                            ve sorunsuz açılan canlı URL (ör. lens2k.vercel.app).
+  [2] Public GitHub Repo  : Temiz commit geçmişi, `.env` sızıntısı sıfır,
+                            kapsamlı `README.md` (proje açıklaması, kurulum,
+                            kullanılan teknolojiler, yapay zeka asistanının hangi
+                            aşamalarda nasıl kullanıldığı).
+  [3] Ekran Görüntüleri   : En az 1 adet proje ekran görüntüsü — Software Persona
+                            ortak Açık Mod (#FFFFFF) + Deep Cobalt (#1E40AF) R3
+                            görsel vitrin PDF'i ve yüksek çözünürlüklü PNG'ler.
+  [4] Kalite Kapıları     : TypeScript strict sıfır hata (`tsc --noEmit`), Vitest
+                            birim testleri tam geçer, `vite build` uyarısız çıktı,
+                            masaüstü + mobilde 60 FPS görsel doğrulama.
+
+
+1. MİMARİ KARAR: NEDEN AYRI `backend/` YERİNE TEK KÖK + BUILD PIPELINE?
+--------------------------------------------------------------------------------
+* Gereksinim: Kullanıcı dışarıdan sınırsız film aramasın; yalnızca özenle seçilmiş
+  "En İyi 2.000 Film" içinde hızlı, animasyonlu ve kesintisiz gezinsin.
+* Karar: Canlıda ayrı bir `backend/` sunucusu kurmak gereksiz gecikme ve bakım
+  maliyeti yaratır. Bunun yerine iki kesin katmanlı **tek depo (single-repo)**
+  mimarisi kurulur:
+  1) `pipeline/` (Yerel veri hazırlık katmanı — Python):
+     TMDB anahtarını yalnızca yerel `.env` dosyasından okur; 2.000 kaliteli
+     filmi seçer, meta verileri `public/data/movies_2000.json` olarak ve 2.000
+     küçük afişi 3 adet WebP doku atlasına (`public/atlases/atlas_0..2.webp`)
+     dönüştürür. API anahtarı canlı koda (`src/` / `dist/`) ASLA girmez.
+  2) `src/` (İstemci Uygulaması — React + TypeScript + Tailwind + Saf WebGL2):
+     Açılışta doğrudan yerel JSON ve WebP atlasları yükler (`0 ms` API beklemesi,
+     sıfır CORS/kota riski, GitHub Pages dahil her platformda çalışır).
+
+
+2. KLASÖR VE DOSYA MİMARİSİ (PRODUCTION GRADE)
+--------------------------------------------------------------------------------
+Web Geliştirme; Yapay Zeka/
+├── PROJE_YOL_HARITASI.txt
+├── Web Geliştirme; Yapay Zeka Proje Yönergesi.2026.pdf
+├── Lens2K_Ekran_Goruntuleri_Vitrini.pdf
+└── Lens2K/
+    ├── .env.example                 # Yalnızca şablon (gerçek token .env içinde, untracked)
+    ├── .gitignore                   # .env, dist, node_modules, pipeline/__pycache__
+    ├── index.html                   # DM Sans & JetBrains Mono, #000 arkaplan
+    ├── package.json                 # React, TypeScript, Vite, Tailwind, Lucide, Vitest
+    ├── tsconfig.json                # strict: true, noUnusedLocals, noUnusedParameters
+    ├── vite.config.ts
+    ├── README.md                    # Kurulum, mimari, AI kullanım günlüğü, TMDB atfı
+    ├── pipeline/                    # Çevrimdışı veri kürasyonu & WebP atlas üreticisi
+    │   ├── curate_top_2000.py       # Discover + Bayesian Weighted Rating + WebP atlas
+    │   ├── curate_overrides.json    # Manuel eklenecek / çıkarılacak TMDB film ID'leri
+    │   └── test_curate.py           # Bayesian skor ve koordinat yerleşim doğrulaması
+    ├── public/
+    │   ├── data/
+    │   │   ├── movies_2000.json     # Kürasyonlu 2.000 film (minified, ~750 KB gzipped)
+    │   │   └── genres.json          # Tür kimlik/isim tablosu ve kürasyon özeti
+    │   └── atlases/
+    │       ├── atlas_0.webp         # 2048x2048px (32x21 = 672 adet 64x96px poster)
+    │       ├── atlas_1.webp         # 2048x2048px (672 adet poster)
+    │       └── atlas_2.webp         # 2048x2048px (kalan 656 adet poster)
+    └── src/
+        ├── main.tsx
+        ├── App.tsx                  # Açılışta soru sormadan direkt WebGL2 sahneyi başlatır
+        ├── types/
+        │   └── movie.ts             # MovieItem, CameraState, ThemeMode, AtlasLayout
+        ├── engine/                  # React bağımlılığı olmayan saf grafik & matematik katmanı
+        │   ├── shaders/
+        │   │   ├── lens.vert.glsl   # Tam ekran quad vertex shader
+        │   │   └── lens.frag.glsl   # Küresel fisheye warp, SDF squircle köşe, atlas+HD odak
+        │   ├── gridMath.ts          # 50x40 spiral yerleşim, ters fisheye hit-test, zoom hedefi
+        │   ├── gridMath.test.ts     # Vitest birim testleri
+        │   ├── WebGL2LensRenderer.ts# 3 WebP atlas + 1 canlı w500 odak dokusu, 1 Draw Call
+        │   └── Canvas2DFallback.ts  # WebGL2 yoksa otomatik devreye giren hafif 2D yedek
+        ├── hooks/
+        │   ├── useMovieCatalog.ts   # JSON + 3 WebP atlas paralel yükleme ve ilerleme
+        │   ├── useLocalStorage.ts   # İzleme listesi / favori / tema kalıcılığı (fail-safe)
+        │   └── useKeyboardNav.ts    # Ok tuşları, Esc, Enter, Ctrl/Cmd+K kısayolları
+        ├── components/
+        │   ├── MovieCanvas.tsx      # Sürükleme, tekerlek zoom, hover, tıklama seçimi
+        │   ├── CenterFocusHud.tsx   # Odak HUD: tagline, Başlık (Yıl), tür rozetleri, % halka
+        │   ├── MovieDetailCard.tsx  # Tıklanınca sol üst buzlu cam kartı + TMDB/IMDb/İzle/Kapat
+        │   ├── TopRightBar.tsx      # Sade ikonlar: Ara, İzleme Listem, Bilgi, Tema, GitHub
+        │   ├── SearchPalette.tsx    # 2.000 film içinde anında arayıp kamerayı uçuran palet
+        │   ├── WatchlistDrawer.tsx  # LocalStorage kayıtlı filmler çekmecesi
+        │   ├── InfoDrawer.tsx       # Technical TL;DR + klavye rehberi + TMDB logo & atfı
+        │   └── ScoreRing.tsx        # Dairesel yüzde puan bileşeni
+        └── styles/
+            └── index.css            # Tailwind + dark (#000) / bright tema kuralları
+
+
+3. "SAÇMA FİLMLER OLMASIN" — KÜRASYON ALGORİTMASI (`curate_top_2000.py`)
+--------------------------------------------------------------------------------
+2.000 filmin tamamı seçkin sinema eserlerinden oluşur:
+* Kaynak Sorgu: TMDB `/3/discover/movie` (`include_adult=false`, `include_video=false`,
+  `vote_count.gte=1500` ile az oylu amatör/çöp yapımlar elenir) + popüler ve en
+  yüksek puanlı aday havuzu (~3.200 aday çekilip filtrelenir).
+* Kalite Filtresi:
+  - `poster_path`, `backdrop_path`, `overview` ve `release_date` boş olanlar elenir.
+  - Standart dışı kısa konser/TV-özel kategorileri `curate_overrides.json` ile
+    dışlanabilir; istenen Türk/klasik başyapıtlar `whitelist` ile garanti altına alınır.
+* IMDb Bayesian Ağırlıklı Sıralama:
+  WR = (v / (v + m)) * R + (m / (v + m)) * C   (m = 2500 oy eşiği)
+  Bu formül 1.500 oylu şişirilmiş bir filmi, 25.000 oylu başyapıtların önüne
+  geçirmez; en yüksek skorlu tam 2.000 film seçilir.
+* Harita Yerleşimi (50 × 40 = 2.000 Hücre):
+  En yüksek Bayesian puanlı filmler merkeze en yakın halkalara spiral düzende
+  yerleştirilir; böylece site açıldığında ilk görünen merkez küme doğrudan sinema
+  tarihinin zirve filmlerinden (Godfather, Shawshank, Léon, Interstellar vb.) oluşur.
+
+
+4. GÖRSEL TASARIM & PERFORMANS MİMARİSİ ("POTATO" DOSTU 60 FPS)
+--------------------------------------------------------------------------------
+* Giriş Ekranı: Soru yok. Yalnızca kısa "Lens2K · En İyi 2.000 Film" yükleme
+  ekranının ardından animasyonlu yumuşak bir zoom-in ile sahne açılır.
+* WebGL2 Fisheye Shader (`lens.frag.glsl`):
+  - Tek quad üzerinde piksel bazlı küresel mercek eğriliği (merkezde büyüyen
+    posterler, kenarlara doğru kavisli küçülen Voronoi/squircle perspektifi).
+  - 3 adet `2048×2048` WebP atlas (`MAX_TEXTURE_SIZE = 2048` garantisiyle tüm
+    dizüstü GPU'larında sorunsuz açılır).
+  - Odaklanan veya tıklanan tek film için TMDB CDN'den (`image.tmdb.org/t/p/w500`)
+    yüksek çözünürlüklü poster anında `uFocusedTex` yuvasına yüklenir; böylece
+    `Léon` gibi tam ekran yakınlaşmada poster cam gibi net kalır.
+* React Overlay Katmanı:
+  - Odak HUD (`Bird Box` tarzı): slogan, kalın DM Sans başlık + yıl, beyaz hap
+    tür rozetleri ve dairesel skor yüzdesi (`%83`).
+  - Detay Kartı (`Léon` tarzı): tıklama + animasyonlu kamera zoom'u sonrası sol
+    üstte arka plan görselli buzlu cam kartı (`backdrop-blur`), özet, `TMDB` /
+    `IMDb` dış linkleri, `+ İzleme Listesi (LocalStorage)` ve `Kapat`.
+* WebGL2 Yedek Modu (`Canvas2DFallback.ts`): WebGL2 bağlamı alınamazsa aynı
+  `movies_2000.json` + atlas dilimlerini 2D Canvas ile çizerek çalışmaya devam eder.
+
+
+5. FAZLAR VE UYGULAMA SIRASI
+--------------------------------------------------------------------------------
+* Faz 1 — Yol Haritası & Proje İskeleti:
+  `Lens2K` Vite + React + TypeScript + Tailwind + Vitest iskeletinin, `.gitignore`
+  ve `.env.example` hijyeninin kurulması.
+* Faz 2 — Veri Kürasyonu & WebP Atlas Boru Hattı (`pipeline/`):
+  `curate_top_2000.py` + `test_curate.py` yazılması; kullanıcının yerel `.env`
+  token'ıyla 2.000 gerçek TMDB filminin ve 3 WebP atlasın üretilmesi.
+* Faz 3 — Saf WebGL2 Mercek Motoru & Matematik Çekirdeği (`src/engine/`):
+  `gridMath.ts` (+ Vitest birim testleri), `lens.vert/frag.glsl`,
+  `WebGL2LensRenderer.ts` ve `Canvas2DFallback.ts` geliştirilmesi.
+* Faz 4 — React UI Katmanı (`src/components/`, `src/hooks/`):
+  Anlık açılış animasyonu, `CenterFocusHud`, `MovieDetailCard`, `SearchPalette`,
+  `WatchlistDrawer` (`LocalStorage`), `InfoDrawer` (TMDB atfı) ve Tema geçişi.
+* Faz 5 — Canlı Tarayıcı Testi, Kalite Kapıları & Teslim Paketi:
+  `tsc --noEmit`, `vitest`, `vite build`, yerel canlı sunucuda 60 FPS / tıklama /
+  arama / mobil testleri, `README.md` ve ortak R3/S3 ekran vitrini PDF'i.
+================================================================================

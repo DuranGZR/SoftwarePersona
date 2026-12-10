@@ -1,0 +1,220 @@
+================================================================================
+SOFTWARE PERSONA — MAKİNE VE DERİN ÖĞRENME PROJE YOL HARİTASI
+================================================================================
+Proje Adı   : Derin Öğrenme Tabanlı PDF Sayfa Düzeni (Document Layout) Analizi
+              ve Sütun-Duyarlı Okuma Sırası Sistemi
+Geliştirici : Duran Gezer
+Bağlam      : AskDocs RAG sistemindeki ham PyMuPDF metin çıkarımı darboğazını
+              çözmek için geliştirilen bağımsız DL projesi (sonrasında
+              AskDocs Celery/PyO3 boru hattına tak-çalıştır entegre edilecek)
+Veri Kaynağı: IBM / Docling — DocLayNet v1.2
+              (Hugging Face: docling-project/DocLayNet-v1.2)
+Eğitim Ortamı: Google Colab (T4 16 GB GPU) + GitHub / Colab paylaşımı
+Referans    : Makine ve Derin Öğrenme Uygulamaları Proje Yönergesi.2026.pdf
+================================================================================
+
+0. TESLİM EDİLECEK ÇIKTILAR VE ÇALIŞMA FORMATI
+--------------------------------------------------------------------------------
+Teslim formuna ve proje yönergesine göre temel çıktılar:
+  [1] Proje Raporu       : .docx ve .pdf (3–5 sayfa — maks. 1 GB)
+                           * Rapor içinde mutlaka GitHub ve/veya Google Colab
+                             linki yer alacak (kod dosyası ayrı yüklenmiyor).
+  [2] Google Colab (.ipynb): Baştan sona yorumlu, tekrarlanabilir ve çalıştırılmış
+                           notebook (Duran_Gezer_Document_Layout_Reading_Order.ipynb).
+  [3] Grafikler Klasörü  : Raporda kullanılacak tüm yüksek çözünürlüklü EDA,
+                           eğitim, confusion matrix, hata analizi ve
+                           "Önce / Sonra" okuma sırası görselleri.
+  [4] AskDocs Hazırlığı  : İleride AskDocs'a doğrudan taşınabilecek temiz
+                           çıkarım sınıfı (DocumentLayoutExtractor) ve ONNX export.
+
+Kapsam Sınırı:
+  * Bu aşamada mevcut AskDocs deposuna müdahale edilmeyecektir.
+  * Tüm "AskDocs öncesi/sonrası" doğrulamaları, DocLayNet-v1.2 test sayfalarının
+    içinde gömülü gelen gerçek PDF ikili verisi (pdf) ve metin hücreleri
+    (pdf_cells) üzerinde ham PyMuPDF çıktısı ile kıyaslanarak yapılacaktır.
+
+
+1. PROJE HİKÂYESİ VE PROBLEM TANIMI (YÖNERGE 3.1)
+--------------------------------------------------------------------------------
+* Problem Cümlesi:
+  "Çok sütunlu sayfalar, tablolar, formüller, sayfa üst/alt bilgileri (header/
+  footer) ve bölüm başlıkları içeren karmaşık PDF sayfalarından ham metin
+  çıkarımı yapıldığında metin sırası bozulmakta ve gürültü oluşmaktadır. Bu
+  projede PDF sayfa görüntülerinden 11 farklı sayfa düzeni bileşenini tespit
+  eden bir derin öğrenme modeli eğitilip, tespit edilen kutular üzerinden
+  sütun-duyarlı okuma sırası (XY-Cut) ile temiz ve yapılandırılmış metin blokları
+  üretilecektir."
+
+* Gerçek Dünya İhtiyacı (AskDocs Bağlantısı):
+  RAG tabanlı belge asistanlarında (ör. AskDocs) vektör veritabanına gönderilen
+  parçaların (chunk) kalitesi doğrudan yanıt doğruluğunu belirler. Standart
+  PyMuPDF çıkarımı çift sütunlu akademik/teknik sayfalarda sütunları birbirine
+  karıştırır, tablo satırlarını böler ve her sayfadaki header/footer tekrarlarını
+  paragrafın içine gömer. Bu proje söz konusu yapısal darboğazı derin öğrenme
+  ile çözer.
+
+
+2. VERİ SETİ STRATEJİSİ VE SIZINTISIZ ÖRNEKLEME (YÖNERGE 3.2 & 4)
+--------------------------------------------------------------------------------
+* Veri Seti: docling-project/DocLayNet-v1.2
+  - Tam boyut: ~40 GB (train: 69.375, validation: 6.489, test: 4.999 sayfa).
+  - Colab T4 disk/süre optimizasyonu için tamamını indirmek yerine
+    `streaming=True` ile akış üzerinden dengeli alt küme oluşturulacaktır.
+
+* Alt Küme Hedefi (Belge Türü Dengeli + Belge Sızıntısız):
+  - Train      : ~3.600 sayfa (6 belge kategorisinden eşit ~600'er sayfa)
+  - Validation : ~600 sayfa   (6 belge kategorisinden eşit ~100'er sayfa)
+  - Test       : ~600 sayfa   (6 belge kategorisinden eşit ~100'er sayfa)
+  - Sızıntı Önlemi: Resmi train/validation/test split'leri kesin olarak ayrılır;
+    ek olarak örnekleme sırasında aynı `original_filename` belgesinin çok fazla
+    sayfayla alt kümeyi domine etmemesi için belge başına maksimum sayfa sınırı
+    (train: en fazla 6 sayfa/belge, val/test: en fazla 5 sayfa/belge) uygulanır.
+  - Performans/Disk Optimizasyonu: DocLayNet-v1.2 train shard'ları kategoriye
+    göre kümeli olduğu için karıştırılmış shard sırası + yalnızca gereken
+    sütunlar (`columns=['image','bboxes','category_id','metadata']`) okunur;
+    ağır `pdf` ikili verisi yalnızca Test setinden seçilen ~60 sayfada saklanır.
+
+* 6 Belge Kategorisi (`metadata.doc_category`):
+  financial_reports, scientific_articles, laws_and_regulations,
+  government_tenders, manuals, patents
+
+* 11 Hedef Sınıf (DocLayNet `category_id` 1..11 -> YOLO 0..10):
+  0: Caption        1: Footnote       2: Formula       3: List-item
+  4: Page-footer    5: Page-header    6: Picture       7: Section-header
+  8: Table          9: Text          10: Title
+
+
+3. KEŞİFÇİ VERİ ANALİZİ / EDA PLANI (YÖNERGE 3.3 — EN AZ 4 GRAFİK)
+--------------------------------------------------------------------------------
+* İstatistik Özeti:
+  - Seçilen alt kümedeki sayfa sayısı, toplam kutu sayısı, sayfa başı ortalama/
+    medyan kutu sayısı, sınıf frekans tablosu.
+* Zorunlu EDA Grafikleri (Grafik başlıkları, eksen etiketleri ve yorumlu):
+  - Grafik 1 (Yatay Bar + Yüzde): 11 Sınıfın Dağılımı ve Sınıf Dengesizliği
+    (Text/List-item baskınlığına karşılık Formula/Footnote/Title azlığı).
+  - Grafik 2 (Grouped/Stacked Bar): 6 Belge Türüne Göre Bileşen Profili
+    (örn. scientific_articles'ta Formula/Caption, financial_reports'ta Table).
+  - Grafik 3 (Boxplot / Scatter): Sınıflara Göre Kutu Alan Oranı ve En-Boy Oranı
+    (Page-header/footer'ın çok ince şeritler olması -> yüksek çözünürlük
+    gereksiniminin görsel kanıtı!).
+  - Grafik 4 (Görsel Grid): 6 Farklı Belge Türünden Ground-Truth Anotasyonlu
+    Örnek Sayfalar.
+
+
+4. VERİ ÖN İŞLEME VE BELGEYE ÖZEL AUGMENTATION (YÖNERGE 3.4)
+--------------------------------------------------------------------------------
+* Koordinat ve Etiket Dönüşümü:
+  - `category_id` (1..11) -> `class_id = category_id - 1` (0..10).
+  - COCO `[x, y, w, h]` piksel kutuları `coco_width x coco_height` (1025x1025)
+    üzerinden YOLO normalize formatına `[cx, cy, w_norm, h_norm]` dönüştürülür.
+  - Sınır dışı taşmalar `[0.0, 1.0]` aralığına kırpılır; sıfır veya negatif
+    alanlı bozuk kutular elenir ve loglanır.
+* Belgeye Özel Augmentation Politikası (Kritik Mühendislik Kararı):
+  - `fliplr = 0.0` (Yatay çevirme KAPALI: metni ayna görüntüsü yapar, sol/sağ
+    sütun ve hizalama yapısını bozar).
+  - `flipud = 0.0` (Dikey çevirme KAPALI: Page-header ile Page-footer'ı ters
+    çevirir, başlık/altbilgi öğrenimini bozar).
+  - `mosaic = 0.0` veya düşük (4 farklı belgeyi yapıştırmak yapay sayfa sınırı
+    ve sahte çok sütunluluk üretir; kapalı tutulması veya sadece erken epoch'larda
+    sınırlı kullanılması test edilir).
+  - Güvenli augmentation'lar: hafif parlaklık/kontrast değişimi (`hsv_v`),
+    hafif ölçekleme (`scale`), çok küçük öteleme (`translate`).
+
+
+5. MODEL SEÇİMİ, EĞİTİMİ VE İZOLE ABLATION DENEYLERİ (YÖNERGE 3.5 & 3.6)
+--------------------------------------------------------------------------------
+Gereksiz tekrar yerine, her biri tek bir mühendislik sorusunu yanıtlayan
+3 izole ve sonuca odaklı deney yapılacaktır (YOLOv8 yerine daha güncel ve
+AskDocs ONNX çıkarımı için verimli YOLO11s kullanılacaktır):
+
+* Deney 1 — Hızlı Baseline (CNN + Düşük Çözünürlük):
+  - Model: YOLO11s (`yolo11s.pt`, transfer learning) | Çözünürlük: 640x640
+  - Amaç: Hem AskDocs için hız alt sınırını hem de diğer iki deney için
+    adil referans (baseline) skoru belirlemek.
+
+* Deney 2 — Asıl Üretim Adayı (Çözünürlük Ablation'ı: 640 vs 1024):
+  - Model: YOLO11s (`yolo11s.pt`) | Çözünürlük: 1024x1024
+  - Amaç: Sadece çözünürlüğü artırarak küçük elemanlarda (`Page-header`,
+    `Page-footer`, `Footnote`, `Formula`) elde edilen mAP kazanımını ve
+    ms/sayfa hız maliyetini izole biçimde ölçmek. (AskDocs'a entegre
+    edilecek ana aday modeldir.)
+
+* Deney 3 — Mimari Kıyaslaması (CNN vs. Transformer — Sabit 640px):
+  - Model: RT-DETR-l (`rtdetr-l.pt`, Ultralytics) | Çözünürlük: 640x640
+  - Amaç: Aynı 640x640 çözünürlükte CNN+PSA (`YOLO11s`) ile Global
+    Self-Attention tabanlı Transformer dedektörün (`RT-DETR-l`) özellikle
+    büyük bölgelerde (`Table`, `Picture`, `Text`) doğruluk ve hız kıyası.
+
+* Eğitim Protokolü & Colab Güvencesi:
+  - Optimizer: AdamW + Cosine LR Scheduler + Early Stopping (`patience=8`)
+  - Karışık Hassasiyet: FP16 (AMP) açık (Colab T4 16 GB uyumlu batch size)
+  - Colab Dayanıklılığı: Veri seti ve her eğitim run'ının checkpoint'leri
+    Google Drive'a kaydedilir; oturum koparsa eğitim kaldığı yerden sürer.
+
+
+6. OKUMA SIRASI (XY-CUT) VE ASKDOCS HAZIRLIK MODÜLÜ (SEÇENEK A)
+--------------------------------------------------------------------------------
+* `DocumentLayoutExtractor` Modüler Tasarımı (AskDocs / CoreRAG-Engine Uyumlu):
+  1) Çift backend desteği: Colab'da Ultralytics (`.pt`), AskDocs `python:3.11-slim`
+     Docker ortamında ise PyTorch/Ultralytics gerektirmeyen saf
+     `onnxruntime + numpy + Pillow` backend'i (letterbox + saf NumPy NMS +
+     YOLO11/RT-DETR decode).
+  2) Sınıf bağımsız IoU dedup + `Page-header` ve `Page-footer` gürültü filtresi
+     (AskDocs'taki `_extract_cross_page_tail` footer sızıntısını önler).
+  3) **Sütun Koruyan Recursive XY-Cut Okuma Sırası:**
+     - Önce dikey sütun boşluğunu (X-cut) kontrol ederek hizalı paragraf
+       boşluklarının çift sütunu birbirine karıştırmasını önler.
+  4) **Yerinde Tablo Tekilleştirme ve `section_title` Takibi:**
+     - AskDocs `pdf_parser.py`'de `page.get_text("text")` + sona eklenen
+       `find_tables()` kaynaklı tablo çiftlemesini, tespit edilen `Table`
+       kutusunu koordinatlı Markdown tablosuyla eşleyerek tekilleştirir.
+     - Son görülen `Title`/`Section-header` başlığını her `StructuredBlock`
+       üzerinde `section_title` olarak taşır ve `fail-open` sayfa akışı sunar.
+
+* Üretime Hazırlık (Deployment & Parity Benchmark):
+  - Kazanan model `.onnx` formatına dışa aktarılır; PyTorch (`.pt`) ve saf
+    `onnxruntime` backend çıktıları arasında **IoU parity** + CPU gecikmesi
+    (ms/sayfa) ölçülür.
+
+
+7. DEĞERLENDİRME, ÖNCE/SONRA TESTİ VE HATA ANALİZİ (YÖNERGE 3.7 & 3.8)
+--------------------------------------------------------------------------------
+* Kantitatif Model Metrikleri (Ayrı Test Seti Üzerinde):
+  - `mAP@50`, `mAP@50-95`, Precision, Recall, F1-Score
+  - 11 Sınıf Bazlı AP Tablosu (en iyi ve en zayıf sınıflar)
+  - Normalize Confusion Matrix (11x11 + Background)
+  - Çıkarım Hızı (ms/sayfa) ve Model Boyutu (MB) karşılaştırma tablosu
+
+* "AskDocs Öncesi vs. Sonrası" Gerçek PDF Kıyaslaması (Test Seti Üzerinde):
+  - DocLayNet-v1.2 test setindeki çok sütunlu ve tablolu gerçek PDF baytları
+    (`row["pdf"]`) üzerinde ham `PyMuPDF` çıktısı vs. `DL Layout + XY-Cut`:
+    1) Yakalanan ve temizlenen `Page-header` / `Page-footer` gürültü oranı (%)
+    2) Çift sütunlu sayfalarda sütun karışmasının engellenmesi (yan yana
+       görsel + metin akışı kanıtı)
+
+* Derin Hata Analizi (En Kritik Bölüm):
+  - Test setindeki en kötü tahmin yapılan örneklerin görselleştirilmesi:
+    * `Page-header` vs. `Section-header` karışmaları (konum benzerliği)
+    * `Text` vs. `List-item` sınır belirsizlikleri (madde işaretsiz listeler)
+    * `Table` vs. `Picture` / bölünmüş çoklu kutu hataları
+  - Somut geliştirme önerileri (ör. Türkçe belgeler için domain adaptation
+    fine-tuning, confidence threshold sınıf bazlı kalibrasyon, tablo içi
+    hücre ayrıştırma modeli eklenmesi).
+
+
+8. UYGULAMA TAKVİMİ (ADIM ADIM GELİŞTİRME SIRASI)
+--------------------------------------------------------------------------------
+  [x] Adım 0: `layout_extractor.py` + birim testleri (`test_layout_extractor.py`)
+              ve Colab notebook (`Duran_Gezer_Document_Layout_Reading_Order.ipynb`)
+              kodlaması ve statik/mantık doğrulamaları
+  [ ] Adım 1: Colab'da streaming ile dengeli DocLayNet-v1.2 alt kümesi çıkarma
+              + veri bütünlüğü/sızıntı kontrolü + 4 EDA grafiği üretme (Colab çalıştırılacak)
+  [ ] Adım 2: YOLO format dönüşümü + belgeye özel augmentation doğrulaması (Colab çalıştırılacak)
+  [ ] Adım 3: YOLO11s (640 vs 1024) + RT-DETR-l (640) eğitimi (Colab çalıştırılacak)
+  [ ] Adım 4: 3 izole deneyin mAP, sınıf bazlı AP ve ms/sayfa benchmark analizi (Colab çalıştırılacak)
+  [ ] Adım 5: `DocumentLayoutExtractor` + Recursive XY-Cut okuma sırası
+              + PyMuPDF ham vs. DL+XY-Cut karşılaştırması + ONNX export (Colab çalıştırılacak)
+  [ ] Adım 6: Confusion matrix, sınıf bazlı AP ve hata analizi görselleri (Colab çalıştırılacak)
+  [ ] Adım 7: 3–5 sayfalık PDF/DOCX raporunun ve Colab/GitHub linkinin
+              hazırlanıp teslim kontrol listesinden geçirilmesi
+================================================================================

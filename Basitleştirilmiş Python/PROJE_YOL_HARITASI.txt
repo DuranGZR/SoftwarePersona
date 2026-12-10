@@ -1,0 +1,179 @@
+================================================================================
+SOFTWARE PERSONA — BASİTLEŞTİRİLMİŞ PYTHON PROJE YOL HARİTASI
+================================================================================
+Proje Adı   : Uçtan Uca Yapay Zeka Projesi — AI Modellerinin Ölçeklenme
+              Yasaları ve Eğitim Hesaplama Gücü (FLOP) Tahmini
+Geliştirici : Duran Gezer
+Veri Kaynağı: Epoch AI — All AI Models (https://epoch.ai/data/all_ai_models.csv)
+Referans    : Basitleştirilmiş_Python_Proje_Envanteri.2026.pdf + Teslim Formu
+================================================================================
+
+0. TESLİM EDİLECEK ÇIKTILAR VE ÇALIŞMA FORMATI
+--------------------------------------------------------------------------------
+Teslim formuna göre 3 temel çıktı hazırlanacaktır:
+  [1] Kısa Proje Raporu  : .docx ve .pdf (1 sayfa — maks. 1 GB)
+  [2] Sunum Dosyası      : .pptx (4–5 slayt — maks. 10 MB)
+  [3] Google Colab Linki : Düzenli, yorumlu ve çalıştırılmış .ipynb bağlantısı
+                           (Paylaşım ayarı: Bağlantıya sahip olan herkes)
+
+Kod Yapısı:
+  * Tüm proje kodları, açıklamalar, grafikler ve mini uygulama TEK BİR
+    .ipynb (Jupyter/Colab) dosyasında toplanacaktır.
+  * Colab linkini alan kişi ek dosya yüklemek zorunda kalmasın diye veri seti
+    doğrudan Epoch AI resmi URL'sinden (pd.read_csv) çekilecek; ayrıca yerel
+    yedek/arşiv olarak temizlenmiş CSV dosyası da proje klasöründe tutulacaktır.
+
+Kullanılacak Teknoloji Yığını (Sadece 1. Hafta Kapsamı):
+  Python, Google Colab, Pandas, NumPy, Matplotlib, scikit-learn (LinearRegression)
+
+
+1. GELİŞTİRME ADIMLARI (YÖNERGEYE BİREBİR SADIK AKIŞ)
+--------------------------------------------------------------------------------
+
+AŞAMA 1 — Problem Tanımı ve Proje Planı
+  * Problem Cümlesi:
+    "Bir yapay zeka modelinin parametre sayısı, eğitim veri büyüklüğü, yayın
+    yılı, yapay zeka alanı, donanım nesli, kurum türü ve açık ağırlık durumu
+    bilgilerinden; modeli sıfırdan eğitmek için gereken hesaplama gücünü
+    (Training compute FLOP) tahmin et."
+  * Problem Türü: Regresyon (Sürekli sayısal tahmin — log10 FLOP ölçeği).
+  * Gerekçe (1 Paragraf):
+    AI sistemleri geliştiren mühendisler sadece parametre sayısına (ör. 8B, 70B)
+    bakarak eğitim maliyetini öngörmeye çalışır. Oysa son yıllarda aynı boyuttaki
+    modeller çok daha büyük veri setleriyle eğitildiği ve alanlara (LLM, Vision,
+    Multimodal) göre mimari yükler değiştiği için hesaplama maliyeti katlanmıştır.
+    Bu proje gerçek sektör verisiyle eğitim maliyetini önceden öngören bir karar
+    destek aracı sunar.
+
+AŞAMA 2 — Veri Toplama, İnceleme ve Temizleme
+  * Veri Seti: Epoch AI gerçek veri seti (3.734 model, 58 sütun) yerel CSV
+    olarak da kaydedilecek ve Colab'de doğrudan okunacaktır (pd.read_csv).
+  * Seçilecek 7 Özellik (X) ve 1 Hedef (y):
+      X1: Parameters                     -> Model boyutu (sayısal, log10 dönüşümlü)
+      X2: Training dataset size (total)  -> Eğitim veri büyüklüğü (sayısal, log10)
+      X3: Year (Publication date'den)    -> Yayın yılı (sayısal)
+      X4: Domain (gruplanmış)            -> Language, Vision, Multimodal, Biology,
+                                            Speech, Image generation, Other
+      X5: Hardware_Group                 -> H100/H200/B200, A100, TPU, Older_GPU,
+                                            Unknown
+      X6: Org_Industry                   -> Kurum türü (Industry: 1, Academia/Diğer: 0)
+      X7: Open_Weights                   -> Açık ağırlık durumu (Yes: 1, No: 0)
+      y : Training compute (FLOP)        -> Eğitim hesaplama gücü (log10 dönüşümlü)
+  * Temizlik Adımları (isnull, dropna, fillna):
+      1. isnull().sum() ile tüm eksik değerler raporlanır.
+      2. Sayısal çekirdek sütunları (Parameters, Training compute, Training
+         dataset size, Year) eksik veya <= 0 olan satırlar ile 2012 öncesi
+         tarihsel aykırılar dropna/filtre ile temizlenir (795 temiz model kalır).
+      3. Kategorik sütunlardaki eksikler (Training hardware, Organization
+         categorization, Open model weights?) veri kaybı olmaması için fillna()
+         ile ("Unknown" / "No") doldurulur.
+      4. Veri Sözlüğü tablosu çıkarılır (sütun adı, tipi, birimi, anlamı).
+
+AŞAMA 3 — Keşifçi Veri Analizi (EDA) ve Görselleştirme
+  * İstatistik Özeti: shape, head(), describe(), groupby("Domain_Group") ve
+    value_counts() çıktıları alınır (açık vs kapalı model sayıları, alanlara
+    göre medyan FLOP).
+  * En Az 2-3 Etiketli Matplotlib Grafiği (Başlık, eksen adları, lejand ve yorum):
+      - Grafik 1 (Scatter + Regresyon Eğilimi): Parametre Sayısı (log10) vs
+        Eğitim FLOP (log10) — Açık ağırlıklı ve Kapalı modeller farklı renkte,
+        ünlü referans modeller (GPT-3, LLaMA-7B, Qwen2-72B, DeepSeek-V3) etiketli.
+      - Grafik 2 (Bar / Stacked Bar): Yıllara Göre Açık Ağırlıklı vs Kapalı/API
+        Dil Modelleri Sayısı (2018–2026 arası açık kaynak kırılımını gösterir).
+      - Grafik 3 (Bar / Scatter): Yapay Zeka Alanına (Domain) Göre Ortalama
+        Eğitim Hesaplama Gücü veya Gerçek vs Tahmin Edilen Değer Karşılaştırması.
+  * Keşif Bulguları: 3–5 maddelik somut gözlem listesi yazılır.
+
+AŞAMA 4 — Model Kurma ve Eğitme
+  * X ve y ayrılır; kategorik değişkenler pd.get_dummies(..., drop_first=True)
+    ile sayısallaştırılır.
+  * train_test_split (80% eğitim / 20% test, random_state=42) uygulanır ve
+    train/test shape boyutları yazdırılır.
+  * Model: Doğrudan 7 girdili LinearRegression modeli kurulur ve eğitilir
+    (R² ≈ 0.855, MAE ≈ 0.707 log10).
+  * Neden Bu 7 Özellik Seçildi? (Özellik Seçim Gerekçesi):
+      1) Parameters & Training dataset size: Ölçeklenme yasalarının iki temel
+         fiziksel değişkenidir (compute ~ parametre x veri miktarı).
+      2) Year: Her yıl veri verimliliği ve eğitim yoğunluğunun artışını yakalar.
+      3) Domain: Dil, Görüntü, Biyoloji ve Multimodal modellerin hesaplama
+         mimarileri farklıdır.
+      4) Hardware_Group: H100/A100/TPU gibi donanım nesli eğitim ölçeğini belirler.
+      5) Org_Industry & Open_Weights: Endüstri laboratuvarları ile akademik/açık
+         ağırlıklı modellerin bütçe ve compute profilleri belirgin şekilde ayrılır.
+      * Neden diğer bazı sütunlar (Training time, Hardware quantity, Base model)
+        dışarıda bırakıldı? Çok yüksek eksik veri oranı (ör. 384/1193 satır)
+        nedeniyle örneklem kaybı yaratmaması ve Base model sütununun kümülatif
+        değerlerle karışma riski taşıması sebebiyle bilinçli olarak elenmiştir.
+  * Model Seçim Gerekçesi (2–3 cümle): Ölçeklenme yasaları log-log uzayda doğrusal
+    ilişki gösterdiği ve katsayıların doğrudan yorumlanabildiği (her faktörün
+    etkisi net görülebildiği) için LinearRegression seçilmiştir.
+
+AŞAMA 5 — Tahmin, Değerlendirme ve 2030 Senaryosu
+  * Test seti üzerinde model.predict(), model.score() (R²) ve MAE hesaplanır.
+  * En Az 3 Yeni Örnek İçin Tahmin Tablosu (2025–2030 dahil):
+      Örnek 1: 8B Parametre, 15T Token, 2025, Language, H100, Industry, Açık Ağırlık
+      Örnek 2: 70B Parametre, 15T Token, 2025, Language, H100, Industry, Açık Ağırlık
+      Örnek 3: 400B Parametre, 30T Token, 2030 (Gelecek Senaryosu), Language, H100,
+               Industry, Kapalı Model
+  * Değerlendirme Notu (Overfitting, MoE ve 2030 Extrapolation):
+      - Eğitim ve test R² puanları karşılaştırılarak aşırı öğrenme (overfitting)
+        olup olmadığı incelenir.
+      - Mixture-of-Experts (MoE) mimarilerinin veya sentetik veri verimliliğinin
+        tahminde sapmaya yol açabileceği belirtilir.
+      - 2030 gibi veri seti aralığı (2012–2026) dışındaki yıllar için modelin
+        matematiksel olarak tahmin üretebildiği (extrapolation), ancak donanım/enerji
+        sınırları nedeniyle belirsizliğin arttığı dürüstçe tartışılır.
+
+AŞAMA 6 — Akıllı Tahmin Aracı (Mini Uygulama & Colab Arayüzü)
+  * tahmin_et() Fonksiyonu:
+      - Yönergeye uygun şekilde input() ile kullanıcıdan 7 bilgiyi alır (varsayılan
+        değer kolaylığı da sunarak hata toleranslı çalışır).
+      - Log ölçek dönüşümünü yapıp modeli çalıştırır.
+      - Çıktıyı f-string ile insan diline çevirir:
+          1) Tahmini Eğitim FLOP Değeri (örn. ... FLOP / 10^...)
+          2) Ölçek Sınıfı (Kompakt/Lokal Dostu vs Çoklu GPU vs Frontier Küme)
+          3) Veri setindeki en yakın gerçek referans model karşılaştırması
+          4) Yaklaşık H100 GPU-gün referans kestirimi (varsayımsal referans notuyla)
+          5) Eğer girilen yıl > 2026 (ör. 2030) ise otomatik Extrapolation Uyarısı
+  * Ek Colab Arayüz Hücresi (#@param):
+      - Colab'de değerlendiricinin kod yazmadan slider ve açılır menüyle deneyebilmesi
+        için ek bir Colab Form (#@param) hücresi konulur.
+  * Örnek çalıştırma çıktısı metni / ekran görüntüsü kaydedilir.
+
+AŞAMA 7 — Dokümantasyon, Rapor ve Sunum Üretimi
+--------------------------------------------------------------------------------
+
+2. RAPOR VE SUNUM NASIL HAZIRLANACAK?
+--------------------------------------------------------------------------------
+
+[A] 1 SAYFALIK KISA PROJE RAPORU (.docx ve .pdf)
+  Dosya Adı: Duran_Gezer_AI_Scaling_Laws_Rapor.docx (+ .pdf)
+  Yapısı (Tek sayfaya sığacak net, profesyonel mühendislik raporu):
+    1. Başlık & Künye (Proje Adı, Hazırlayan, Veri Kaynağı Linki, Colab Linki)
+    2. Problem Tanımı ve İş/Mühendislik Gerekçesi (3–4 cümle)
+    3. Veri Seti ve Temizleme Özeti (3.734 -> 795 model, kısa Veri Sözlüğü tablosu)
+    4. Yöntem & Özellik Seçim Gerekçesi (Neden bu 7 girdi + LinearRegression R²/MAE)
+    5. Öne Çıkan Grafik + 3+ Örnek Tahmin Tablosu (2025, 2026 ve 2030 örneği)
+    6. Değerlendirme ve Çıkarımlar (Katsayı yorumları + 2030 extrapolation notu)
+
+[B] 4–5 SLAYTLIK SUNUM DOSYASI (.pptx — Maks. 10 MB)
+  Dosya Adı: Duran_Gezer_AI_Scaling_Laws_Sunum.pptx
+  Slayt Planı:
+    * Slayt 1 — Kapak & Problem: Proje başlığı, "Sadece parametre yetmez" kancası,
+                problem cümlesi ve amaç.
+    * Slayt 2 — Veri Seti & Temizlik Hikayesi: Epoch AI verisi (3.734 -> 795),
+                7 girdi özelliği, dropna/fillna adımları ve Veri Sözlüğü özeti.
+    * Slayt 3 — Keşif Bulguları & Grafikler: En önemli 2 Matplotlib grafiği
+                (Scaling Law Scatter + Açık/Kapalı Model Trendi) ve 3 ana bulgu.
+    * Slayt 4 — Model Başarısı & Katsayı Analizi: 7 girdili LinearRegression
+                (R²=0.855, MAE=0.707), en etkili özellikler ve hata/2030 analizi.
+    * Slayt 5 — Canlı Tahmin Aracı & Sonuç: tahmin_et() çalışma örneği (2025 &
+                2030 çıktısı), portföy/iş değeri ve teşekkür.
+
+[C] TESLİM ÖNCESİ SON KONTROL LİSTESİ
+  [ ] Colab linki herkese açık mı, tüm hücreler baştan sona hatasız çalışıyor mu?
+  [ ] Veri dosyası (.csv) veya canlı okuma + temizleme adımları net çalışıyor mu?
+  [ ] Tüm grafiklerde Türkçe başlık, eksen etiketi ve yorum var mı?
+  [ ] tahmin_et() input() + f-string ile hatasız çalışıp 2030 uyarısını veriyor mu?
+  [ ] Rapor 1 sayfayı aşmadan temiz .docx / .pdf formatında mı?
+  [ ] Sunum 3–5 slayt aralığında ve < 10 MB mı?
+================================================================================

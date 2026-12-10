@@ -1,0 +1,29 @@
+# Requested exclusions (root workspace scratch & screenshots)
+/tmp/
+/Ekran görüntüsü 2026-12-05 152033.png
+/Ekran görüntüsü 2026-12-05 152104.png
+/Ekran görüntüsü 2026-12-05 152112.png
+
+# Environment & secrets (NEVER commit real API keys or tokens)
+.env
+.env.*
+!.env.example
+
+# Node / Vite build & dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.venv/
+venv/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.log

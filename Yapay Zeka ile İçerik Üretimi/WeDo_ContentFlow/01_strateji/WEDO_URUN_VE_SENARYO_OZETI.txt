@@ -1,0 +1,246 @@
+WEDO
+Ürün ve kullanım senaryoları özeti
+
+Software Persona | Yapay Zeka ile İçerik Üretimi
+Hazırlayan: Duran Gezer
+Tarih: 10 Aralık 2026
+
+1. Ürün tanımı
+
+WeDo, çiftlerin ve arkadaşların internette karşılaştıkları bağlantıları ortak
+listelerde toplamasını ve bu içerikler üzerinden birlikte plan yapmasını sağlayan
+bir mobil uygulamadır. Kullanıcılar ilgilerini çeken bir mekânı veya aktiviteyi
+seçtikleri ortak alana kaydedebilir, içerik altında yorumlaşabilir ve bir tarih
+belirleyerek plan oluşturabilir.
+
+Uygulamanın temel kullanım akışı, bir bağlantının paylaşım menüsünden WeDo'ya
+kaydedilmesiyle başlar. İçerik, seçilen alandaki listeye eklenir. Böylece aynı
+alandaki kişiler fikre yeniden ulaşabilir ve planlama sürecini içerikle birlikte
+takip edebilir.
+
+Kısa tanıtım metni:
+"WeDo, birlikte gitmek istediğiniz yerleri ve denemek istediğiniz fikirleri
+ortak listelerde toplar. Bağlantıları kaydedebilir, içeriklerin altında
+yorumlaşabilir ve bir tarih belirleyerek birlikte plan yapabilirsiniz."
+
+Ana iletişim mesajı:
+"Birlikte kaydet, birlikte planla."
+
+Temel marka vaadi:
+"WeDo, birlikte kaydetmeyi ve plan yapmayı kolaylaştırır."
+
+Destekleyici söylem:
+"Birlikte yapacaklarınızı planlamanın sade yolu."
+
+Kolaylık ve sadelik, kullanıcı tarafından onaylanan marka vaadidir. Bu vaat,
+ortak liste, içerik altında konuşma ve tarih belirleme akışıyla somutlaştırılır.
+
+2. Kullanıcı ihtiyacı
+
+Bir restoran videosu veya hafta sonu aktivitesi, çoğu zaman bir mesajla
+paylaşılır. Planın konuşulacağı gün geldiğinde bağlantıyı yeniden bulmak,
+hangi fikrin gündemde olduğunu hatırlamak ve tarih bilgisini takip etmek
+ek çaba gerektirebilir.
+
+WeDo'nun bu projede öne çıkarılacak faydası, paylaşılan fikir ile o fikre ait
+planı aynı yerde tutmasıdır. Ortak listeler fikirleri düzenler; içerik altındaki
+yorumlar konuşmanın bağlamını korur. Tarih belirleme ve plan görünümü ise
+seçilen fikrin ne zaman yapılacağını görünür hale getirir.
+
+Bu ihtiyaç tanımı bir iletişim çerçevesidir. Kullanıcı araştırması sonucu veya
+ölçülmüş bir zaman tasarrufu iddiası olarak sunulmayacaktır.
+
+3. Hedef kitle ve iletişim odağı
+
+Çiftler
+Birbirine mekân ve etkinlik bağlantıları gönderen, birlikte yapmak istediklerini
+saklamak ve uygun bir zamanda planlamak isteyen kişiler. İçeriklerde kahve
+buluşması ve evde birlikte yapılabilecek bir aktivite üzerinden ilerlenir.
+
+Arkadaş grupları
+Hafta sonu için farklı öneriler paylaşan, bu fikirleri ortak bir yerde görmek
+ve seçtikleri aktiviteye tarih belirlemek isteyen arkadaşlar. Piknik ve bowling
+örnekleri bu grubun kullanımını anlatır.
+
+Hedef kitle bir yaş, gelir veya davranış araştırmasına dayandırılmamıştır.
+Bu aşamada ihtiyaç üzerinden tanımlanır; demografik rakam eklenmez.
+
+4. İçeriklerde kullanılacak özellikler
+
+Bağlantıyı seçilen alana ve listeye kaydetme
+Kullanıcı, gelen bağlantı için ortak alanı ve listeyi seçebilir. Tanıtımda
+"Gördüğün bağlantıyı ortak listene kaydet" ifadesi kullanılabilir. Her uygulama
+ve bağlantı için eksiksiz önizleme garantisi verilmez.
+
+Ortak listeler oluşturma
+İçerikler "Gidilecek Yerler" gibi listelerde düzenlenebilir. Senaryoya uygun
+liste adları kullanılabilir; örnek adlar uygulamanın sabit kategorileri gibi
+anlatılmaz.
+
+İçerik altında yorumlaşma
+Alan üyeleri kaydedilen içerik hakkında yorum yazabilir. İletişimde yorumların
+ilgili fikrin altında tutulması vurgulanır. Bu özellik, genel amaçlı bir sohbet
+uygulamasının bütün işlevlerini sunduğu anlamına gelecek şekilde genişletilmez.
+
+Tarih ve saat belirleme
+Kaydedilen içerik için tarih ve saat seçilerek plan oluşturulabilir ve mevcut
+plan düzenlenebilir. Kullanım akışı "Fikri kaydet, birlikte konuş, tarih belirle"
+biçiminde anlatılabilir. Otomatik ortak uygunluk bulma veya oylama iddiası eklenmez.
+
+Planı takip etme ve takvime ekleme
+Planlar ana sayfada ve ilgili plan görünümlerinde takip edilebilir; tamamlandı
+olarak işaretlenebilir veya iptal edilebilir. Kullanıcı, gerekli izinlerle planı
+cihaz takvimine ekleyebilir. Bütün üyelerin takvimine kendiliğinden işlendiği
+veya rezervasyon yapıldığı söylenmez.
+
+Bu özellikler yerel kaynak kod ve mevcut ekranlarla eşleştirilmiştir. Bu çalışma
+kapsamında canlı servis veya telefon üzerinde yeniden işlev testi yapılmamıştır.
+
+5. Çiftler için örnek senaryo: Elif ve Deniz
+
+Elif, sahil kenarında kahve içilebilecek bir yere ait bağlantıyı Deniz'le
+paylaşmak ister. Bağlantıyı "Elif & Deniz" alanındaki "Gidilecek Yerler"
+listesine, "Sahil kahvesi" başlığıyla kaydeder. Böylece öneri, birlikte
+değerlendirebilecekleri belirli bir yerde durur.
+
+Elif ve Deniz içerik altında konuşup uygun bir gün belirler. Kaydedilen fikir
+için plan oluşturulur ve tarih bilgisi ana sayfadaki yaklaşan planlarda görünür.
+Örnek ekranlarda bu plan 4 Aralık Cuma, 11.30 olarak gösterilir.
+
+Deniz'in eklediği "Evde pizza akşamı" ise "Birlikte Yapılacaklar" listesinde
+saklanır. Henüz tarihlendirilmemiş başka bir fikir olarak, aynı alanın hem
+ileride değerlendirilecek önerileri hem de tarihli planları barındırabildiğini
+anlatır.
+
+Senaryoda öne çıkan fayda:
+Birlikte yapılmak istenenler, ilgili bağlantı ve plan tarihiyle yeniden
+ulaşılabilir hale gelir.
+
+İçerikte kullanılabilecek örnek cümle:
+"O kahve fikri mesajlarda kalmasın. Ortak listenize kaydedin, gününü birlikte
+belirleyin."
+
+Seçilen ekranlar:
+  temsili_ekranlar/ciftler_ana_sayfa_v1.png
+  temsili_ekranlar/ciftler_listeler_v1.png
+
+6. Arkadaşlar için örnek senaryo: Hafta Sonu Ekibi
+
+Ece ve Mert, hafta sonu birlikte yapabilecekleri aktiviteleri "Hafta Sonu Ekibi"
+alanında toplar. Ece, piknik için değerlendirmek istediği bir bağlantıyı
+"Gidilecek Yerler" listesine "Pazar pikniği" başlığıyla ekler. Mert'in
+"Bowling akşamı" önerisi ise "Hafta Sonu" listesinde yer alır.
+
+Arkadaşlar, piknik içeriği altında konuşarak bir gün ve saat belirler.
+Oluşturulan plan ana sayfada görünür; örnek ekranlarda 6 Aralık Pazar, 11.30
+olarak gösterilir. Bowling önerisi başka bir buluşma için listede tutulur.
+
+Senaryoda öne çıkan fayda:
+Farklı kişilerin önerileri ortak bir alanda görülebilir; seçilen aktivitenin
+tarihi, ilgili içerikle birlikte takip edilebilir.
+
+İçerikte kullanılabilecek örnek cümle:
+"Hafta sonu fikirlerini aynı yerde toplayın. Piknik de bowling de listenizde
+dursun; yapacağınız planın gününü birlikte belirleyin."
+
+Seçilen ekranlar:
+  temsili_ekranlar/arkadaslar_ana_sayfa_v1.png
+  temsili_ekranlar/arkadaslar_listeler_v1.png
+
+Her iki senaryo da kurgusal kullanım örneğidir. Kişiler, içerikler ve tarihler
+gerçek bir kullanıcı deneyiminin veya gerçekleşmiş etkinliğin kanıtı değildir.
+
+7. Görsel kimlik ve seçilen malzemeler
+
+Marka adı: WeDo.
+Ana zemin: Warm Alabaster, #F6F4F0.
+Vurgu rengi: Warm Bronze, #9E7F60.
+Logo: Mevcut çift yer imi kurdelesi simgesi ve WeDo yazılı logosu.
+
+Mevcut kimliğin açık zeminleri ve bronz vurguları korunur. Başlıkların okunaklı
+olması ve uygulama ekranlarının rahat incelenebilmesi önceliklidir. Instagram,
+LinkedIn ve blogda aynı ürün adı, temel mesaj ve görsel kimlik kullanılır.
+
+Seçilen özgün marka dosyaları:
+  C:\Users\duran\Desktop\WeDo\docs\images\brand-logo.png
+  C:\Users\duran\Desktop\WeDo\docs\images\app-icon.png
+
+Senaryo ekranları, bu dosyanın yanındaki "temsili_ekranlar" klasöründedir.
+Dört PNG'nin her biri 853 × 1844 piksel boyutundadır. Gerçek WeDo ana sayfa
+ve liste ekranları referans alınarak, alan adları ve örnek içerikler kullanıcı
+talebiyle AI destekli düzenlenmiştir. İçerik fotoğrafları da AI üretimidir.
+Özgün ekranların dosyaları korunmaktadır.
+
+Bu ekranlar içerik tasarımlarında kullanılacak görsel malzemelerdir. Projenin
+zorunlu üç sosyal medya görseli, ilerleyen aşamada mesajları ve kompozisyonlarıyla
+ayrıca hazırlanacaktır.
+
+Teslimde kullanılacak açıklama:
+"Gerçek WeDo ekranları üzerinden temsili kullanım için düzenlenmiştir.
+Örnek kullanıcılar ve içerik fotoğrafları kurgusaldır."
+
+8. Anlatım ilkeleri
+
+Metinlerde kullanıcının yapabileceği eylem ve bunun günlük hayattaki karşılığı
+anlatılır. "Ortak listene kaydet" ve "Bir tarih belirle" gibi açık ifadeler
+kullanılır. Instagram'da kısa kullanım anlarına, LinkedIn'de çözülen probleme
+ve ürün yaklaşımına, blogda ise adımları açıklayan örneklere yer verilir.
+
+Kolay kullanım ve sade planlama, içeriklerde doğrudan sahiplenilir. Görseller
+ve kullanım örnekleri bu vaadi destekler; rakiplere göre ölçülmüş bir hız veya
+işlem sayısı üstünlüğü eklenmez.
+
+Uygulamanın bütün planları gerçekleştireceği, ilişkileri iyileştireceği veya
+ölçülmüş bir süre kazandırdığı iddia edilmez. Kullanıcı sayısı, indirme miktarı,
+mağaza puanı ve kullanıcı yorumları doğrulanmadan kullanılmaz. Geliştiriciye
+ait deneyimler, yalnızca Duran'ın kendi açıklamalarına dayanır.
+
+Bu projede yapay zekâ, WeDo'nun içeriklerinin hazırlanmasında kullanılacaktır.
+WeDo'nun kendisi, doğrulanmış bir ürün özelliği olmadan "yapay zekâlı planlama
+uygulaması" olarak tanıtılmayacaktır.
+
+9. Kaynak ve doğrulama notları
+
+İnceleme tarihi: 10 Aralık 2026.
+Kapsam: Yerel ürün açıklamaları, kaynak kod, özgün marka dosyaları ve ekranlar.
+
+Aşağıdaki yollar C:\Users\duran\Desktop\WeDo klasörüne göredir:
+
+  README.tr.md
+    Ürün açıklaması, ortak kaydetme/planlama çerçevesi ve marka kimliği.
+
+  frontend/src/features/sharing/ShareIntentNavigator.tsx
+  frontend/src/app/(share)/compose.tsx
+    Gelen paylaşımın kaydetme akışına yönlendirilmesi; alan/liste seçimi.
+
+  frontend/src/app/list/create.tsx
+    Kullanıcının adlandırdığı listelerin oluşturulması.
+
+  frontend/src/components/domain/ItemCommentsSection.tsx
+    İçerik yorumlarının listelenmesi, oluşturulması ve kullanıcının kendi
+    yorumlarını düzenleme/silme işlemleri.
+
+  frontend/src/features/plans/PlanSheet.tsx
+    İçeriğe bağlı plan oluşturma/düzenleme; tarih ve saat seçimi.
+
+  frontend/src/features/plans/PlanCard.tsx
+    Tarih, plan durumu, takvime ekleme, tamamlama ve iptal kontrolleri.
+
+  frontend/src/design-system/colors.ts
+    #F6F4F0 zemin ve #9E7F60 bronz renk değerleri.
+
+  docs/images/brand-logo.png
+  docs/images/app-icon.png
+    Görsel olarak incelenen mevcut logo ve ikon.
+
+  docs/yeniSS/WhatsApp Image 2026-11-28 at 21.46.51 (2).jpeg
+  docs/yeniSS/WhatsApp Image 2026-11-28 at 21.46.51 (5).jpeg
+    Temsili düzenlemelerin dayandığı özgün ana sayfa ve liste ekranları.
+
+Kullanıcı, son güncellemenin App Store'da yayımlandığını bildirmiştir.
+Bu özette mağaza sürümü, yayın tarihi veya mağaza performansı iddiası yer almaz;
+bunlar tanıtımda kullanılacaksa canlı mağaza kaydından ayrıca doğrulanır.
+
+Sonraki aşama: Bu ürün çerçevesine göre 3–5 rakibi kaynaklarıyla incelemek ve
+marka stratejisini hazırlamak. Hedef kitle ve marka konumu araştırma sonrasında
+netleştirilecek; mevcut tanımlar nihai marka stratejisinin yerine geçmeyecektir.

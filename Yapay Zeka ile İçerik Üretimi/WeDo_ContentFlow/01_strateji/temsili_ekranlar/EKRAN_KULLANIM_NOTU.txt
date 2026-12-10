@@ -1,0 +1,58 @@
+WEDO — TEMSİLİ SENARYO EKRANLARI v1
+10 Aralık 2026
+
+Bu dört görsel kullanıcının açık talebiyle, mevcut WeDo ekranları temel alınarak
+yerleşik Imagegen aracıyla düzenlenmiştir. Alan/üye adları, örnek içerikler,
+liste adları, küçük fotoğraflar ve arkadaş örneğindeki plan tarihi değiştirilmiştir.
+Kişiler, üyelikler, yerler ve planlar kurgusaldır; gerçek kullanıcı hikâyesi değildir.
+
+Kaynak ekranlar:
+  C:\Users\duran\Desktop\WeDo\docs\yeniSS\
+    WhatsApp Image 2026-11-28 at 21.46.51 (2).jpeg  [Ana sayfa]
+    WhatsApp Image 2026-11-28 at 21.46.51 (5).jpeg  [Listeler]
+
+ÇİFTLER — Elif & Deniz
+  Üyeler: Elif ve Deniz.
+  Sahil kahvesi: Gidilecek Yerler listesindeki kafe fikri; 4 Aralık Cuma 11:30.
+  Evde pizza akşamı: Birlikte Yapılacaklar listesinde evde aktivite fikri.
+  İzlenecekler ve Yapılacaklar listeleri boş örnek olarak bırakıldı.
+  Dosyalar: ciftler_ana_sayfa_v1.png, ciftler_listeler_v1.png.
+
+ARKADAŞLAR — Hafta Sonu Ekibi
+  Üyeler: Ece ve Mert; iki kişilik örnek arkadaş grubu.
+  Pazar pikniği: Gidilecek Yerler listesindeki fikir; 6 Aralık Pazar 11:30.
+  Bowling akşamı: Hafta Sonu listesindeki aktivite fikri.
+  İzlenecekler ve Yapılacaklar listeleri boş örnek olarak bırakıldı.
+  Dosyalar: arkadaslar_ana_sayfa_v1.png, arkadaslar_listeler_v1.png.
+
+Tarihler örnek veridir; gerçekleşmiş etkinlik veya ileride yapılacak yayın değildir.
+
+DEĞİŞTİRİLMEYEN AMAÇ
+  Gerçek uygulamanın krem/bronz kimliği, ekran hiyerarşisi, ana sayfa ve liste
+  düzeni, mevcut gezinme ve eylemler referans alındı. Yeni bir ürün işlevi eklenmedi.
+  Uygulama kodu veya canlı veriler değiştirilmedi; kaynak JPEG'ler korunuyor.
+
+ÜRETİM VE İSTEM ÖZETİ
+  Araç: Yerleşik Imagegen (CLI veya ücretli haricî API kullanılmadı).
+  Ana sayfa istemleri: Gerçek ekranı düzenle; arayüzü yeniden tasarlama;
+    yalnızca örnek kişi/alan/içerik adlarını, avatar harflerini ve içerik
+    fotoğraflarını senaryoya göre değiştir; Türkçe metinleri koru.
+  Çift düzeltmesi: Davet bekleniyor durumunu Elif · Deniz ve D avatarıyla eşleştir.
+  Liste istemleri: Gerçek liste ekranını düzenle; ilgili ana sayfadaki
+    senaryo ve kafe/pizza veya piknik/bowling fotoğraflarını referans al;
+    liste kapaklarını ve adlarını tutarlı eşleştir; butonları/sekme düzenini koru.
+  Kafe, pizza, piknik ve bowling fotoğrafları AI üretimidir; belirli bir gerçek
+  işletmenin veya gerçek bir Instagram içeriğinin kanıtı olarak kullanılmaz.
+  Ekrandaki Instagram/Reels rozetleri ve oynat simgeleri mevcut arayüzün parçasıdır;
+  bu rozetler örnek fotoğrafların Instagram'dan alındığı anlamına gelmez.
+
+DOĞRULAMA VE KULLANIM
+  Üretilen ekranlar görsel olarak incelendi; isim, içerik ve liste eşleşmeleri
+  kontrol edildi. AI ile düzenlendiği için piksel düzeyinde kaynakla eşit değildir;
+  fotoğraf kırpımları ve küçük görsel ayrıntılarda fark olabilir.
+  Nihai kampanya kullanımı için v1 adaylarıdır; kullanıcının görsel kabulü henüz yok.
+  Bunlar finalde istenen üç bağımsız sosyal medya görselinin yerine sayılmamıştır.
+
+Canva/rapor açıklaması:
+  "Gerçek WeDo ekranları üzerinden temsili senaryo için düzenlenmiştir.
+   Örnek kullanıcılar ve içerik fotoğrafları kurgusaldır."

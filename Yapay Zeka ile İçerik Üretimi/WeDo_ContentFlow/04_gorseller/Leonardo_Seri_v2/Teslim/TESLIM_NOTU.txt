@@ -1,0 +1,28 @@
+WEDO — ONAYLANAN GÖRSEL SERİSİ
+10 Aralık 2026
+
+G01_Link_Fikri_1080x1350.png
+  Instagram / SM01 / O linki kim atmıştı?
+G02_Piknik_Afisi_1080x1350.png
+  Instagram / SM02 / Pazar planı belli.
+G03_Ortak_Plan_1080x1350.png
+  LinkedIn / SM03 / Fikirler ortak. Planlar belli.
+
+Üçü de 1080×1350 PNG. Onaylanan Leonardo kompozisyonları korunarak
+son çıktı çerçevesi ayarlandı; üst marka alanında özgün WeDo logosu
+250 px genişlikte, x72/y54 konumunda aynı biçimde yerleştirildi.
+Bu son işlem yerel çıktı/marka katmanı düzenidir; yeni AI üretimi yapılmadı.
+Sınırlı dikey kenar kırpımı metinleri kesmez. Kaynak JPG dosyaları değiştirilmedi;
+SHA-256 karşılaştırmasıyla doğrulandı. Ölçüler ve format programatik kontrol edildi.
+Üç görselin telefon genişliğindeki önizlemeleri ve çıktı düzeni incelendi.
+
+Eşleşen son metinler:
+03_icerikler/WeDo_Sosyal_Medya_Metinleri.pdf
+03_icerikler/WeDo_Sosyal_Medya_Metinleri.docx
+PDF'nin üç sayfası render edilerek kontrol edildi. Word uygulaması içindeki
+sayfa yerleşimi kontrol edilmedi. Blog yazısı bu aşamada değiştirilmedi.
+Görseldeki piknik ve kart verilerinin temsili olduğu paylaşım metnine eklendi.
+Tüm üretim kaynakları üst klasördeki URETIM_VE_KULLANIM_NOTU.txt içindedir.
+
+Fiziksel cihaz testi veya yayımlama yapılmadı. Aşama 6 tamamlandı.
+Sonraki aşama: 15–20 saniyelik video ve Türkçe TTS seslendirme.

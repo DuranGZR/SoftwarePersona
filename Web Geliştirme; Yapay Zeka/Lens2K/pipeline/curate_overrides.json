@@ -1,0 +1,21 @@
+{
+  "comment": "İsteğe bağlı manuel kürasyon listesi. 'include_ids' zorunlu eklenecek TMDB film ID'lerini, 'exclude_ids' hariç tutulacak ID'leri içerir.",
+  "include_ids": [
+    101,
+    157336,
+    27205,
+    496243,
+    129,
+    278,
+    238,
+    155,
+    680,
+    244786,
+    19995,
+    405774,
+    28055,
+    385687
+  ],
+  "exclude_ids": [],
+  "without_genre_ids": [10770]
+}

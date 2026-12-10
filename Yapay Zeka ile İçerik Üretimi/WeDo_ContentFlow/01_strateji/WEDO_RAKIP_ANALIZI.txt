@@ -1,0 +1,206 @@
+WeDo için rakip ve alternatif çözüm analizi
+İnceleme tarihi: 10 Aralık 2026
+
+Kapsam
+
+Çiftler ve arkadaş gruplarının bağlantı toplama, ortak fikir geliştirme ve
+planlama ihtiyaçları açısından beş ürün incelendi. İki ürün doğrudan rakip,
+üç ürün ise ihtiyacın farklı bölümlerini karşılayan alternatif olarak ele alındı.
+Bu sınıflandırma, WeDo'nun iletişim stratejisine yönelik değerlendirmemizdir;
+ürünlerin kendi kullandıkları resmî kategori veya pazar payı sıralaması değildir.
+
+Yalnızca resmî ürün ve yardım sayfaları kullanıldı. Fiyat, kullanıcı sayısı,
+performans ve bütün özellikleri kapsayan bir karşılaştırma yapılmadı. Bir
+özelliğin incelenen sayfada görünmemesi, üründe bulunmadığının kanıtı sayılmadı.
+Rakip uygulamalarda hesap açılmadı ve uygulamalı test yapılmadı.
+
+1. Cupla
+
+Sınıf: Yakın doğrudan rakip.
+Hedef kitle: Birlikte yaşamını ve zamanını planlayan çiftler.
+
+Doğrulanan özellikler: Ortak takvim, yapılacaklar listeleri, buluşma planlama
+ve ortak istek listeleri. Resmî yardım sayfası, TikTok, Instagram ve web
+bağlantılarının paylaşım menüsüyle istek listesine aktarılabildiğini açıklıyor.
+
+İletişim dili: Birlikte yaşamın düzenlenmesi ve çiftlerin ortak zamanına odaklanan,
+partner ilişkisini doğrudan merkeze alan bir anlatım.
+
+WeDo açısından sonuç: Ortak kaydetme ile çiftlerin planlamasını birleştirmek
+tek başına benzersizlik iddiası olamaz. WeDo'nun bu projedeki anlatımı, çiftler
+ve arkadaş gruplarına yönelik somut kullanım örnekleriyle kurulmalıdır. Cupla'nın
+arkadaşlara salt okunur liste bağlantısı paylaşımı da vardır; bu nedenle
+"Cupla'da arkadaşlarla hiçbir paylaşım yok" gibi bir çıkarım yapılmamalıdır.
+
+Kaynaklar:
+  [C1] The Cupla App
+  https://cupla.app/the-app
+  İncelenen bölümler: Shared Calendar, To-dos & Lists, Date Planner, Wishlists.
+  [C2] What are Cupla's features?
+  https://cupla.app/help/en/articles/15162036-what-are-cupla-s-features
+  İncelenen bölümler: Shared Calendar, Wishlists ve Date Planner.
+
+2. WeDo (Naufal Rashif)
+
+Sınıf: Doğrudan rakip.
+Kimlik: Kullanıcının ekran görüntüsünde "WeDo: Çiftler İçin Liste" başlığıyla
+görünen, Naufal Rashif tarafından yayımlanan uygulama. ABD mağazasında adı
+"Couple Bucket List: WeDo" olarak geçiyor. App Store kimliği 6754621518.
+Bu projeye konu olan Duran Gezer'in WeDo uygulamasıyla aynı ürün değildir;
+bizim mağaza bağlantımızın kimliği 6823755849'dur.
+
+Hedef kitle: Birlikte buluşma ve aktivite planlayan çiftler; mağaza açıklamasında
+uzak mesafe ilişkileri ve bireysel kullanım da anılıyor.
+
+Doğrulanan ürün kapsamı: Resmî site TikTok, Reels ve Maps bağlantılarının
+ortak listeye aktarılmasını, yerlerin ortak haritada gösterilmesini,
+"Decide for Us" ile bir yer seçimini ve tamamlanan aktivitelerin fotoğraflı
+anılara dönüşmesini anlatıyor. App Store açıklamasında AI ile bağlantı
+ayrıntılarını çıkarma, ortak takvim, hatırlatıcılar, ana ekran widget'ları
+ve sosyal medya hikâye şablonları da yer alıyor. Bunlar geliştiricinin ürün
+açıklamalarıdır; uygulama içinde tarafımızca test edilmedi.
+
+İletişim dili: Çiftlerin birbirine gönderdiği fikirleri ortak deneyime ve
+anıya dönüştürme. Kaydetmeden sonra harita, seçim ve anı biriktirme akışına
+uzanan bir ürün hikâyesi kullanıyor.
+
+WeDo açısından sonuç: Mesajlarda kalan bağlantıları ortak planlara dönüştürme
+problemi ve anlatımı, bizim ürünümüzle açık biçimde örtüşüyor. Bu ürün yalnızca
+bir liste alternatifi olarak değil, ana rakiplerden biri olarak izlenmelidir.
+Bizim içerik projesinde ortak liste, içerik altındaki konuşma ve tarih belirleme
+adımları gösterilecek; çift ve arkadaş senaryoları birlikte kullanılacaktır.
+Rakibin hiçbir grup paylaşımı sunmadığı gibi doğrulanmamış bir iddia kurulmaz.
+
+Karmaşıklık değerlendirmesi:
+Kullanıcının ilk izlenimi, rakibin ürünü karmaşıklaştırdığı yönündedir. Resmî
+tanıtımda harita, anılar, widget ve karar seçimi gibi daha geniş bir özellik
+kümesi görülmesi, bu izlenimi açıklayabilecek bir kapsam farkıdır. Kullanımın
+zor olduğu veya daha fazla adım gerektirdiği ise ölçülmemiştir. Bu nedenle
+raporda "kullanımı karmaşık" yerine "daha geniş özellik kapsamı" yazılır.
+WeDo için kolaylık ve sadelik, kullanıcı tarafından onaylanan temel marka
+vaadidir: "WeDo, birlikte kaydetmeyi ve plan yapmayı kolaylaştırır."
+Bu vaat, ortak liste ve tarihli plan akışıyla gösterilir; testle kanıtlanmış
+rakip üstünlüğü olarak sunulmaz.
+
+Adlandırma ve kaynak ayrımı:
+İç analizde her yerde "WeDo (Naufal Rashif)" adı kullanılır. Bizim logo ve
+ekranlarımız rakibin malzemeleriyle karıştırılmaz. Kampanya bağlantılarında
+bizim uygulamanın doğru App Store adresi esas alınır. Bu kimlik ayrımıdır;
+marka hakkı veya hukuki durum hakkında bir değerlendirme yapılmamıştır.
+
+Kaynaklar (10 Aralık 2026):
+  [W1] Couple Bucket List: WeDo, App Store ABD
+  https://apps.apple.com/us/app/couple-bucket-list-wedo/id6754621518
+  İncelenen bölümler: Açıklama, geliştirici adı ve sürüm notları.
+  Türkiye mağaza sayfası araştırma aracında açılamadığı için ABD kaydı kullanıldı.
+  [W2] WeDo resmî sitesi
+  https://thewedoapp.com/
+  İncelenen bölümler: Bağlantı kaydetme, ortak liste, harita, seçim ve anılar.
+  [W3] WeDo, Google Play
+  https://play.google.com/store/apps/details?id=com.afmar.tandem
+  İncelenen bilgi: Ürün adı ve Naufal Rashif geliştirici kimliği.
+  [W4] Kullanıcının sağladığı mağaza ekran görüntüsü
+  Yerel kaynak: C:\Users\duran\.codex\codex-remote-attachments\01a25e17-40b5-76f0-92ae-b21b4760f1c5\C52834A0-3B91-4271-B0F6-61212B7BCCF2\1-Fotoğraf-1.jpg
+  Görünen bilgi: Türkçe ürün adı, geliştirici ve 5.0.56 sürüm başlığı.
+  Mağaza puanı, yorum sayısı ve göreli tarih bilgisi karşılaştırmada kullanılmadı.
+
+3. Raindrop.io
+
+Sınıf: Bağlantı düzenleme ve ortak koleksiyon alternatifi.
+Hedef kullanım: İnternette bulunan kaynakların düzenlenmesi ve paylaşılması.
+
+Doğrulanan özellikler: Koleksiyonlar, etiketler/filtreler ve koleksiyona üye
+davet ederek birlikte çalışma. Yardım sayfası, düzenleme yapabilen üye ve
+salt okunur erişim rollerini ayırıyor. Ana sayfada yer imlerine hatırlatıcı
+ekleme de anlatılıyor; bu yetenek yokmuş gibi bir karşılaştırma yapılmamalıdır.
+
+İletişim dili: Yer imi düzeni, içerikleri yeniden bulma ve farklı cihazlardan
+erişim gibi işlevsel faydalara odaklanıyor.
+
+WeDo açısından sonuç: "Bağlantılarını aynı yerde tut" mesajı bu kategoride
+yaygındır. WeDo anlatımında bağlantının belirli kişilerle birlikte yapılacak
+bir kahve veya piknik planına nasıl bağlandığı gösterilmelidir.
+
+Kaynaklar:
+  [R1] Raindrop.io ana sayfası
+  https://raindrop.io/
+  İncelenen bölümler: Organize with ease, Edit together ve Reminders.
+  [R2] Members
+  https://help.raindrop.io/collaboration
+  İncelenen bölümler: Inviting members ve Setting permissions.
+
+4. Pinterest
+
+Sınıf: Görsel fikir toplama ve ortak pano alternatifi.
+Hedef kullanım: Fikirleri görsel panolarda saklama ve başkalarıyla geliştirme.
+
+Doğrulanan özellikler: Grup panosuna kişi daveti, ortak Pin ekleme/düzenleme,
+yorum/tepki yetkileri ve favori Pin filtreleme. Yardım sayfası, bazı özelliklerin
+yalnızca iOS'ta bulunabileceğini belirtiyor; platform eşitliği varsayılmadı.
+
+İletişim dili: Fikirleri saklama, paylaşma ve plan geliştirme etrafında kurulu.
+
+WeDo açısından sonuç: Birlikte fikir biriktirme de tek başına ayırt edici
+bir vaat değildir. Kampanyada fikir kartının ortak listeye ve tarihli plana
+bağlanmasını, WeDo'nun kendi ekranları üzerinden açıkça göstermek daha uygundur.
+Bu öneri, Pinterest'te herhangi bir planlama işlevi bulunmadığı iddiası değildir.
+
+Kaynaklar:
+  [P1] Create and manage group boards
+  https://help.pinterest.com/en/article/group-boards
+  İncelenen bölümler: Grup panosuna davet ve katılımcı yetkileri.
+  [P2] All about Pinterest
+  https://help.pinterest.com/en/guide/all-about-pinterest
+  İncelenen bölümler: Create Pins ve Create boards.
+
+5. TimeTree
+
+Sınıf: Ortak takvim ve grup koordinasyonu alternatifi.
+Hedef kullanım: Aile, arkadaş ve diğer grupların programlarını paylaşması.
+
+Doğrulanan özellikler: Grup bazlı ortak takvimler, üye daveti ve etkinlik
+ayrıntılarında yorum/görsel paylaşımı. Genel Calendar Chat özelliğinin sona
+erdiği açıklanıyor; etkinlik yorumlarıyla bu eski özellik birbirine karıştırılmadı.
+
+İletişim dili: Ortak takvimde planları bir arada görme ve grup koordinasyonu.
+
+WeDo açısından sonuç: Grup planlama ve etkinlik etrafında iletişim kurma da
+mevcut alternatiflerde bulunuyor. WeDo kampanyasının başlangıç noktası,
+internette karşılaşılan belirli bağlantının ortak listede saklanması olmalıdır.
+TimeTree'nin bütün bağlantı ve not yetenekleri hakkında bir eksiklik iddiası yoktur.
+
+Kaynaklar:
+  [T1] TimeTree ana sayfası
+  https://timetreeapp.com/intl/en
+  İncelenen bölüm: Group-based calendar sharing.
+  [T2] How to attach images and comment events after creating an event?
+  https://support.timetreeapp.com/hc/en-us/articles/203005559-How-to-attach-images-and-comment-events-after-creating-an-event
+  İncelenen bölüm: Etkinlik ayrıntılarında görsel ve yorum alanı.
+  [T3] Important: Termination of the Calendar Chat
+  https://timetreeapp.com/intl/en/newsroom/2024-12-02/calendar_talk_close
+  İncelenen bilgi: Genel sohbetin kapanması ve etkinlik yorumlarının sürmesi.
+
+Stratejiye aktarılacak kararlar
+
+1) WeDo, "çiftler ve arkadaşlar için ortak kaydetme ve planlama" ifadesiyle
+   tanımlanacak. Bu ifade ürünün odağını anlatır; rakiplerde bulunmadığı söylenmez.
+2) Ana mesaj: "Birlikte kaydet, birlikte planla."
+   Temel marka vaadi: "WeDo, birlikte kaydetmeyi ve plan yapmayı kolaylaştırır."
+   Destekleyici söylem: "Birlikte yapacaklarınızı planlamanın sade yolu."
+3) Ana kullanım akışı: Bağlantıyı kaydet, ortak listede bul, içerik altında
+   konuş ve bir tarih belirle. Seçim kullanıcıların kararıdır; otomatik bir
+   oylama veya ortak uygunluk motoru varmış gibi gösterilmez.
+4) Elif ve Deniz'in kahve planı ile Ece ve Mert'in piknik planı birlikte
+   kullanılarak iki hedef kitlenin aynı ürün akışını nasıl kullandığı gösterilecek.
+5) Rakip ürünleri küçümseyen, Türkiye'de ilk/tek olduğunu söyleyen veya test
+   edilmemiş hız/kullanım kolaylığı üstünlükleri kuran ifadeler kullanılmayacak.
+6) Blog, Instagram ve LinkedIn'de kullanıcı ihtiyacı aynı kalacak; anlatımın
+   uzunluğu ve ayrıntısı kanala göre değişecek.
+7) WeDo (Naufal Rashif) ve Cupla doğrudan rakip olarak değerlendirilecek.
+   Rakibin geniş özellik kapsamına karşı bizim iletişimimiz belirli bir
+   kullanım akışına odaklanacak. "Daha sade olduğu kanıtlandı" denmeyecek.
+8) Aynı adlı rakiple karışmayı azaltmak için mevcut WeDo logosu, çiftler ve
+   arkadaşlar anlatımı ve doğru mağaza bağlantısı tutarlı kullanılacak.
+
+Bu kararlar içerik projesinin stratejik tercihleridir; kullanıcı araştırmasıyla
+ölçülmüş sonuçlar veya ticari başarı tahmini olarak sunulmaz.

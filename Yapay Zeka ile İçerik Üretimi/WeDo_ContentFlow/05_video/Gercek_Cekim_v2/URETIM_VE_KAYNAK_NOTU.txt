@@ -1,0 +1,69 @@
+WEDO — GERÇEK ÇEKİM REKLAM DENEMESİ v2
+10 Aralık 2026
+
+Durum: Kullanıcının değerlendirmesini bekleyen stil ve kurgu denemesi.
+Önceki görsel/kurgu/TTS serisi kullanıcı tarafından beğenilmedi.
+Bu çalışma önceki videonun kullanıcı tarafından kabul edildiği anlamına gelmez.
+
+ÇIKTILAR
+WeDo_Gercek_Cekim_18sn_v2.mp4 — 18 saniye, 1920×1080, 25 fps, H.264/AAC.
+WeDo_Ekran_Yerlestirme_Test_4sn.mp4 — 4 saniyelik ayrıntı testi.
+WeDo_Gercek_Cekim_12_Kare_Kontrol.jpg — kodlanmış dosyadan kare örnekleri.
+TEKNIK_KONTROL.json — ölçülen süre, çözünürlük, ses ve izleme verileri.
+Referansla aynı yatay 16:9 kadraj seçildi. Dikey 9:16 uyarlama yapılmadı.
+
+KURGU
+00,0–02,4: İki kişi ve telefonları; “Hafta sonu ne yapsak?”
+02,4–05,0: Gerçek el ve telefon yakın planı; WeDo ortak listeleri.
+05,0–07,8: İki ekranda WeDo; “Fikirlerimiz aynı yerde.”
+07,8–11,4: Piknik ortamında WeDo tarihli plan ekranı.
+11,4–14,2: Planın yakından görünümü; “Şimdi sıra birlikte yapmakta.”
+14,2–18,0: Özgün WeDo logosu, marka sözü ve App Store çağrısı.
+Önceki robotik TTS kullanılmadı. Bu sürüm müzikli ve seslendirmesizdir.
+
+GÖRÜNTÜ KAYNAKLARI — FIRMBEE.COM / PEXELS
+İki kişi / iki telefon:
+https://www.pexels.com/video/two-people-holding-smart-phones-with-green-screens-9613228/
+Telefon yakın planı:
+https://www.pexels.com/video/a-person-using-mobile-phone-9553125/
+Piknikte telefon:
+https://www.pexels.com/video/a-cellphone-on-a-picnic-blanket-9707484/
+Lisans: https://www.pexels.com/license/
+Pexels lisansı ücretsiz düzenlemeye ve reklam kullanımına izin verir.
+Kişilerin veya markaların ürünümüzü onayladığı ima edilmemelidir.
+Görüntüdeki kişiler gerçek WeDo müşterileri veya kullanıcı tanıklığı değildir.
+Araştırmada indirilen Anete Lusina 6353638 çekimi bu videoda kullanılmadı.
+
+MÜZİK
+Look At The Bright Side — Michael Ramir C. / Mixkit, eser 964.
+Kaynak: https://mixkit.co/free-stock-music/easy-listening/
+Lisans: https://mixkit.co/license/modal/musicFree/
+Stock Music Free License; sosyal medya, çevrimiçi reklam ve eğitim kullanımına
+izin verir. TV/radyo, video oyunları ve tek başına müzik dağıtımı kapsam dışıdır.
+Teslim ZIP’i bağımsız müzik veya ham stok klipleri içermez.
+Kaynak müziğin ilk 18 saniyesi, kısa giriş/çıkış ve seviye düzenlemesiyle kullanıldı.
+
+UYGULAMA EKRANLARI
+01_strateji/temsili_ekranlar/arkadaslar_ana_sayfa_v1.png
+01_strateji/temsili_ekranlar/arkadaslar_listeler_v1.png
+Bu kaynaklar önceki gerçek WeDo ekranlarına dayanan AI ile uyarlanmış,
+kurmaca kişi ve plan bilgileri içeren temsili raster görüntülerdir.
+Ürün arayüzü bu videoda yeniden üretilmedi. Fotoğraflanmış telefon düzlemine
+perspektif dönüşümüyle yerleştirildi; parmaklar ve çerçeve önde korundu.
+Ekranlar hareketli kamera çekimine yerleştirilen temsili görüntülerdir;
+canlı uygulama testi veya gerçek zamanlı dokunma/yanıt kaydı değildir.
+Videoda “Temsili kullanım · Ekranlar sonradan yerleştirilmiştir.” açıklaması var.
+
+KONTROL VE MALİYET
+Örnek karelerde telefon sınırları, dokunma anı ve metinler görsel incelendi.
+450 + 100 kare ve ses akışı baştan sona teknik olarak çözümlendi.
+18 saniyelik sürümde ses yaklaşık -17,9 LUFS, true peak -1,6 dBFS.
+Bu ortamda ses girdisi desteklenmediğinden müzik işitilerek değerlendirilmedi.
+Fiziksel telefon ve sosyal medya oynatıcısı testi yapılmadı.
+Kullanıcı kalite onayı bekleniyor. Dosyalar sosyal medyada yayımlanmadı.
+Yeni ücretli abonelik, ödeme veya AI kredisi harcaması yapılmadı.
+
+YENİDEN ÜRETİM
+Ekran yerleştirme: tmp/asama8-gercek/composite.py
+Kurgu: tmp/asama8-gercek/edit_live_action.py
+Kontrol: tmp/asama8-gercek/validate_live_action.py

@@ -1,0 +1,31 @@
+{
+  "WeDo_Hikaye_v3_18sn.mp4": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 25.0,
+    "decoded_frames": 450,
+    "duration_seconds": 18.0,
+    "full_decode": "PASS",
+    "peak_dbfs": -3.88
+  },
+  "WeDo_Hikaye_v3_Ilk_8sn.mp4": {
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 25.0,
+    "decoded_frames": 200,
+    "duration_seconds": 8.0,
+    "full_decode": "PASS",
+    "peak_dbfs": -3.89
+  },
+  "review": {
+    "first_app_second": 8,
+    "perspective_phone_overlay": false,
+    "auditory_review": false,
+    "user_acceptance": "pending",
+    "payment": 0
+  }
+}
