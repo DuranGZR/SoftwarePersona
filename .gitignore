@@ -9,7 +9,8 @@
 .env.*
 !.env.example
 
-# Node / Vite build & dependencies
+# Node / Vite / Vercel build & dependencies
+.vercel/
 node_modules/
 dist/
 dist-ssr/

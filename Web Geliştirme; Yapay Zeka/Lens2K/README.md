@@ -1,6 +1,7 @@
 # Lens2K — İnteraktif WebGL2 En İyi 2.000 Film Galaksisi
 
 > **Software Persona · Web Geliştirme; Yapay Zeka Projesi**  
+> **Canlı Demo:** [lens2k.vercel.app](https://lens2k.vercel.app) · **GitHub:** [DuranGZR/SoftwarePersona](https://github.com/DuranGZR/SoftwarePersona)  
 > Kürasyonlu **En İyi 2.000 Film** seçkisini sıfır backend bağımlılığıyla **60 FPS** WebGL2 küresel balık gözü (`fisheye`) mercek evreninde keşfetmenizi sağlayan etkileşimli web uygulaması.
 
 ---
