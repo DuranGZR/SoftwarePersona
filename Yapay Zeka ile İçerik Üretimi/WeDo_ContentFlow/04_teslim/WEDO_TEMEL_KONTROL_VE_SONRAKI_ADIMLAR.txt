@@ -1,0 +1,70 @@
+WEDO — GÜNCEL TESLİM KONTROLÜ
+10 Aralık 2026
+
+SON VİDEO
+Kullanıcı 30 saniyelik iPhone çerçeveli v3 kurguyu son video olarak onayladı.
+Nihai dosya: 05_video/WeDo_V01_Onayli_Final_30sn.mp4
+Dosya önceki v3 ile SHA-256 karşılaştırmasında aynıdır. İçerik değiştirilmedi.
+Seslendirme yoktur. Fon müziği ve 30 saniyelik kurgu korunur.
+
+İÇERİK KONTROL TABLOSU
+Kimlik | Marka ve ürün kontrolü | Kaynak/etik kontrolü | Durum
+B01 | Paylaş/WeDo/alan/liste/Kaydet akışı eklendi. 643 kelime. | Kurgusal örnekler belirtilir, ölçülmemiş veri yok. | Güncellendi
+SM01–03 | Tek CTA, sen hitabı ve doğrulanmış ürün işlevleri. Yeni görsel eşleşmeleri ve RTF güncel. | Eski Leonardo onay ifadesi kaldırıldı. AI açıklaması mevcut. | Metinler hazır
+G01–03 | A1/A2/A3, Leonardo serisi; 1080×1350, özgün logo ve krem/bronz tonlar. | G01 illüstrasyon, G02 temsili piknik afişi, G03 temsili plan kartı. | Kullanıcı onaylı final, 11 Aralık 2026
+V01 | Gerçek iOS/WeDo kayıt akışı ve gerçek demo ekranları. 30 sn teknik kontrol geçti. | AI insan sahnesi açıklanır. TikTok kişi bandı bulanık. Kaynaklar aşağıda. | Kullanıcı tarafından onaylanmış final
+V01 video kapsamı | Kullanıcı kararıyla 30 sn video tek nihai video teslimidir. | Ayrı kısa sürüm yapılmayacak. | Kesinleştirildi
+S01 | Fatih V1 kullanıcı tarafından son ses seçildi; ayrı MP3 aynen korundu. | Teknik çözümleme geçti; kullanıcı ses seçimini onayladı. | Hazır: 06_ses/WeDo_S01_Onayli_Final_Fatih.mp3
+Takvim | 7 gün, 1 blog, 3 sosyal metin, 3 görsel, 1 video ve 1 ayrı TTS. | Tekrar paylaşımlar yeni içerik sayılmaz; fiilî yayın yapılmadı. | Güncellendi
+Canva | 25 slaytta strateji, takvim, tam blog, gönderiler/görseller, üç video ve ayrı TTS birleştirildi. | Bağlantı izni Görüntüle; oynatım ve kayıt sonrası düzen kontrol edildi. | Hazır, 11 Aralık 2026
+
+KAYNAK NOTU — 10 ARALIK 2026
+PixVerse ücretsiz kredileri kullanıldı; ödeme yapılmadı. Şartların 4.1 maddesi
+ücretsiz çıktılar için ticari olmayan kullanım tanımlar. Bu kayıt videoya
+yayın yasağı veya ticari lisans onayı vermez.
+Kaynak: https://pixverse.ai/en/terms-of-service
+
+Mixkit Stock Music Free License:
+https://mixkit.co/license/modal/musicFree/
+Look At The Bright Side — Michael Ramir C. Müzik önceden bu kaynaktan indirildi.
+Lisans eğitim, sosyal medya videosu ve çevrimiçi reklam kullanımını kapsıyor.
+Müzik lisansı, PixVerse görüntüsündeki veya sosyal video içeriğindeki hakları çözmez.
+Kayıttaki üçüncü taraf sosyal içeriğin ticari reklam izni ayrıca teyit edilmedi.
+
+KISA ÜRETİM KANITI
+Video: PixVerse V6 ile kurgusal insan sahnesi; gerçek kayıtların yerel montajı.
+Örnek istem: Tek kişinin doğal ışıklı ev ortamında telefonda gezinmesini,
+bir fikirde durmasını ve kameranın telefona yaklaşmasını üret.
+Son düzenleme: 0.6 hız, gerçek iOS menüsü ve WeDo kaydı, iPhone çerçeveleri,
+adım yazıları, erime geçişleri, mevcut logo ve fon müziği fade'leri.
+
+G01–03: Leonardo.Ai üretimi A serisi, kullanıcı tarafından nihai seçildi.
+G01, birlikte fikirleri düzenleyen bir çiftin AI illüstrasyonudur; gerçek kullanıcı fotoğrafı değildir.
+G02, PİKNİK ve Pazar 11:30 bilgili temsili plan afişidir; gerçek etkinlik daveti veya bilet değildir.
+G03, bronz yer imi üzerinde Sahil kahvesi planını gösteren AI tasarımıdır; değişmemiş gerçek uygulama ekranı değildir.
+Özgün logo yerel katmanla eklendi. Ayrıntılar Leonardo_Seri_v2 üretim notundadır.
+
+BELGE/TABLO DOĞRULAMASI
+Blog ve sosyal metin PDF'lerinin altı sayfası görsel olarak kontrol edildi.
+DOCX metin ve bağlantı yapısı kontrol edildi; yerel LibreOffice bulunmadığından
+DOCX baskı görünümü doğrulanamadı. Teslimde görsel kontrol edilmiş PDF esas alınır.
+Takvimde video hazır sayısı 1, görsel hazır sayısı 3. Leonardo serisi seçildi.
+Durum değiştir/geri al denemesinde video sayacı 1→0→1 değişti, diğerleri korundu.
+Değişen aralıkların formül kontrolü geçti; iki sayfanın son görünümleri incelendi.
+Video baştan sona çözümlendi. Ses işitilerek kontrol edilmedi; son dinleme açık.
+
+SIRADAKİ İŞLER
+1. Yeni seslendirmeli/altyazılı videonun son miksini kullanıcıyla değerlendirmek.
+2. Hazır Canva sunumunu son kez okumak/dinlemek ve eğitim teslimini yapmak.
+
+Canva bağlantısı: https://canva.link/nksa3as26a9u3f8
+Ayrıntılar: CANVA_SUNUM_TESLIM_BILGILERI.txt. Teslim formuna gönderim veya sosyal yayın yok.
+Bu kayıt, ayrı kapsamlı isteğe bağlı AI kullanım raporu/prompt kütüphanesi değildir.
+
+GÜNCEL SESLENDİRMELİ SÜRÜM — 11 Aralık 2026
+Fatih V1 son ses olarak kullanıcı tarafından seçildi. Ana müzikli video korunur.
+05_video/Seslendirmeli altında aynı 30 sn kurgunun seslendirmeli ve gömülü
+altyazılı sürümü hazır. Ayrı SRT ve sahne zamanlaması eklendi.
+Tam çözümleme, 900 kare, 1080×1920 ve 30 sn kontrolü geçti. Miks tepe değeri
+-1.44 dBFS. Konuşmada fon müziği otomatik kısılır. Son miks işitilerek
+asistan tarafından değerlendirilmedi; yeni video kullanıcı incelemesi bekler.

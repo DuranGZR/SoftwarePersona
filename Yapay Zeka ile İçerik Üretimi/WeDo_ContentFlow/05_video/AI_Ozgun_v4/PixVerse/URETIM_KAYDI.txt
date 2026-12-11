@@ -1,0 +1,12 @@
+WEDO — GÜNCEL VİDEO ÜRETİM KAYDI
+Ana dosya: 05_video/WeDo_V01_Onayli_Final_30sn.mp4
+Kullanıcı onayı: 10 Aralık 2026. Süre 30 sn; seslendirme yok; fon müziği var.
+PixVerse ile üretilen ilk insan sahnesi kullanıldı. Gerçek WeDo paylaşım/kayıt
+ekranları yerel montajda eklendi. Ödeme yapılmadı.
+Korunan AI kaynak: WeDo_PixVerse_01_Kesif_5sn.mp4
+Korunan karakter referansı: Karakter_Mekan_Referans.png
+Müzik: 05_video/kaynaklar/mixkit-look-at-the-bright-side-964.mp3
+Ayrıntılı akış ve kaynaklar: Teslim_30sn_iPhone/OKU_Teslim_Notu.txt
+Teknik kontrol: Teslim_30sn_iPhone/Teknik_Kontrol.json
+Kaynak koşulu notu: 04_teslim/WEDO_TEMEL_KONTROL_VE_SONRAKI_ADIMLAR.txt
+Kullanılmayan ikinci AI klibi ve eski kurgu denemeleri temizlendi.

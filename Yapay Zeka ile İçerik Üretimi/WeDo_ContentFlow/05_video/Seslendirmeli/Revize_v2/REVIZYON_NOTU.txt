@@ -1,0 +1,30 @@
+WEDO SESLENDİRME VE ALTYAZI REVİZYONU — 11 ARALIK 2026
+
+BULUNAN EKSİKLER
+1. Alan/liste seçimi yalnızca yazıyla açıklanıyor, konuşmada atlanıyordu.
+2. Listeler ekranında konuşma yoktu.
+3. “Ortak listene kaydet” ifadesi Kaydet düğmesiyle daha açık eşleştirilebilirdi.
+
+YAPILAN DÜZELTMELER
+Aynı Fatih sesi, Eleven v4 ve Türkçe ayarıyla tam anlatım yeniden üretildi.
+Yeni metin: Konusma_Metni.txt. Dokuz anlatım bölümünün tamamı sesli.
+Alan ve liste seçimi 11,75–14,43 sn; Kaydet 15,80–17,42 sn;
+ortak listeler 18,80–21,22 sn aralıklarında anlatılıyor.
+Altyazılar konuşma metniyle aynı; kaynak sesin hızı değiştirilmedi.
+Özgün kurgu, geçişler, iPhone çerçevesi ve 30 saniye süre korundu.
+Fon müzikli ve fon müziksiz sürümlerde aynı görüntü/altyazı akışı var.
+Müzik, konuşma sırasında kısılır. Ayrı SRT ve zamanlanmış WAV bulunur.
+
+KORUNANLAR
+Onaylı ana video, önceki iki seslendirmeli sürüm ve onaylı S01 MP3 değişmedi.
+Yeni S02, video anlatımının revizyonudur; eski S01 onayını otomatik devralmaz.
+Canva sunumunun 15 ve 16. slaytları bu yeni sürümlerle güncellendi; kayıt sonrası oynatım kontrol edildi.
+
+KONTROL
+Yeni kaynak ve zamanlanmış konuşma yerel konuşma tanımayla kontrol edildi.
+Alan, liste, Kaydet, ortak fikirler ve planlama cümleleri tespit edildi.
+Bu kontrol işitsel doğallık değerlendirmesi değildir. Son dinleme kullanıcıya aittir.
+Ücretsiz kredilerle iki kısa üretim isteği yapıldı; ödeme/abonelik başlatılmadı.
+İlk denemedeki düğme adları apostrof ekleri yerine açık sözcüklerle yeniden yazıldı.
+Son üretim: 266 karakter, ilk alternatif. Ses ayarları: Stability %50,
+Similarity %75, Clone strength %0. Revize sürümler kullanıcı tarafından kabul edildi ve Canva sunumuna eklendi.

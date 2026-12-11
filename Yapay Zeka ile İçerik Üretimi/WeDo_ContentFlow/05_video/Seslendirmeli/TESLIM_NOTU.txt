@@ -1,0 +1,12 @@
+WEDO — SESLENDİRMELİ VE ALTYAZILI SÜRÜM
+11 Aralık 2026
+
+Dosya: WeDo_V01_Seslendirmeli_Altyazili_30sn.mp4
+30 sn, 1080×1920, 30 fps, H.264/AAC.
+Onaylı Fatih V1 kaydı aynı hızda, cümleler sahnelere yerleştirilerek kullanıldı.
+Paylaş, WeDo seçimi, kaydetme, planlama ve kapanış konuşmayla eşleştirildi.
+Altyazılar görüntüye gömüldü; ayrı SRT de verildi. Alan/liste seçimi ek ekran
+yönergesidir. Kapanışta hareketli logo ve slogan konuşmanın görsel karşılığıdır.
+Konuşmada fon müziği kısılır. Ana müzikli video ve ayrı onaylı ses değişmedi.
+Teknik kontrol geçti; yeni video ve son miks kullanıcı incelemesi bekler.
+Yeni ödeme veya dış AI üretimi yapılmadı.

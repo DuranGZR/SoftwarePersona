@@ -1,0 +1,51 @@
+WEDO CANVA SUNUMU — 11 ARALIK 2026
+
+Sunum: WeDo — Birlikte Kaydet, Birlikte Planla
+25 slayt, 16:9. Marka renkleri, mevcut logo ve seçilen A1/A2/A3 serisi kullanıldı.
+
+SUNUM BAĞLANTISI
+https://canva.link/nksa3as26a9u3f8
+Bağlantıya sahip kişiler için izin: Görüntüle. Hesap sahibi düzenleyebilir.
+Sahip düzenleme adresi: https://www.canva.com/design/DAHdZLHORPQ/OHu0Jn4Qts-HM1egS9j8Bg/edit
+
+İÇERİK DİZİNİ
+1: Kapak
+2–4: Ürün, iletişim stratejisi ve hedef kitleler
+5: Beş ürünle rakip/alternatif çözüm karşılaştırması
+6–7: Marka kimliği, dil ve içerik temaları
+8: Yedi günlük içerik takvimi
+9: Blogun SEO yaklaşımı
+10–12: Seçilen üç görsel ve eşleşen sosyal gönderiler
+13: Video hikâyesi
+14: Ana video, fon müzikli ve seslendirmesiz — 30 saniye
+15: Revize v2 tam anlatım, altyazılı ve fon müzikli video — 30 saniye
+16: Revize v2 tam anlatım, altyazılı ve fon müziksiz video — 30 saniye
+17: Onaylı Fatih V1 ayrı ses kaydı — 15,07 saniye
+18–19: İçerik kontrolü, üretim yaklaşımı ve araçlar
+20–23: 643 kelimelik blogun tam metni
+24: Kaynaklar
+25: Kapanış ve App Store bağlantısı
+
+KULLANIM
+Sunum yap düğmesiyle aç. Medya slaytlarında videoyu oynat; tarayıcı sesi engellerse
+oynatıcıya tıkla. 17. slayt metin görseli eşliğinde ayrı TTS kaydını oynatır.
+Medya sayfaları oynatım için tam slayt video olarak eklenmiştir. Diğer sayfalardaki
+metin ve tablolar Canva içinde düzenlenebilir. Özgün dikey videolar ve MP3 korunur.
+Yerel PPTX yedeği medya yer tutucularını içerir; oynatılabilir son teslim Canva'dır.
+
+KONTROL
+Yerel 25 sayfanın renderları görsel olarak incelendi; PPTX yapısal kontrolleri geçti.
+Canva'ya 25 sayfa aktarıldı. Medya yerleşimi ve kayıt sonrası düzen yeniden açılarak
+kontrol edildi; görüntüleme bağlantısı doğru tasarımı açıyor. Bağlantı izni Görüntüle.
+Canva ziyaretçi görünümünde video oynatımı görüldü; asistan sesi işiterek değerlendirmedi.
+Hesaptan çıkılmış ayrı bir oturumla erişim testi yapılmadı.
+Eski herkese açık önizleme bağlantısı güncel teslim adresi değildir; yukarıdaki bağlantı kullanılır.
+Ücretli plan/deneme başlatılmadı; ödeme yapılmadı. Teslim formuna gönderilmedi.
+
+SES VE ALTYAZI GÜNCELLEMESİ — 11 ARALIK 2026
+15 ve 16. slaytların videoları Revize_v2 dosyalarıyla değiştirildi.
+Alan ve liste seçimi dahil dokuz bölüm seslendirilir; konuşma ve altyazılar eşleşir.
+Slayt açıklamaları yeni anlatıma uyarlandı. Kaydedilen sunum yeniden açıldı;
+iki yeni video da 30 sn ve oynatılabilir olarak doğrulandı. 16. slaytta alan/liste
+seçimi altyazısı görüldü. Ana video ve 17. slayttaki ayrı S01 kaydı korundu.
+Sunum bağlantısı aynı. Yerel PPTX ilk aktarım yedeğidir; son medya güncellemesi Canva’dadır.

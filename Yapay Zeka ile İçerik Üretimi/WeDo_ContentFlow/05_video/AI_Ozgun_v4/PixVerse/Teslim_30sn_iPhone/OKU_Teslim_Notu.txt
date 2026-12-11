@@ -1,0 +1,69 @@
+WEDO — iPHONE ÇERÇEVELİ PAYLAŞ/KAYDET ANLATIMI / V3
+10 Aralık 2026 — kullanıcı tarafından son video olarak onaylandı.
+
+Kullanıcı insan bölümünü yavaşlatmayı, iPhone paylaşım menüsünü eklemeyi,
+WeDo/listeler/ana sayfa ekranlarını telefon çerçevesinde göstermeyi istedi.
+Adımların okunması için 20 saniyenin üzerine çıkılmasına açıkça izin verdi.
+Ana dosya: 05_video/WeDo_V01_Onayli_Final_30sn.mp4
+Kullanıcı kararı: 30 saniyelik bu sürüm tek nihai videodur. Ayrı kısa sürüm hazırlanmayacak.
+Eski 18 saniyelik denemeler klasör temizliğinde silindi.
+
+AKIŞ
+00:00–00:05.5 — Tek kişi telefonda gezinir, kamera yaklaşır.
+AI kaynağın ilk 3.3 saniyesi 0.6 hızda gösterilir; filigran korunur.
+00:05.5–00:08 — TikTok'ta Paylaş menüsü açılır; kişi satırı bulanıktır.
+00:08–00:11.5 — Gerçek iOS paylaşım menüsünde WeDo seçilir.
+00:11.5–00:15.5 — Gerçek WeDo uzantısında alan ve hedef liste seçilir.
+00:15.5–00:18.5 — Kaydet düğmesi ve gerçek “İçerik kaydedildi” bildirimi.
+00:18.5–00:22.5 — Gerçek uygulama listeleri, iPhone çerçevesinde.
+00:22.5–00:26.5 — Gerçek uygulama ana sayfası ve planları, aynı çerçevede.
+00:26.5–00:30 — Logo, slogan ve App Store çağrısı sırayla belirir.
+Geçişler bölüm sınırlarının iki yanına 0.48 sn yayılmıştır.
+
+EKRAN METİNLERİ
+Gördüğün bir fikir… Birlikte yapılacak bir plana dönüşsün.
+1  Paylaş’a dokun.
+2  WeDo’yu seç.
+3  Alanını ve listeni seç.
+4  Kaydet’e dokun.
+İçerik listene eklendi.
+Fikirlerin, ortak listelerinde.
+Kaydettiklerin ve planların ana sayfada bir arada.
+Birlikte kaydet, birlikte planla.
+App Store’da keşfet
+
+KAYNAKLAR / GÖRÜNTÜ DOĞRULUĞU
+İnsan sahnesi: bu proje için üretilen WeDo_PixVerse_01_Kesif_5sn.mp4.
+Bu sahne AI'dır; kaynak 576×1024, teslim 1080×1920 boyutuna büyütüldü.
+AI ile üretilmiş kaydetme sahnesi bu yeni montajda kullanılmadı.
+Paylaşım ve kayıt bölümü gerçek kayıt kaynağından alınmıştır:
+C:/Users/duran/Desktop/WeDo/output/tiktok-kullanim/source-cfr.mp4
+Önceki editin başlıkları/kapanışı ve orijinal ses kullanılmadı.
+TikTok paylaşım menüsündeki kişi/avatar/isim bandı bulanıklaştırıldı.
+Ürün genel görünüm kaynakları:
+C:/Users/duran/Desktop/WeDo/docs/yeniSS/WhatsApp Image 2026-11-28 at 21.46.51 (5).jpeg
+C:/Users/duran/Desktop/WeDo/docs/yeniSS/WhatsApp Image 2026-11-28 at 21.46.51 (2).jpeg
+Genel ekranlarda test alanı ve örnek içerikler/tarihler görünür; bunlar
+kaydetme işleminin aynı oturumunda çekilmiş ekranlar olarak sunulmaz.
+AI insan sahnesindeki temsili sosyal akış gerçek Galata videosunun kaydı değildir.
+Çerçeve, kodla hazırlanmış önden görünen iPhone benzeri cihaz çerçevesidir;
+fotoğrafik bir Apple cihaz çekimi veya Apple tarafından sağlanan varlık değildir.
+Liste ve ana sayfanın altındaki yazılar ekranın dışındadır.
+
+SES / ÜCRET
+Seslendirme yoktur. Fon: Look At The Bright Side — Michael Ramir C. / Mixkit.
+Kaynak: https://mixkit.co/free-stock-music/easy-listening/
+Lisans: https://mixkit.co/license/modal/musicFree/
+Önceden indirilen müzik yeniden kullanıldı. Başlangıç/kapanış fade'leri,
+ses düzeyi düzenlemesi ve tepe sınırlaması uygulandı. Son ölçüm JSON'dadır.
+Yeni ödeme, abonelik veya AI kredi harcaması yoktur. Yayın yapılmadı.
+
+KONTROL
+Teslim: 1080×1920, 30 fps, 900 kare, 30 saniye, H.264 + AAC.
+Tam çözümleme/kare sayısı/süre/ses tepe kontrolü Teknik_Kontrol.json'dadır.
+Seçili kodlanmış kareler ayrıca incelenir. Müzik işitilerek ve gerçek telefon
+hoparlöründe değerlendirilmedi. Kullanıcı bu kurguyu son video olarak onayladı.
+
+GÜNCEL SON VİDEO DURUMU — 10 Aralık 2026
+30 saniyelik ana kurgu kullanıcı tarafından onaylanmış finaldir.
+Üretim kaynağı ve kullanım koşulu notu: 04_teslim/WEDO_TEMEL_KONTROL_VE_SONRAKI_ADIMLAR.txt

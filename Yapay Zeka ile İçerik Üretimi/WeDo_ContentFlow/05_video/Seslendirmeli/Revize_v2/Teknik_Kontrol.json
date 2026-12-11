@@ -1,0 +1,28 @@
+{
+  "full_decode": "PASS",
+  "frames": 900,
+  "fps": 30,
+  "duration_seconds": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "audio_peak_dbfs": -1.24,
+  "voice_source": "Fatih - S02 full narration revision",
+  "voice_original_speed": true,
+  "spoken_sections": 9,
+  "burned_subtitles": true,
+  "additional_srt": true,
+  "music_ducking": true,
+  "original_video_unchanged": true,
+  "approved_voice_unchanged": true,
+  "audio_listened_by_assistant": false,
+  "narrated_video_user_approval": "approved",
+  "new_payment": 0,
+  "sha256": "dd1e37eb547719cd24d36a3e65d8bee733e30035aee183657fd4f29bb48325ea",
+  "both_variants_decoded": "PASS",
+  "identical_video_streams": true,
+  "all_subtitle_cues_spoken": true,
+  "area_and_list_selection_spoken": true,
+  "no_music_sha256": "9d664fe928f7dbe1723679ef14ce67d156060b93832be360cb0ec72f74287183"
+}

@@ -4,7 +4,7 @@ SOFTWARE PERSONA — YAPAY ZEKA İLE İÇERİK ÜRETİMİ PROJE YOL HARİTASI
 Proje Adı   : WeDo — Birlikte Kaydet, Birlikte Planla
 Hazırlayan  : Duran Gezer
 Marka      : WeDo (mevcut mobil uygulama)
-Tarih      : 10 Aralık 2026
+Tarih      : 11 Aralık 2026
 Dil        : Türkçe
 Hedef Kitle: Çiftler ve arkadaş grupları
 Kanallar   : Instagram, LinkedIn ve blog
@@ -12,6 +12,24 @@ Referans   : Bu klasördeki "Yapay Zeka ile İçerik Üretimi Proje Yönergesi.p
              (dosya adında birleşik Unicode karakterler bulunmaktadır).
 Teslim     : Paylaşılabilir Canva sunumu bağlantısı
 ================================================================================
+
+GÜNCEL DURUM — 11 Aralık 2026 / SON SES VE İKİ VİDEO SÜRÜMÜ
+Bu özet güncel durumu gösterir. Eski deneme kayıtları temizlenmiştir.
+[x] Kullanıcı onaylı ana video: 05_video/WeDo_V01_Onayli_Final_30sn.mp4
+    30 sn; 5.5 sn yavaş AI insan sahnesi; gerçek iOS Paylaş/WeDo/liste seç/
+    Kaydet/başarı; iPhone çerçeveli listeler ve ana sayfa; fon müzikli kapanış.
+    Seslendirme yok. Yeni ödeme yok. Kamuya yayın yapılmadı.
+[x] Ürün stratejisi, marka sesi ve blogun temel anlatımı bu akışla uyumlu.
+[x] Üç nihai görsel: A / Leonardo serisi. Klasör: 04_gorseller/Leonardo_Seri_v2/Teslim.
+[x] Kullanıcı kararı: 30 sn kurgu korunur; müzikli ve seslendirmeli/altyazılı iki sürüm kullanılacak. Ayrı kısa sürüm yok.
+[x] Son ses: Fatih V1 kullanıcı tarafından onaylandı. 06_ses/WeDo_S01_Onayli_Final_Fatih.mp3.
+[x] Seslendirmeli/altyazılı 30 sn sürüm hazır: 05_video/Seslendirmeli. Son miks kullanıcı incelemesi bekler.
+[ ] Temel telif/etik/ürün doğruluğu kontrolündeki açık maddeler.
+[ ] Canva sunumu, erişilebilir ekler ve görüntüleme bağlantısı.
+Sıradaki: seslendirmeli sürümün kullanıcı değerlendirmesi, son kontrol ve Canva teslimi.
+Kontrol kaydı: 04_teslim/WEDO_TEMEL_KONTROL_VE_SONRAKI_ADIMLAR.txt
+Video durumu: kullanıcı tarafından onaylanmış final. Kaynak bilgileri teslim kaydındadır.
+Nihai varlık kaydı: WeDo_ContentFlow/04_teslim/WEDO_NIHAI_VARLIKLAR.json
 
 0. ONAYLANMIŞ KARARLAR VE KAPSAM
 --------------------------------------------------------------------------------
@@ -59,7 +77,8 @@ Kapsam dışında:
 
 [4] Üretilmiş örnek içerik seti (s.6,12)
     En az 1 SEO uyumlu blog, RTF formülüyle 3 sosyal medya gönderisi,
-    marka paletine uygun 3 görsel, 15–20 saniyelik 1 tanıtım videosu,
+    marka paletine uygun 3 görsel, yönergede 15–20 sn olarak belirtilen 1 tanıtım videosu,
+    (Kullanıcı kararı: bu projede onaylı 30 sn video kullanılacak; ayrı kısa sürüm yok.)
     marka tonuna uygun 1 TTS ses kaydı.
     Karşılık: Tam metinler, PNG görseller, MP4 video ve ayrı ses dosyası;
     Canva içinde bunların kanıtları ve erişilebilir medya bağlantıları.
@@ -118,408 +137,59 @@ Doğruluk sınırı:
   * Görsellerde kullanıcı adı, e-posta, davet/QR bilgisi gibi kişisel veya
     erişim sağlayan veriler varsa paylaşılabilir örnek ekran seçilir/redakte edilir.
 
-3. ÖNERİLEN ÇIKTI DÜZENİ
+3. GÜNCEL DOSYA DÜZENİ
 --------------------------------------------------------------------------------
-Yapay Zeka ile İçerik Üretimi/
-  PROJE_YOL_HARITASI.txt                  # Bu dosya; ilerleme takibi
-  [Mevcut resmi yönerge PDF'i]
-  WeDo_ContentFlow/                       # Üretim başlayınca oluşturulur
-    01_strateji/
-      WeDo_Marka_Stratejisi.docx          # 1–2 sayfa
-      WeDo_Marka_Stratejisi.pdf
-      WeDo_Marka_Sesi_Rehberi.pdf         # 1 sayfa
-    02_takvim/
-      WeDo_7_Gunluk_Icerik_Takvimi.xlsx
-    03_icerikler/
-      WeDo_Blog.docx                     # Tam yazı + SEO başlık/açıklama
-      WeDo_Sosyal_Medya_Metinleri.docx   # 2 Instagram + 1 LinkedIn
-      gorseller/                        # 3 nihai PNG
-      video/                            # 1 nihai MP4, 15–20 saniye
-      ses/                              # 1 ayrı TTS ses kaydı
-    04_teslim/
-      WeDo_Kontrol_ve_Uretim_Kaydi.xlsx   # Kısa kontrol + araç/prompt kanıtı
-      kanitlar/                         # Son çıktılar ve üretim ekranları
-      TESLIM_BILGILERI.txt               # Canva URL ve son kontrol durumu
+WeDo_ContentFlow/
+  01_strateji/       Ürün özeti, rakip analizi, strateji, marka sesi ve senaryo ekranları.
+  02_takvim/         Güncel 7 günlük Excel takvimi.
+  03_icerikler/      Blog ve üç sosyal gönderinin PDF/DOCX dosyaları.
+  04_gorseller/      Beğenilen Leonardo serisi, yeni video uyumlu seri ve referans analizi.
+  04_teslim/        Nihai varlık listesi, temel kontrol ve kalan işler.
+  05_video/         WeDo_V01_Onayli_Final_30sn.mp4, kaynak müzik ve üretim kaynakları.
+  06_ses/           Onaylı Fatih ses dosyası; ElevenLabs üretim kayıtları.
+  07_sunum/         Canva aktarım PPTX yedeği ve sunum medyaları.
 
-Bu düzen uygulama tercihidir; resmî dosya adı zorunluluğu değildir.
-Gereksiz belge çoğaltılmaz; Canva, yerel dosyalardaki nihai içerikle aynı kalır.
-
-4. AŞAMA 1 — ÜRÜN VE GÖRSEL MALZEME SEÇİMİ
+4. ADIM ADIM İLERLEME
 --------------------------------------------------------------------------------
-Yapılacaklar:
-  [x] Mevcut WeDo açıklamasından yalnızca kullanacağımız özellikleri çıkar.
-  [x] Çiftler ve arkadaş grupları için birer kısa kullanım senaryosu oluştur.
-  [x] Yeni logo/ikon, palet ve kullanılabilir gerçek ekranları seç.
-  [x] Görsellerin güncelliğini, çözünürlüğünü ve kişisel veri durumunu kontrol et.
-  [x] İçeriklerde geçecek ürün iddialarını dosya/ekran kaynaklarıyla eşleştir.
+[x] 1. Ürün, gerçek özellikler, logo, renkler ve hedef kitleyi belirle.
+       Kaynak: 01_strateji/WEDO_URUN_VE_SENARYO_OZETI.txt
+[x] 2. 3–5 rakip incelemesi ve marka stratejisini hazırla.
+       Kaynak: 01_strateji/WEDO_RAKIP_ANALIZI.txt ve WeDo_Marka_Stratejisi.pdf
+[x] 3. Persona, marka sesi ve içerik temalarını belirle.
+       Kaynak: 01_strateji/WeDo_Marka_Sesi_Rehberi.pdf
+[x] 4. Yedi günlük içerik takvimini oluştur ve son videoyla eşitle.
+       Kaynak: 02_takvim/WeDo_7_Gunluk_Icerik_Takvimi.xlsx
+[x] 5. SEO blogunu ve RTF yaklaşımıyla üç sosyal gönderiyi hazırla.
+       Blog 643 kelime; iki Instagram, bir LinkedIn gönderisi. Kaydet adımı güncel.
+       Kaynak: 03_icerikler/ altındaki PDF/DOCX dosyaları.
+[x] 6. Üç sosyal görselin son seçimi tamamlandı: A1, A2, A3 / Leonardo serisi.
+       Nihai PNG dosyaları: 04_gorseller/Leonardo_Seri_v2/Teslim.
+       Yeni B serisi seçilmedi; teslimde kullanılmayacak.
+[x] 7a. Ana reklam kurgusunu tamamla: 30 sn, kullanıcı tarafından onaylanmış final.
+        Önce yavaş insan sahnesi, gerçek paylaşım/kayıt adımları, iPhone çerçeveli
+        listeler ve ana sayfa, fon müziğiyle marka kapanışı. Seslendirme yok.
+[x] 7b. Ana 30 sn kurgu iki sürümle kullanılacak: müzikli ve seslendirmeli/altyazılı.
+        Ayrı 15–20 sn sürüm yapılmayacak. Eski ana video değiştirilmedi.
+[x] 7c. Fatih V1 son ses olarak kullanıcı onaylı; ayrı MP3 kaydedildi.
+        Sesin hızı değiştirilmeden sahnelere dağıtıldığı 30 sn video üretildi.
+        Gömülü altyazı ve ayrı SRT var; fon müziği konuşma sırasında kısılıyor.
+        Teknik kontroller geçti; yeni videonun son işitsel değerlendirmesi bekler.
+[ ] 8. Kalan temel kontrol maddelerini tamamla.
+       Mevcut kontrol: 04_teslim/WEDO_TEMEL_KONTROL_VE_SONRAKI_ADIMLAR.txt
+       PDF sayfaları ve Excel görünümleri kontrol edildi. DOCX baskı görünümü
+       ve son ses dinlemesi açık. Kaynak bilgileri kontrol kaydında tutulur.
+[x] 9. Canva sunumu hazır: 25 slayt. Strateji, takvim, tam blog, üç gönderi/görsel,
+       üç video sürümü ve ayrı TTS eklendi. Medya oynatımı kontrol edildi.
+[x] 10a. Canva bağlantısı kaydedildi; bağlantı izni Görüntüle.
+         04_teslim/CANVA_SUNUM_TESLIM_BILGILERI.txt
+[ ] 10b. Kullanıcının son sunum okuması/dinlemesi ve eğitim teslim formuna gönderim.
 
-Tamamlanan çıktı:
-  WeDo_ContentFlow/01_strateji/WEDO_URUN_VE_SENARYO_OZETI.txt
-  Özellikler yerel kod/ekranlarla eşleştirildi; logo ve ikon incelendi.
-  Temsili ekranlar 853×1844 px; özgün dosyalar korundu. Bu aşama canlı uygulama
-  testi veya App Store sürüm doğrulaması içermez.
-
-Örnek senaryolar:
-  Çiftler: Gönderilen restoran bağlantısını ortak listeye kaydetme ve gün seçme.
-  Arkadaşlar: Hafta sonu etkinlik fikirlerini ortak listede toplayıp planlama.
-  Bunlar örnek kullanım senaryolarıdır; gerçek kullanıcı hikâyesi diye sunulmaz.
-
-Çıkış ölçütü: Metin, görsel ve videonun dayanacağı ürün bilgisi ve ekranlar hazır.
-
-5. AŞAMA 2 — 3–5 RAKİP ANALİZİ VE MARKA STRATEJİSİ
+5. KLASÖR TEMİZLİĞİ — 11 ARALIK 2026
 --------------------------------------------------------------------------------
-Yapılacaklar:
-  [x] Ortak kaydetme/listeleme/planlama ihtiyacına yakın 3–5 ürünü seç.
-  [x] Resmî ürün veya mağaza sayfalarından güncel bilgi topla; URL/tarih kaydet.
-  [x] Doğrudan rakip ve alternatif çözüm ayrımını belirt; farklı ürünleri
-       aynı işlevleri varmış gibi karşılaştırma.
-  [x] Hedef kitle, temel vaat, iletişim dili ve WeDo açısından farkı özetle.
-  [x] Neden–Kime–Ne–Nasıl çerçevesini doldur.
-  [x] Strateji özetini 1–2 sayfaya yerleştir; kısa rakip tablosu ve kimlik kartını ekle.
-
-Tamamlanan çıktılar (10 Aralık 2026):
-  WeDo_ContentFlow/01_strateji/WEDO_RAKIP_ANALIZI.txt
-  WeDo_ContentFlow/01_strateji/WeDo_Marka_Stratejisi.pdf
-  WeDo_ContentFlow/01_strateji/WeDo_Marka_Stratejisi.docx
-  WeDo (Naufal Rashif) ve Cupla doğrudan rakip; Raindrop.io, Pinterest ve TimeTree
-  alternatif çözümler olarak incelendi. Aynı adlı rakip kullanıcının paylaştığı
-  ekran üzerine eklendi; App Store kimliği 6754621518, bizimki 6823755849.
-  Rakibin daha geniş özellik kapsamı kayıtlı; "kullanımı karmaşık" yargısı
-  kullanıcı izlenimi olarak ayrıldı, uygulamalı test sonucu gibi sunulmadı.
-  Kaynak URL'leri ve erişim tarihi kayıtlı. İki sayfalık PDF görsel
-  kontrolden geçti. Word dosyasının içeriği ve kaynak bağlantıları kontrol edildi;
-  Word/LibreOffice görüntüleyicisi bulunmadığından DOCX baskı görünümü doğrulanamadı.
-  Teslimde kontrol edilmiş PDF esas alınacak; Word sürümü düzenlenebilir kopyadır.
-
-Çerçeve önerisi:
-  Neden: Paylaşılan fikirlerin kaybolmasını azaltmak ve planlamayı kolaylaştırmak.
-  Kime : Çiftler ve birlikte aktivite planlayan arkadaş grupları.
-  Ne   : Bağlantıları ortak listelerde toplama ve birlikte planlama alışkanlığı.
-  Nasıl: Günlük hayattan küçük senaryolar ve gerçek uygulama ekranları.
-
-Çıkış ölçütü: Kaynaklı rakip karşılaştırması ve açık bir marka konumu hazır.
-
-6. AŞAMA 3 — TEK SAYFALIK MARKA SESİ VE İÇERİK TEMALARI
---------------------------------------------------------------------------------
-Yapılacaklar:
-  [x] Tonu tanımla: samimi, anlaşılır, sıcak; abartısız ve teknik jargonsuz.
-  [x] Hitap ve yazım tutarlılığını belirle; kullanıcıya "sen" diye seslen.
-  [x] Kullanılacak/kaçınılacak kelimeleri ve kısa örnek cümleleri yaz.
-  [x] Instagram ve LinkedIn'de aynı marka kişiliğini koru; kanala göre ayrıntıyı değiştir.
-  [x] Rehberi tek sayfaya yerleştir; video ve TTS metninde de uygula.
-
-Tamamlanan çıktılar:
-  WeDo_ContentFlow/01_strateji/WeDo_Marka_Sesi_Rehberi.pdf
-  WeDo_ContentFlow/01_strateji/WEDO_MARKA_SESI_VE_TEMALAR.txt
-  Tek sayfalık PDF görsel olarak kontrol edildi. Düzenlenebilir metin; hitap,
-  kelime seçimi, kanal örnekleri ve dört temanın amaç/konu/CTA eşleşmesini içerir.
-  Bu örnekler, sonraki aşamalardaki nihai gönderi ve blog metinleri değildir.
-
-Önerilen 4 tema:
-  1) Mesajlarda kaybolan fikirler — problemin fark edilmesi.
-  2) Birlikte kaydetme ve düzenleme — kullanımın anlaşılması.
-  3) "Bir gün yapalım"dan tarihli plana — ürünün faydası.
-  4) Günlük kullanım senaryoları — çiftler ve arkadaşlar için örnekler.
-
-Dil örneği: "Gönderdiğin yerler mesajlarda kaybolmasın."
-Kaçınılacaklar: "Hayatınızı tamamen değiştirir", "herkes kullanıyor",
-  doğrulanmamış büyüme rakamları ve uydurma kullanıcı yorumları.
-
-Çıkış ölçütü: Tüm üretimler için tek ve uygulanabilir marka sesi referansı hazır.
-
-7. AŞAMA 4 — 7 GÜNLÜK İÇERİK TAKVİMİ
---------------------------------------------------------------------------------
-Tablo sütunları:
-  Gün | Kanal | Hedef kitle | Tema | Konu | Format | Amaç | CTA |
-  İlgili çıktı | Kısa gerekçe | Durum
-
-Başlangıç taslağı (araştırma ve üretim sırasında uyum için düzenlenebilir):
-  Gün 1 | Instagram | Çiftler      | Problem | "O link neredeydi?"
-        | Gönderi 1 + Görsel 1 | Problemi görünür kılma.
-  Gün 2 | Blog      | Her iki grup| Rehber  | Paylaşılan fikirlerden ortak plana
-        | SEO blog yazısı      | Kullanımı örneklerle açıklama.
-  Gün 3 | Instagram | Arkadaşlar  | Kullanım| Hafta sonu fikirlerini aynı yerde topla
-        | Gönderi 2 + Görsel 2 | Arkadaş grubu senaryosu.
-  Gün 4 | Instagram | Her iki grup| Demo   | Kaydet → ortak liste → planla
-        | 15–20 sn video + TTS | Ürün akışını gösterme.
-  Gün 5 | LinkedIn  | Her iki grup| Ürün   | WeDo hangi günlük ihtiyaca cevap veriyor?
-        | Gönderi 3 + Görsel 3 | Ürün amacını ve çözümünü anlatma.
-  Gün 6 | Instagram | Her iki grup| Hatırlatma | Hafta sonu için listene dön
-        | Gün 4 videosunun Story'de yeniden kullanımı; yeni içerik adedi sayılmaz.
-  Gün 7 | LinkedIn  | Her iki grup| Rehber | Ortak kaydetme ve planlama yaklaşımı
-        | Gün 2 blogunun paylaşım planı; yeni bağımsız gönderi çıktısı sayılmaz.
-
-Not: Günler planı temsil eder; yayınlandığı veya etkileşim aldığı iddia edilmez.
-Gerçek tarihler gerekiyorsa teslim takvimine göre sonradan yerleştirilir.
-
-Tamamlanan çıktı:
-  WeDo_ContentFlow/02_takvim/WeDo_7_Gunluk_Icerik_Takvimi.xlsx
-  [x] Yedi gün, kanal, hedef kitle, tema, konu ve formatla eşleştirildi.
-  [x] Her güne amaç, eylem çağrısı, çıktı kimliği ve kısa gerekçe eklendi.
-  [x] Yeni üretim ve yeniden kullanım ayrıldı; iki yeniden paylaşım yeni adet sayılmadı.
-  [x] Üretim listesinde 1 blog, 3 sosyal metin, 3 görsel, 1 video ve 1 ses planlandı.
-  [x] Durum listeleri ve canlı hazır-adet formülleri kaydedilen dosyada kontrol edildi.
-  [x] İki çalışma sayfası görsel olarak incelendi; stil ve formül kontrolleri geçti.
-  İçeriklerin üretimi henüz başlamadı. Başlangıç tarihi ve yayın saatleri atanmadı;
-  çalışma kitabı Gün 1–7 sırasını gösterir. Platformlara yayın veya zamanlama yapılmadı.
-
-Çıkış ölçütü: 7 gün dolu; her zorunlu içerik bir güne ve amaca bağlanmış.
-
-8. AŞAMA 5 — BLOG VE 3 SOSYAL MEDYA METNİ
---------------------------------------------------------------------------------
-Blog:
-  [x] Arama niyetini ve anahtar kelimeyi belirle; arama hacmi uydurma.
-  [x] Önerilen konu: "Arkadaşlarla ve partnerinle ortak plan yapmanın pratik yolu".
-  [x] Başlık, kısa SEO açıklaması, giriş, alt başlıklar, kullanım senaryoları
-       ve tek bir temel eylem çağrısı hazırla.
-  [x] Yaklaşık 600–900 kelime hedefle; bu bizim tercihimiz, resmî şart değil.
-  [x] Ürün iddialarını kaynaklarla eşleştir; kullanılmayan haricî veri ekleme.
-
-Sosyal medya:
-  [x] Toplam 3 bağımsız metin üret: 2 Instagram + 1 LinkedIn.
-  [x] Her birini ayrı RTF istemiyle üret ve marka sesi rehberinden geçir.
-  [x] Instagram'da günlük senaryo; LinkedIn'de somut ürün problemi/çözümü anlat.
-  [x] Geliştirici deneyimi veya kullanıcı geri bildirimi aktarılacaksa yalnızca
-       Duran'ın doğrulanmış açıklamalarına dayan; kişisel deneyim uydurma.
-
-RTF örneği (bizim uygulamamız):
-  Rol   : WeDo için Türkçe içerik üreten bir sosyal medya editörüsün.
-  Görev : Restoran bağlantılarını mesajlarda kaybeden çiftlere ortak listede
-          kaydetmenin faydasını anlat. Verilen özellikleri ve marka sesi rehberini
-          kullan; doğrulanmamış özellik veya başarı iddiası ekleme.
-  Format: Kısa giriş, 2–3 açıklama cümlesi ve tek CTA; Instagram açıklaması.
-
-CO-STAR, bağlam/hedef/üslup/ton/hedef kitle/çıktı biçimini ayrıntılandırmak için
-gerektiğinde kullanılabilir; ayrı bir CO-STAR belgesi teslim edilmeyecek.
-
-Çıkış ölçütü: Tam blog ve görsellerle eşleşen 3 son metin hazır.
-
-9. AŞAMA 6 — 3 MARKA GÖRSELİ
---------------------------------------------------------------------------------
-Önerilen üretim ölçüsü: 1080×1350 px dikey PNG (resmî ölçü şartı değildir).
-  Görsel 1: "O link neredeydi?" — çiftler için kaybolan bağlantı problemi.
-  Görsel 2: "Hafta sonu fikirleri aynı yerde." — arkadaşlar için ortak liste.
-  Görsel 3: "Birlikte kaydet, birlikte planla." — WeDo ürün akışı.
-
-Yapılacaklar:
-  [x] Aynı palet, logo, tipografi ve başlık hiyerarşisiyle üç tasarım oluştur.
-  [x] AI araçlarıyla görsel üretimi/düzenleme aşamasını gerçekleştir ve kaydet;
-       yalnızca mevcut ekranları yan yana koymayı AI görsel üretimi sayma.
-  [x] Gerektiğinde AI ile çevre illüstrasyonu/arka plan üret; gerçek ürün
-       ekranlarını ayrı katmanda aynen kullan. Hayalî arayüz üretme.
-  [x] Logo ve Türkçe metinleri kontrollü yerleştir; okunabilirliği telefonda incele.
-  [x] Lisanslı/telifli üçüncü taraf içerik gerekiyorsa kullanım hakkını kontrol et.
-
-Çıkış ölçütü: Birbirine ait görünen 3 okunaklı, hatasız nihai PNG.
-
-10. AŞAMA 7 — 15–20 SANİYELİK VİDEO VE TTS SESLENDİRME
---------------------------------------------------------------------------------
-Önerilen format: 1080×1920 dikey MP4; Türkçe altyazı; hedef süre 18 saniye.
-Bu ölçü/altyazı tercihtir; 15–20 saniye süresi resmî şarttır.
-
-Örnek sahne planı (metin ve gerçek ekranlarla netleştirilecek):
-  0–4 sn  : Mesajlar arasında kaybolan bir plan fikri / problem başlığı.
-  4–9 sn  : Bağlantıyı WeDo'da ortak listeye kaydetme.
-  9–14 sn : Birlikte planlama; doğrulanmış plan/tarih ekranı.
-  14–18 sn: Logo ve kısa CTA; doğrulanmış App Store yönlendirmesi.
-
-Yapılacaklar:
-  [x] Önce senaryo, sahne yazıları ve ses metnini birlikte hazırla.
-  [x] TTS metnini doğal tempoda 15–20 saniyeye uyacak uzunlukta tut.
-  [ ] Kullanım hakkı uygun, doğal Türkçe TTS sesi seç; izinsiz ses klonlama yapma.
-  [x] Araç erişimi ve maliyetini kontrol et; ücret gerekiyorsa önce kullanıcıya sor.
-  [x] Gerçek ekranlar + AI destekli sahne tasarımı/kurgu ile videoyu üret.
-  [x] Seslendirmeyi ayrı WAV/MP3 olarak sakla; videoya senkron yerleştir.
-  [x] Altyazı, kesilmeyen logo/metin, ses seviyesi ve son süreyi kontrol et.
-  [ ] Video ve ses dosyalarını baştan sona izleyip/dinleyip doğrula.
-
-Çıkış ölçütü: Oynayan 15–20 sn MP4 ve ayrıca dinlenebilir TTS dosyası.
-Yalnızca video senaryosu veya ses metni bulunması bu aşamayı tamamlamaz.
-
-Üretim notu: 18 saniyelik MP4, ayrı WAV/MP3 ve SRT hazır. Teknik kontroller
-geçti; işiterek son dinleme ve TTS yayın lisansı kontrolü Aşama 8 öncesi açık.
-
-11. AŞAMA 8 — TEMEL KONTROL VE KISA ÜRETİM KANITI
---------------------------------------------------------------------------------
-Her içerik için kontrol tablosu:
-  İçerik | Marka sesi | Ürün bilgisi/kaynağı | Telif/etik | Düzeltme | Son durum
-
-Kontroller:
-  [ ] Tüm içerikler aynı marka kişiliğini ve doğru ürün bilgisini kullanıyor.
-  [ ] Üçüncü taraf varlıkların kaynağı ve kullanım uygunluğu belli.
-  [ ] Uydurma özellik, kullanıcı yorumu, istatistik veya deneyim yok.
-  [ ] Gerçek ekranlar doğru; kişisel/veri erişim bilgileri görünmüyor.
-  [ ] Türkçe imla, görsel metinler ve altyazılar kontrol edildi.
-
-Yönergede bir belirsizlik var:
-  Kapsamlı AI kullanım raporu isteğe bağlı (s.11), ancak süreç şeffaflığı
-  puanlamada 10 puan (s.13). Kullanıcının kapsam kararına uygun olarak ayrı
-  rapor/prompt kütüphanesi oluşturulmayacak. Yalnızca zorunlu içeriklerin
-  kanıtına kısa araç–görev–örnek istem–son düzenleme bilgisi eklenecek.
-  Bu, ayrı bir ileri seviye dokümantasyon çalışmasına dönüştürülmeyecek.
-
-Çıkış ölçütü: Kontrolün yapıldığı ve AI destekli üretimin nasıl ilerlediği görünür.
-
-12. AŞAMA 9 — CANVA SUNUMU VE TESLİM
---------------------------------------------------------------------------------
-Önerilen sunum akışı (slayt sayısı resmî şart değildir):
-  1. Kapak: WeDo / proje adı / Duran Gezer.
-  2–3. Marka stratejisi: problem, kitle, rakip özeti ve kimlik.
-  4. Tek sayfalık marka sesi rehberi ve 4 içerik teması.
-  5–6. 7 günlük takvim; okunabilir bölünmüş tablo.
-  7. Blog özeti ve tam yazıya erişim.
-  8–10. Üç gönderi: görsel + metin + kısa RTF üretim kanıtı.
-  11. Video ve TTS: oynatılabilir medya / açıkça etiketli erişim bağlantıları.
-  12. Kısa içerik kontrolü, üretim özeti ve kaynaklar.
-
-Yapılacaklar:
-  [ ] Canva erişimi varsa sunumu oluştur; mevcut WeDo kimliğini uygula.
-  [ ] Tam blogu, takvimi ve uzun gönderi metinlerini erişilebilir ekler olarak
-       bağla; yalnızca küçük ekran görüntülerine mahkûm etme.
-  [ ] Video/sesin önizlemede gerçekten oynadığını ve bağlantıların açıldığını doğrula.
-  [ ] Paylaşımı görüntüleme amaçlı ayarla; gereksiz düzenleme yetkisi verme.
-  [ ] Kullanıcı hesabı girişi/manuel adım gerekiyorsa yalnızca gereken adımı iste.
-  [ ] Canva erişilemiyorsa yerel içerik ve yerleştirme hazırlığını tamamla;
-       engeli açıkça belirt, Canva linki varmış gibi tamamlandı deme.
-  [ ] Son Canva URL'sini TESLIM_BILGILERI.txt içine kaydet.
-  [ ] Teslim formuna gönderim yapılmaz; ayrıca talep edilirse değerlendirilir.
-
-Çıkış ölçütü: Görüntüleme bağlantısı ve tüm bağlı içerikler erişilebilir.
-
-13. DEĞERLENDİRME ÖLÇÜTLERİ VE KARŞILIKLARI (YÖNERGE s.13)
---------------------------------------------------------------------------------
-Marka Tutarlılığı               20 → Palet, logo, ses rehberi ve ortak mesaj.
-Stratejik Netlik                15 → Hedef kitleyle gerekçelendirilmiş 7 günlük takvim.
-Teknik Uygulama / Prompt Kalitesi 20 → RTF örnekleri ve somut çıktı eşleşmesi.
-İçerik Kalitesi                 20 → Tam metinler, 3 görsel, video ve ses.
-Sorumlu Kullanım                15 → Kısa telif/etik/doğruluk kontrol kaydı.
-Süreç Şeffaflığı                10 → İçerik kanıtları içindeki kısa üretim bilgisi.
-TOPLAM                        100
-
-Bu eşleştirme puan garantisi değildir; değerlendirmeyi yapan kişi karar verir.
-
-14. SON TESLİM KONTROL LİSTESİ
---------------------------------------------------------------------------------
-  [ ] 3–5 rakip kaynaklarıyla incelendi.
-  [ ] 1–2 sayfalık marka stratejisi ve kimlik özeti tamamlandı.
-  [ ] Hedef kitle/persona ve Neden–Kime–Ne–Nasıl çerçevesi açık.
-  [ ] Tek sayfalık marka sesi rehberi ve 3–4 tema hazır.
-  [ ] Excel/Sheets biçiminde 7 günlük konu/kanal/format takvimi hazır.
-  [x] 1 tam SEO uyumlu blog yazısı hazır ve okunabiliyor.
-  [x] RTF ile üretilmiş toplam 3 sosyal medya metni hazır (2 IG + 1 LinkedIn).
-  [x] Marka paletine uygun 3 nihai görsel var; onaylanan Leonardo serisi teslim edildi.
-  [x] 15–20 saniyelik nihai tanıtım videosu hazır; 540 kare çözümleme başarılı.
-  [x] Ayrı TTS WAV/MP3 ses dosyaları hazır; süre ve ses seviyesi doğrulandı.
-  [ ] Temel marka sesi/telif/etik/halüsinasyon kontrolü belgeli.
-  [ ] Örnek üretim kanıtları var; ayrı kapsamlı isteğe bağlı rapor hazırlanmadı.
-  [ ] Canva sunumu, tam içerik ekleri ve medya bağlantıları doğrulandı.
-  [ ] Ücretli araçlar onaysız kullanılmadı; içerikler izinsiz yayımlanmadı.
-  [ ] Son Canva bağlantısı ve varsa kalan erişim adımları kayıtlı.
-
-15. İLERLEME VE İLK SONRAKİ ADIM
---------------------------------------------------------------------------------
-  [x] Resmî yönergenin ve teslim formu ekranlarının incelenmesi.
-  [x] WeDo'nun marka olarak seçilmesi.
-  [x] Hedef kitle, dil, kanallar ve araç/maliyet yaklaşımının belirlenmesi.
-  [x] Bu yol haritasının hazırlanması.
-  [x] Aşama 1: Güncel ürün bilgisi ve kullanılacak gerçek ekranların seçilmesi.
-      Alt çıktı: Çiftler ve arkadaşlar için ana sayfa/listeler temsili ekranları
-      v1 olarak hazırlandı; özgün kaynaklar korunuyor. Görseller uygulamadan
-      doğrudan alınmış değişmemiş ekran görüntüsü olarak sunulmayacak.
-  [x] Aşama 2: Kaynaklı rakip analizi ve marka stratejisi (PDF doğrulandı).
-  [x] Aşama 3: Marka sesi ve içerik temaları.
-  [x] Aşama 4: Yedi günlük Excel takvimi.
-  [x] Aşama 5: Blog ve sosyal medya metinleri.
-  [x] Aşama 6: Onaylanan Leonardo serisinin üç görseli ve teslim çıktıları.
-  [ ] Aşama 7: MP4 + TTS + SRT üretildi; son dinleme ve TTS yayın lisansı kontrolü açık.
-  [ ] Aşama 8: Temel kontrol ve kısa üretim kanıtları.
-  [ ] Aşama 9: Canva sunumu ve erişim doğrulaması.
-
-Aşama 5 çıktıları: 03_icerikler/WeDo_Blog.pdf ve WeDo_Blog.docx;
-WeDo_Sosyal_Medya_Metinleri.pdf ve .docx. Blog gövdesi 641 kelime;
-SEO hazırlığı ve 3 gönderinin ayrı RTF çerçeveleri eklendi. PDF sayfaları
-görsel olarak kontrol edildi. Word yerleşimi yerel Word uygulamasında
-kontrol edilmedi. İçerikler yayımlanmadı.
-
-Aşama 6 güncel teslimi: 04_gorseller/Leonardo_Seri_v2/Teslim/ altında
-G01_Link_Fikri_1080x1350.png, G02_Piknik_Afisi_1080x1350.png ve
-G03_Ortak_Plan_1080x1350.png. Kullanıcı bu Leonardo tasarım yönünü onayladı.
-Üç çıktıda özgün logo aynı konum ve boyutta yerleştirildi; 1080×1350 PNG
-çıktıları kontrol edildi. Kaynak Leonardo JPG'leri korunuyor. Sosyal metinler
-ve Excel takvimi yeni başlıklarla eşleştirildi. Önceki reddedilen seri teslim
-olarak kullanılmayacak. Aşağıdaki revizyon notları kronolojik geçmişi gösterir.
-
-İlk sonraki adım: Kullanıcının 18 saniyelik final videoyu ve TTS sesini
-dinleyerek değerlendirmesi; ardından Aşama 8 temel içerik/etik/lisans kontrolü.
-================================================================================
-
-TASARIM REVİZYONU — 10 Aralık 2026
-Önceki üç görsel kullanıcı tarafından beğenilmedi; nihai kabul edilmez.
-G01_WeDo_Kahve_Plani_v2_Onizleme.png yeni ilk tasarım adayıdır.
-Yalnızca ilk görsel yeniden hazırlandı. Diğer iki görsel için yeni yönün
-kullanıcı tarafından değerlendirilmesi beklenir. Video aşamasına geçilmedi.
-
-GÖRSEL REFERANS ARAŞTIRMASI — 10 Aralık 2026
-Kullanıcının talebiyle yeni görsel üretimi durdurulup farklı mobil uygulama
-örnekleri incelendi. 10 uygulamadan 14 görsel referans, türleri ve WeDo
-uyarlamalarıyla 04_gorseller/referans_arastirmasi/ altında HTML panosu ve TXT
-analizi olarak kaydedildi. Öncelikli yönler: Paired soru postları, Bumble
-ürün ayrıntısı, Partiful etkinlik afişi, Notion kavramsal illüstrasyon.
-Bu araştırma görsellerin kullanıcı kabulünü veya Aşama 6'nın tamamlandığını
-göstermez. Yerel HTML tarayıcı önizlemesi URL politikası nedeniyle yapılamadı;
-14 kaynak görsel ayrı ayrı tarayıcıda incelendi, HTML yapısı kontrol edildi.
-
-
-LEONARDO YENİ SERİ v2 — 10 Aralık 2026
-G01 soru ve illüstrasyon; G02 piknik afişi; G03 büyük plan kartı üretildi.
-Üç çıktı 04_gorseller/Leonardo_Seri_v2/ altında, üretim notuyla saklandı.
-Beş çağrıda 100 ücretsiz token kullanıldı; 30 kaldı. Ücretli işlem yok.
-Tam boy görsel kontrol yapıldı. Kaynak JPG'ler 1024×1320; nihai 1080×1350 PNG
-teslimi veya kullanıcı kabulü tamamlanmış sayılmıyor. Logo eşitleme ve son
-ölçülendirme, seçilen tasarım yönünden sonra yapılacak.
-
-
-ONAYLANAN SERİNİN SON TESLİMİ — 10 Aralık 2026
-Kullanıcı Leonardo serisinin yönünü onayladı. Üç PNG aynı özgün logoyla
-1080×1350 hazırlandı. Kaynak JPG'ler korunuyor. Sosyal metinlerin üç PDF
-sayfası yeniden kontrol edildi, Excel'de görseller Hazır işaretlendi.
-Aşama 6 tamamlandı. Sırada Aşama 7: video ve TTS var.
-
-
-VİDEO REFERANSLARI VE KURGU — 10 Aralık 2026
-Beş dış video kaynağı (Headspace, Bumble, Notion, Pinterest, Duolingo)
-oynatıcı ve seçili kareler üzerinden incelendi; mevcut WeDo v7 kurgu kontrol
-görseli ayrıca değerlendirildi. Kaynak sesleri veya videoları indirilmedi.
-05_video/WEDO_VIDEO_REFERANS_ANALIZI.txt ve WEDO_18_SN_VIDEO_KURGUSU.txt hazır.
-Akış: soru → ortak listeye kaydetme → tarihli plan → piknik → marka kapanışı.
-27 kelimelik ses taslağı hazır; gerçek TTS süresi henüz ölçülmedi.
-MP4/TTS üretilmedi. Aşama 7 tamamlanmadı; sıradaki iş üretim ve medya kontrolü.
-
-
-18 SANİYELİK FİNAL VİDEO — 10 Aralık 2026
-05_video/WeDo_V01_Final_18sn.mp4 üretildi. 1080×1920, 30 fps, 18,000 sn.
-Ayrı Türkçe WAV/MP3, SRT, kapak ve teslim paketi hazır. Ücret ödenmedi.
-Kling kaynak filigranı korunuyor; yeni kredi harcanmadı. Tam teknik
-çözümleme ve altı örnek kare kontrolü geçti. Ses işitilerek değerlendirilmedi;
-son kullanıcı dinlemesi ve TTS yayın lisansı kontrolü açık tutuldu.
-
-GERÇEK ÇEKİM YÖNÜ — 10 Aralık 2026
-Kullanıcı önceki görselleri, kurguyu ve sesi beğenmedi. Bu dosyalar nihai
-kabul edilmez. Yeni referans Headspace / Walking It Off: gerçek insanlar,
-telefon içinde uygulama ve doğal kullanım bağlamı.
-05_video/Gercek_Cekim_v2/ altında 18 sn yatay gerçek çekim denemesi ve
-4 sn ekran yerleştirme testi üretildi. Ücretsiz Pexels çekimleri ve Mixkit
-müziği; WeDo ekranları perspektife uyarlandı. Bu sürüm seslendirmesizdir.
-Ücret ödenmedi. Yeni stil ve kurgu için kullanıcı değerlendirmesi beklenir.
-Aşama 7 ve görsel üretim kabulü tamamlandı sayılmaz; Canva teslimi yapılmadı.
-
-İNSAN HİKÂYESİYLE YENİ KURGU — 10 Aralık 2026
-Kullanıcı v2 ekran perspektifini ve hikâye eksikliğini reddetti.
-05_video/Hikaye_v3/ altında ilk 8 saniyesi iki arkadaşın gerçek çekimi olan
-18 sn dikey deneme üretildi. Kısa soru repliği, fikir gösterme ve tepki;
-ardından düz ortak liste ve tarihli plan ekranı; aynı arkadaşlarla kapanış.
-Perspektifli telefon ekranı yerleştirmesi kullanılmadı. Stok oyuncu görüntüsü,
-sonradan eklenen genel sentetik ses ve temsili ekranlar kullanılıyor.
-Yeni MP4, ayrı WAV/MP3 ve 8 sn açılış örneği hazır. Ücret ödenmedi.
-Kullanıcı kabulü, işiterek ses değerlendirmesi ve TTS yayın lisansı kontrolü
-açıktır. Aşama 7 ve Canva teslimi tamamlandı sayılmaz.
+Reddedilen görsel denemeleri, eski Kling/stok/18 sn kurguları, eski TTS dosyaları,
+tekrarlı ZIP/video kopyaları ve geçici kare/inceleme dosyaları silindi.
+Onaylı ana video, güncel belgeler, beğenilen Leonardo serisi, yeni görsel taslakları,
+yararlı referans analizleri ve son üretimde kullanılan kaynaklar korundu.
+Diğer eğitim projelerine dokunulmadı. Ana videonun SHA-256 özeti değişmedi.
+Sıradaki adım: Canva sunumunun kullanıcı tarafından son okunması/dinlenmesi;
+eğitim teslim formuna gönderim. Canva sunumu hazır, bağlantı teslim kaydında.

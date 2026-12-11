@@ -1,0 +1,76 @@
+[
+  {
+    "start": 0.5,
+    "end": 3.3,
+    "lines": [
+      "Bir yer gördün,",
+      "birlikte gitmek istedin."
+    ],
+    "spoken": true
+  },
+  {
+    "start": 3.35,
+    "end": 5.7,
+    "lines": [
+      "O fikir mesajlarda kaybolmasın."
+    ],
+    "spoken": true
+  },
+  {
+    "start": 5.85,
+    "end": 7.35,
+    "lines": [
+      "Paylaş menüsünü aç."
+    ],
+    "spoken": true
+  },
+  {
+    "start": 8.3,
+    "end": 10.25,
+    "lines": [
+      "WeDo uygulamasını seç."
+    ],
+    "spoken": true
+  },
+  {
+    "start": 11.75,
+    "end": 14.43,
+    "lines": [
+      "Alanını, ardından listeni seç."
+    ],
+    "spoken": true
+  },
+  {
+    "start": 15.8,
+    "end": 17.42,
+    "lines": [
+      "Kaydet düğmesine dokun."
+    ],
+    "spoken": true
+  },
+  {
+    "start": 18.8,
+    "end": 21.22,
+    "lines": [
+      "Fikirleriniz artık aynı yerde."
+    ],
+    "spoken": true
+  },
+  {
+    "start": 23.0,
+    "end": 24.82,
+    "lines": [
+      "Gününü birlikte belirle."
+    ],
+    "spoken": true
+  },
+  {
+    "start": 26.55,
+    "end": 29.96,
+    "lines": [
+      "WeDo.",
+      "Birlikte kaydet, birlikte planla."
+    ],
+    "spoken": true
+  }
+]

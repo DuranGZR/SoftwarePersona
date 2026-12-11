@@ -1,0 +1,12 @@
+{
+  "file": "WeDo_V01_Seslendirmeli_Fon_Muziksiz_30sn.mp4",
+  "duration_seconds": 30,
+  "video_stream_identical_to_narrated_version": true,
+  "burned_subtitles_preserved": true,
+  "music": false,
+  "voiceover": true,
+  "full_decode": "PASS",
+  "audio_peak_dbfs": -1.35,
+  "speech_free_interval_silent": true,
+  "other_versions_unchanged": true
+}

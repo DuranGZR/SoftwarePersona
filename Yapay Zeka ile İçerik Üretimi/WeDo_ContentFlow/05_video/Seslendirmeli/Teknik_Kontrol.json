@@ -1,0 +1,23 @@
+{
+  "full_decode": "PASS",
+  "frames": 900,
+  "fps": 30,
+  "duration_seconds": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "audio_peak_dbfs": -1.44,
+  "voice_source": "user-approved Fatih V1",
+  "voice_original_speed": true,
+  "spoken_sections": 7,
+  "burned_subtitles": true,
+  "additional_srt": true,
+  "music_ducking": true,
+  "original_video_unchanged": true,
+  "approved_voice_unchanged": true,
+  "audio_listened_by_assistant": false,
+  "narrated_video_user_approval": "pending",
+  "new_payment": 0,
+  "sha256": "28692a1b208d3b482ebe81ce71e5bf433232268bb1308e1e8cc6cb0253336023"
+}

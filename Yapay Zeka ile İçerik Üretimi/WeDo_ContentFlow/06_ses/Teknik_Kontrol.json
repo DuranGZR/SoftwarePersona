@@ -1,0 +1,33 @@
+{
+  "status": "generated_pending_listening_and_selection",
+  "listened": false,
+  "added_to_main_video": false,
+  "main_video_sha256": "dfa8969b8933d2fff1b64e3cc99320172e276e9541f63e19cea2fad26a621cc2",
+  "new_payment": 0,
+  "checks": [
+    {
+      "voice": "tr-TR-EmelNeural",
+      "label": "Kadin",
+      "rate": "-3%",
+      "pitch": "-1Hz",
+      "duration_seconds": 18.46,
+      "peak_dbfs": -2.0,
+      "rms_dbfs": -19.37,
+      "full_decode": "PASS",
+      "wav_sample_rate": 48000,
+      "mp3_bitrate_kbps": 192
+    },
+    {
+      "voice": "tr-TR-AhmetNeural",
+      "label": "Erkek",
+      "rate": "-3%",
+      "pitch": "+0Hz",
+      "duration_seconds": 20.26,
+      "peak_dbfs": -2.29,
+      "rms_dbfs": -18.94,
+      "full_decode": "PASS",
+      "wav_sample_rate": 48000,
+      "mp3_bitrate_kbps": 192
+    }
+  ]
+}

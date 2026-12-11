@@ -1,102 +1,110 @@
-# Lens2K — İnteraktif WebGL2 En İyi 2.000 Film Galaksisi
+# Lens2K
 
-> **Software Persona · Web Geliştirme; Yapay Zeka Projesi**  
-> **Canlı Demo:** [lens2k.vercel.app](https://lens2k.vercel.app) · **GitHub:** [DuranGZR/SoftwarePersona](https://github.com/DuranGZR/SoftwarePersona)  
-> Kürasyonlu **En İyi 2.000 Film** seçkisini sıfır backend bağımlılığıyla **60 FPS** WebGL2 küresel balık gözü (`fisheye`) mercek evreninde keşfetmenizi sağlayan etkileşimli web uygulaması.
+**2.000 filmlik bir seçkiyi balık gözü mercek üzerinde keşfet.**
 
----
+React ve TypeScript arayüzünü özel bir WebGL2 çizim motoruyla birleştiren film keşif uygulaması. Film posterleri mercek üzerinde gezinirken arama, detay kartı ve izleme listesi aynı sahneyle birlikte çalışır.
 
-## Temel Özellikler
+[Canlı demo](https://lens2k.vercel.app) · [Ekran vitrini PDF](../Lens2K_Ekran_Goruntuleri_Vitrini.pdf) · [Eğitim modülü](../README.md) · [Portföye dön](../../README.md)
 
-- **Soru Ekranı Yok, Anında Açılış:** Cihaz/kalite seçimi sormadan doğrudan 2.000 seçkin film posterinden oluşan küresel mercek sahnesine geçer.
-- **Saf WebGL2 (`GLSL`) + Otomatik 2D Canvas Yedeği:** Özel `lens.frag.glsl` shader'ı sayesinde tek çizim çağrısında (`1 Draw Call`) küresel mercek bükülmesi, yuvarlatılmış squircle köşeler ve odaktaki film için yüksek çözünürlüklü `w500` doku yükseltmesi sunar; WebGL2 olmayan cihazlarda otomatik `Canvas2DFallback`'e geçer.
-- **Gerçek "En İyi 2.000 Film" Kürasyonu (`pipeline/curate_top_2000.py`):** TMDB Discover üzerinden `include_adult=false`, minimum oy eşiği (`vote_count.gte=1500`) ve **IMDb Bayesian Ağırlıklı Puan** sıralaması uygulanarak kalitesiz kayıtlar elenir; başyapıtlar haritanın tam merkezine spiral düzende yerleştirilir.
-- **Çift Dil Desteği (`TR / EN`):** Sağ üstteki dil anahtarı ile tüm film başlıkları, sloganlar, tür etiketleri, özetler ve arayüz metinleri anında Türkçe ve İngilizce arasında geçiş yapar.
-- **Seçki İçi Anlık Arama (`Ctrl/Cmd + K`) & İzleme Listesi:** Yalnızca kürasyonlu 2.000 film arasında başlık, yıl ve tür filtrelemesi yapar; tıklanan filmin kamerasını uçurur. İzleme listesi, favoriler, tema (`Dark / Bright`) ve dil tercihi `LocalStorage` üzerinde saklanır.
+![Lens2K balık gözü mercek ve poster arayüzü](docs/screenshots/01_desktop_hover.png)
 
----
+## Kullanıcı deneyimi
 
-## Proje Mimarisi ve Klasör Dizilimi
+- **Doğrudan keşif:** Cihaz veya kalite seçimi istemeden film sahnesi açılır.
+- **Mercekle gezinme:** WebGL2 çizimi, poster yerleşimi ve hit-test matematiği aynı koordinat modelini kullanır.
+- **Film detayları:** Seçilen filmin puanı, türleri ve özeti; odakta daha yüksek çözünürlüklü poster.
+- **Seçki içinde arama:** `Ctrl/Cmd + K` ile başlık, yıl ve tür üzerinden arama.
+- **Kişisel liste:** Favoriler, izleme listesi, tema ve dil tercihi `localStorage` üzerinde saklanır.
+- **Türkçe ve İngilizce:** Arayüz ve film meta verilerinde çift dil.
+- **Yedek çizim yolu:** WebGL2 kullanılamadığında Canvas 2D.
+
+## Ekranlar
+
+| Film detay kartı | İngilizce arama |
+| --- | --- |
+| ![Film detay kartı](docs/screenshots/02_desktop_detail.png) | ![İngilizce arama paleti](docs/screenshots/03_desktop_en_search.png) |
+
+<details>
+<summary><strong>Mobil görünüm</strong></summary>
+
+<img src="docs/screenshots/04_mobile_detail.png" width="340" alt="Lens2K mobil film detay görünümü" />
+
+</details>
+
+## Mimari
 
 ```text
-Lens2K/
-├── .env.example                 # Yalnızca çevrimdışı kürasyon için TMDB anahtar şablonu
-├── index.html                   # DM Sans & JetBrains Mono tipografi kurulumu
-├── package.json
-├── pipeline/                    # [ÇEVRİMDIŞI] Python TMDB kürasyon & WebP atlas üreticisi
-│   ├── curate_top_2000.py
-│   ├── curate_overrides.json
-│   └── test_curate.py
-├── public/
-│   ├── data/movies_2000.json    # Kürasyonlu 2.000 film (TR/EN)
-│   └── atlases/atlas_0..2.webp  # 3 × 2048×2048px WebP poster atlası
-└── src/
-    ├── engine/                  # Saf WebGL2 & matematik çekirdeği (React'ten izole)
-    │   ├── shaders/             # lens.vert.glsl & lens.frag.glsl
-    │   ├── gridMath.ts          # 50×40 spiral yerleşim & ters fisheye hit-test
-    │   ├── gridMath.test.ts     # Vitest birim testleri
-    │   ├── WebGL2LensRenderer.ts
-    │   └── Canvas2DFallback.ts
-    ├── hooks/                   # useMovieCatalog, useLocalStorage, useKeyboardNav
-    ├── i18n/                    # uiText.ts (TR / EN arayüz sözlüğü)
-    └── components/              # MovieCanvas, CenterFocusHud, MovieDetailCard, SearchPalette vb.
+TMDB → Python kürasyonu → çift dilli JSON + WebP atlasları
+                                      ↓
+                            Statik React uygulaması
+                                      ↓
+                   WebGL2 motoru / Canvas 2D yedeği
 ```
 
----
+Tarayıcıdaki katalog için bir uygulama backend’i gerekmez. Veri hazırlığı yerelde çalışan Python pipeline’ında yapılır; API anahtarı bu aşamada kullanılır. Detayda yüksek çözünürlüklü poster gibi harici görsel istekleri yapılabilir.
 
-## Ekran Görüntüleri
+| Katman | Teknoloji / dosya |
+| --- | --- |
+| Arayüz | React 19, TypeScript, Tailwind CSS v4, Lucide |
+| Derleme | Vite 7 |
+| Grafik motoru | `WebGL2LensRenderer.ts`, GLSL ES 3.00 shader’ları |
+| Koordinat matematiği | `gridMath.ts`, 50×40 spiral yerleşim ve ters hit-test |
+| Yedek motor | `Canvas2DFallback.ts` |
+| Katalog | `public/data/movies_2000.json`, `genres.json` |
+| Posterler | Üç WebP atlası ve odak posterleri |
+| Yerel tercihler | `localStorage` |
+| Testler | Vitest ve Python `unittest` |
 
-| İmleç Merceği Gezinme (`1440×900`) | Tek Tık Detay Kartı & `w500` Odak |
-| :---: | :---: |
-| ![Lens2K Gezinme](docs/screenshots/01_desktop_hover.png) | ![Lens2K Detay Kartı](docs/screenshots/02_desktop_detail.png) |
+## Yerel kurulum
 
----
+Güncel Vite 7 ile uyumlu bir Node.js sürümü ve npm gerekir. Bu klasörde:
 
-## Kurulum ve Çalıştırma
-
-### 1. Ön Yüz Bağımlılıkları ve Geliştirme Sunucusu
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-### 2. Gerçek 2.000 TMDB Filmini ve WebP Atlaslarını Oluşturma (İsteğe Bağlı / Tek Seferlik)
+Hazır katalog ve atlaslar depoda bulunur. Uygulamayı mevcut veriyle başlatmak için TMDB anahtarı gerekmez.
+
+### Kontroller ve derleme
+
 ```bash
-cp .env.example .env
-# `.env` dosyasına kendi TMDB Read Access Token (v4) değerinizi ekleyin
-pip install -r pipeline/requirements.txt
+npm run typecheck
+npm test
+python -m unittest -v pipeline/test_curate.py
+npm run build
+npm run preview
+```
+
+### Kataloğu yeniden üretme
+
+Bu adım mevcut katalog dosyalarını yeniden üretir ve TMDB erişimi gerektirir. `.env.example` dosyasını `.env` olarak kopyalayıp kendi `TMDB_READ_ACCESS_TOKEN` değerinizi ekleyin; ardından:
+
+```bash
+python -m pip install -r pipeline/requirements.txt
 npm run curate
 ```
-*(API anahtarı yalnızca yerel veri hazırlığında kullanılır; canlı derleme çıktılarına `dist/` içine asla girmez.)*
 
-### 3. Kalite Kontrolleri ve Yayın Derlemesi
-```bash
-npm run typecheck   # TypeScript strict kontrolü
-npm test            # Vitest birim testleri
-python -m unittest -v pipeline/test_curate.py
-npm run build       # dist/ statik üretim derlemesi (Vercel / Netlify / GitHub Pages uyumlu)
+Pipeline; TMDB aday havuzunu toplar, oy sayısı filtreleri ve Bayesian ağırlıklı puan kullanır, çift dilli detayları hazırlar ve poster atlaslarını üretir. “En iyi 2.000” ifadesi bu kürasyon yöntemini tanımlar; resmî IMDb sıralaması anlamına gelmez.
+
+## Klasör yapısı
+
+```text
+Lens2K/
+├── pipeline/             # Veri kürasyonu, atlas üretimi ve Python testleri
+├── public/data/          # Hazır film ve tür kataloğu
+├── public/atlases/       # WebP poster atlasları
+├── src/components/      # Sahne, detay, arama ve liste arayüzleri
+├── src/engine/          # WebGL2, shader’lar, Canvas yedeği ve matematik
+├── src/hooks/           # Katalog, klavye ve yerel tercih yönetimi
+├── src/i18n/            # TR / EN arayüz metinleri
+└── docs/screenshots/    # Uygulama ekran görüntüleri
 ```
 
----
+## Geliştirme notları
 
-## Kullanılan Teknolojiler
+Performans cihaz, çözünürlük ve tarayıcıya bağlıdır; sabit bir FPS garantisi verilmez. Tercihler tarayıcıya yereldir; hesaplar arasında eşitleme bulunmaz. Yapay zekâ desteği mimari planlama, shader/koordinat matematiği, bileşen geliştirme ve doğrulama çalışmalarında kullanılmıştır.
 
-- **Ön Yüz:** React 19, TypeScript (`strict`), Vite 7, Tailwind CSS v4, Lucide Icons
-- **Grafik Motoru:** Saf WebGL2 + GLSL ES 3.00 (`1 Draw Call` fisheye + SDF squircle) ve `CanvasRenderingContext2D` fallback
-- **Veri & Varlık Boru Hattı:** Python 3, Pillow (`2048×2048` WebP atlas), TMDB v3 REST API
-- **Test & Kalite:** Vitest + `jsdom`, Python `unittest`
+## Veri atfı
 
----
-
-## Yapay Zekâ Kullanım Kaydı (Yönerge Gereği)
-
-Geliştirme sürecinde **Antigravity / AI Mühendislik Asistanı** aşağıdaki aşamalarda doğrudan kullanılmıştır:
-1. **Mimari Planlama:** Sıfır backend'li statik WebP atlas + WebGL2 + `LocalStorage` mimarisinin ve klasör sınırlarının (`pipeline/` vs `src/engine/` vs `src/components/`) tasarlanması.
-2. **Shader ve Matematik Üretimi:** `lens.frag.glsl` içindeki tekdüze (monotonik) radial balık gözü mercek formülü ile TypeScript tarafındaki `screenToGrid` ters hit-test matematiğinin birebir eşlenik kurulması.
-3. **Bileşen & Çift Dil (TR/EN) Kodlaması:** `CenterFocusHud`, `MovieDetailCard`, `SearchPalette` ve `WatchlistDrawer` bileşenlerinin erişilebilir ve duyarlı (`responsive`) olarak kodlanması.
-4. **Doğrulama ve Hata Ayıklama:** TypeScript `noUncheckedIndexedAccess` katı tip hatalarının giderilmesi, Vitest/Python birim testlerinin yazılması ve canlı tarayıcıda WebGL2/etkileşim testlerinin koşturulması.
-
----
-
-## Veri Atfı
-Bu uygulama TMDB API verilerini ve görsellerini ticari olmayan portföy/eğitim amacıyla kullanır; TMDB tarafından onaylanmamış veya sertifikalandırılmamıştır.
+Film bilgileri ve posterler TMDB kaynaklıdır. Bu uygulama TMDB API’sini eğitim/portföy amacıyla kullanır; TMDB tarafından onaylanmış veya sertifikalandırılmış değildir. İlgili veri ve görsellerin hakları kendi sahiplerine aittir.

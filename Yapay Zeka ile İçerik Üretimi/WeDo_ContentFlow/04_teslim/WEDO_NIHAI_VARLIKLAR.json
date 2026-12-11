@@ -1,0 +1,108 @@
+{
+  "video_id": "V01",
+  "status": "user_approved_final",
+  "approval_date": "2026-12-10",
+  "file": "05_video\\WeDo_V01_Onayli_Final_30sn.mp4",
+  "sha256": "dfa8969b8933d2fff1b64e3cc99320172e276e9541f63e19cea2fad26a621cc2",
+  "duration_seconds": 30,
+  "voiceover": false,
+  "music": true,
+  "course_short_version": "not_planned_by_user_decision",
+  "tts_separate_asset": {
+    "status": "user_approved_final",
+    "approval_date": "2026-12-11",
+    "file": "06_ses/WeDo_S01_Onayli_Final_Fatih.mp3",
+    "voice": "Fatih Yıldırım - Deep, Clear and Rich",
+    "selected_generation": 1,
+    "model": "Eleven v4",
+    "duration_seconds": 15.07,
+    "sha256": "aec468f8a46efbef143bd74e487166521d281f056acc4a8c10b41747ed4b2ed8",
+    "new_payment": 0
+  },
+  "social_publication": false,
+  "usage_scope": "user-approved final WeDo promotional video",
+  "terms_source": "https://pixverse.ai/en/terms-of-service",
+  "terms_checked": "2026-12-10",
+  "source_note": "WEDO_TEMEL_KONTROL_VE_SONRAKI_ADIMLAR.txt",
+  "video_scope_decision": "2026-12-11: original approved 30-second video plus a separate narrated/subtitled 30-second version; no short cut",
+  "visuals": {
+    "directory": "04_gorseller/Leonardo_Seri_v2/Teslim",
+    "status": "user_approved_final",
+    "approval_date": "2026-12-11",
+    "count": 3,
+    "selection": [
+      "A1",
+      "A2",
+      "A3"
+    ]
+  },
+  "narrated_video": {
+    "status": "ready_for_user_review",
+    "file": "05_video/Seslendirmeli/WeDo_V01_Seslendirmeli_Altyazili_30sn.mp4",
+    "duration_seconds": 30,
+    "voiceover": true,
+    "burned_subtitles": true,
+    "sha256": "28692a1b208d3b482ebe81ce71e5bf433232268bb1308e1e8cc6cb0253336023",
+    "original_video_preserved": true
+  },
+  "narrated_video_no_music": {
+    "file": "05_video/Seslendirmeli/WeDo_V01_Seslendirmeli_Fon_Muziksiz_30sn.mp4",
+    "duration_seconds": 30,
+    "music": false,
+    "voiceover": true,
+    "burned_subtitles": true,
+    "status": "ready_for_user_review"
+  },
+  "canva_presentation": {
+    "status": "prepared",
+    "prepared_date": "2026-12-11",
+    "title": "WeDo — Birlikte Kaydet, Birlikte Planla",
+    "slides": 25,
+    "share_url": "https://canva.link/nksa3as26a9u3f8",
+    "edit_url": "https://www.canva.com/design/DAHdZLHORPQ/OHu0Jn4Qts-HM1egS9j8Bg/edit",
+    "link_permission": "anyone_with_link_view_only",
+    "pptx_source": "07_sunum/WeDo_Proje_Sunumu_Canva.pptx",
+    "media_pages": {
+      "14": "Ana video, fon muzikli, 30 sn",
+      "15": "Revize v2: tam anlatim, muzikli ve altyazili, 30 sn",
+      "16": "Revize v2: tam anlatim, muziksiz ve altyazili, 30 sn",
+      "17": "Onayli Fatih V1 ayri ses, 15.07 sn"
+    },
+    "checks": [
+      "25 local slide renders inspected",
+      "Canva import and saved layout verified",
+      "Four media objects inserted",
+      "Video playback observed; audio not listened by assistant",
+      "Final link permission verified in Canva"
+    ],
+    "new_payment": 0,
+    "media_revision_date": "2026-12-11",
+    "revision_checks": {
+      "saved_and_reopened": true,
+      "slides_15_16_video_playback": true,
+      "both_duration_seconds": 30,
+      "area_and_list_caption_visible": true,
+      "slides_total": 25,
+      "other_media_preserved": true
+    }
+  },
+  "narration_revision_v2": {
+    "status": "user_approved_final",
+    "date": "2026-12-11",
+    "voice": "Fatih Yıldırım - Deep, Clear and Rich",
+    "voice_source": "06_ses/ElevenLabs/WeDo_S02_Fatih_Tam_Anlatim_v2.mp3",
+    "spoken_cues": 9,
+    "area_and_list_selection_spoken": true,
+    "music_video": "05_video/Seslendirmeli/Revize_v2/WeDo_V02_Tam_Anlatim_Fon_Muzikli_30sn.mp4",
+    "no_music_video": "05_video/Seslendirmeli/Revize_v2/WeDo_V02_Tam_Anlatim_Fon_Muziksiz_30sn.mp4",
+    "subtitles": "05_video/Seslendirmeli/Revize_v2/WeDo_Seslendirmeli_Altyazi.srt",
+    "previous_exports_preserved": true,
+    "canva_updated": true,
+    "new_payment": 0,
+    "canva_slides": [
+      15,
+      16
+    ],
+    "approval_date": "2026-12-11"
+  }
+}

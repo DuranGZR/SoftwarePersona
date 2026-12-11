@@ -1,0 +1,37 @@
+1
+00:00:00,500 --> 00:00:03,300
+Bir yer gördün,
+birlikte gitmek istedin.
+
+2
+00:00:03,350 --> 00:00:05,700
+O fikir mesajlarda kaybolmasın.
+
+3
+00:00:05,850 --> 00:00:07,350
+Paylaş menüsünü aç.
+
+4
+00:00:08,300 --> 00:00:10,250
+WeDo uygulamasını seç.
+
+5
+00:00:11,750 --> 00:00:14,430
+Alanını, ardından listeni seç.
+
+6
+00:00:15,800 --> 00:00:17,420
+Kaydet düğmesine dokun.
+
+7
+00:00:18,800 --> 00:00:21,220
+Fikirleriniz artık aynı yerde.
+
+8
+00:00:23,000 --> 00:00:24,820
+Gününü birlikte belirle.
+
+9
+00:00:26,550 --> 00:00:29,960
+WeDo.
+Birlikte kaydet, birlikte planla.

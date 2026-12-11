@@ -1,0 +1,20 @@
+WEDO — ELEVENLABS TTS DENEMESİ
+11 Aralık 2026
+
+Bir yer gördün, birlikte gitmek istedin.
+O fikir mesajlarda kaybolmasın.
+Paylaş menüsünden WeDo’yu seç, ortak listene kaydet.
+Sonra gününü birlikte belirle.
+WeDo. Birlikte kaydet, birlikte planla.
+
+Ses: Fatih Yıldırım — Deep, Clear and Rich. Model: Eleven v4.
+Türkçe dil seçimi, Stability 50%, Similarity 75%, Clone strength 0%.
+Tek üretim isteği iki alternatif verdi. İkisi de arayüzden indirildi.
+İndirilen MP3 dosyaları değiştirilmedi; tam çözümleme/süre/tepe ölçümü geçti.
+Yazılı marka adı WeDo sentez girdisinde aynen korundu. Telaffuz/doğallık kullanıcı dinlemesi bekler.
+Doga — Upbeat and Rich: seçimde Premium voice / Upgrade to use it ekranı çıktı.
+Ücretli işlem yapılmadı. Doga ile WeDo metni üretilemedi.
+Free plan ve 10.000 kredi arayüzde görüldü; üretim sonrası da aynı bakiye gösterildi.
+Kaynak: https://elevenlabs.io/app/speech-synthesis/text-to-speech
+Ana videoya ses eklenmedi; ana videonun SHA-256 özeti değişmedi.
+Görev sekmeleri kapatıldı; in-app browser sekme listesi boş doğrulandı.

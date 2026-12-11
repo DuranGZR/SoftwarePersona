@@ -78,3 +78,8 @@ Kullanıcının tasarım değerlendirmesi bekleniyor. Aşama 6 tamamlandı sayı
 Son teslimde seçilen görsellerin ortak logo kullanımı, kesin çıktı ölçüsü,
 gönderi başlıkları ve yayın açıklamaları birlikte tamamlanacak.
 Hiçbiri yayımlanmadı. Tarayıcı sekmesi kapatıldı ve açık sekme kalmadığı doğrulandı.
+
+GÜNCEL SEÇİM — 11 Aralık 2026
+Kullanıcı A serisini (G01/G02/G03) nihai olarak seçti. Yukarıdaki bekleyen
+tasarım değerlendirmesi tamamlandı; eşitlenmiş logo içeren son PNG dosyaları
+Teslim/ klasöründedir. B serisi nihai teslimde kullanılmayacak.

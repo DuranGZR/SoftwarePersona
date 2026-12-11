@@ -1,0 +1,123 @@
+WEDO / ÖZGÜN AI REKLAMI — V4 ÜRETİM BRİFİ
+10 Aralık 2026
+
+KULLANICININ İSTEDİĞİ HİKÂYE
+Tek kişi Instagram veya TikTok'ta gezinir, bir videoda durur, videoyu
+WeDo ile bir listeye kaydeder. Stok insan görüntüsü kullanılmayacak.
+V3 iki arkadaşlı kurgu bu isteği karşılamaz; yeni üretime kaynak yapılmaz.
+
+REFERANS
+https://www.youtube.com/watch?v=oHyxQjg9KJ8
+Headspace / Walking It Off: doğal oyunculuk, gündelik ortam, davranışla
+açılış, uygulamanın hikâyedeki ihtiyacı çözmesi ve kısa marka kapanışı.
+Bu URL Kling'e yüklenmedi. URL yapıştırmanın referans video yüklemekle aynı
+şey olduğu varsayılmayacak. Referansın oyuncusu, sahnesi ve markası kopyalanmaz.
+
+18 SANİYELİK KURGU
+00:00–00:03.5
+Evinde tek başına oturan yetişkin bir kadın, telefonunda iki kısa kaydırma
+yapar. Üç çeyrek profil; omuz üstünden telefona yaklaşmaya uygun kompozisyon.
+Doğal gün ışığı, krem koltuk, gündelik kıyafet, abartısız yüz ifadesi.
+İlk saniyede başlık veya reklam grafiği yok.
+
+00:03.5–00:06
+Omuz üstü yakın plan. Kendi üreteceğimiz sahil pikniği videosunda durur.
+Küçük bir gülümseme. Tek başına olduğu için yapay konuşma eklenmez.
+Gerçek sosyal uygulama arayüzündeki paylaş düğmesine dokunur.
+
+00:06–00:09
+Telefon ekranından tam ekran ürün çekimine hareket uyumlu geçiş.
+Gerçek iOS paylaşım menüsü açılır; WeDo seçilir. Kişisel kişiler gizlenir.
+
+00:09–00:14
+WeDo paylaşım uzantısının gerçek akışı: uygun alan/liste seçimi ve kaydetme.
+Arayüzde gerçekten bulunan etiketler kullanılacak; yeni düğme uydurulmaz.
+Kaydın hedef listede görünmesiyle eylemin sonucu gösterilir.
+Sadece listeye kaydetme anlatılır; tarih belirleme yan hikâyesi eklenmez.
+
+00:14–00:18
+Kısa doğal yüz tepkisi veya son liste ekranında sonuç; temiz marka kapanışı.
+Başlık önerisi: “Gördün. Beğendin. Birlikte yapacaklarınıza ekledin.”
+Sabit marka sloganı: “Birlikte kaydet, birlikte planla.”
+Başlık ve slogan üst üste yığılmayacak; okunabilir tek kapanış seçilecek.
+
+ÜRETİM YÖNTEMİ
+1. Özgün karakter, oda, kıyafet, telefon ve ışık için bir başlangıç karesi üret.
+2. Aynı karakterin omuz üstü ikinci açısını aynı referanstan üret.
+3. Kling'de insan hareketini 4–5 saniyelik ayrı çekimler halinde üret.
+4. İncelenen modelin desteklediği start frame / element reference yöntemini
+   kullan; karakter ve oda tutarlılığını kontrol et.
+5. Telefon yakın planının ilk karesini gerçek ekranla hazırla. Bu kareyi
+   Kling'e referans olarak vererek hareket testi yapılabilir. Çıktıda UI
+   yazıları, ikonlar ve kenarlar değişirse o bölümü nihaiye alma.
+6. Ürün ekranlarının doğruluğunu gerçek ekran kaydıyla koru. Sahne ve ürün
+   çekimi arasında aynı hareketi sürdüren temiz kesme kullan. Perspektifli
+   ekran yerleştirmesi ancak tüm karelerde kusursuz izlenebiliyorsa kullanılacak.
+7. Sahil pikniği videosunu özgün üret; hazır başka sosyal içerik kullanma.
+8. Son aşamada hafif ortam sesi, parmak dokunuşları ve ölçülü müzik; ilk
+   deneme diyalogsuz. Ses yalnızca kaynağı ve yayın hakkı biliniyorsa kullanılır.
+
+GERÇEK ÜRÜN KAYNAĞI
+C:/Users/duran/Desktop/WeDo/output/tiktok-kullanim/WeDo-TikTok-Edit-v7-Son-Kurgu.mp4
+Bu dosya daha önce düzenlenmiş paylaşım akışı örneğidir. Yeni özgün piknik
+videosunun kaydıyla aynı içerik değildir; doğrudan birleştirip kesintisiz
+aynı eylem gibi sunulmaz. Ham kayıt ve güncel paylaşım uzantısı akışı üretim
+öncesinde incelenecek. Piknik için aynı içerik/listeyle temiz demo kaydı gerekir.
+
+KLING PROMPT / SHOT A — SCROLL AND DISCOVERY
+Photorealistic live-action smartphone commercial, vertical 9:16. One adult
+woman in her late twenties sits alone on a cream sofa in a lived-in Istanbul
+apartment in soft afternoon window light. Natural skin pores, fine flyaway
+hair, casual cotton clothing, believable proportions. Medium three-quarter
+profile shot. She makes two relaxed upward thumb swipes on a rigid smartphone,
+then stops scrolling and gives a small spontaneous smile after noticing a
+weekend idea. Restrained observational acting; she never looks at the camera.
+Gentle controlled camera push toward her shoulder. Keep the phone, hands,
+room, clothing and lighting consistent throughout. Five-second continuous
+take, no dialogue, no montage, no titles, no floating UI. The exact social
+feed will be supplied as a separate screen plate, not invented by the model.
+
+KLING PROMPT / SHOT B — SCREEN APPROACH
+Use the approved character and room reference images. Same adult woman,
+same clothing, same smartphone and same afternoon light. Over-the-shoulder
+close-up from her right side, with her shoulder soft in the foreground and
+the entire phone screen visible. Phone held almost front-on to camera, rigid
+rectangular screen, minimal perspective, stable wrist. She pauses briefly
+on a seaside picnic video, then makes one precise tap at the share icon
+position supplied in the reference screen plate. Her finger leaves the
+screen immediately after the tap. Subtle natural movement only. Preserve
+hand anatomy and five fingers; keep all four screen corners visible. No
+interface transitions generated by AI, no new text, no bending glass, no
+screen swimming, no camera orbit, no dramatic rack focus. Five seconds.
+
+KLING PROMPT / OPTIONAL SHOT C — QUIET RESOLUTION
+Use the approved character and room references. Same woman on the same sofa,
+same clothes and daylight. After saving a weekend idea she lowers the phone
+slightly, gives a brief contented smile and relaxes back naturally. No speech,
+no direct camera eye contact, no exaggerated celebration. Realistic small
+movements, restrained cinematic commercial, locked medium framing, three
+seconds. Leave clean negative space for a brand lockup added in editing.
+
+KABUL ÖLÇÜTLERİ
+- Tek kişi, tek mekân, tek kıyafet; yüz değişmesi yok.
+- Kaydırma, durma, paylaşma, liste seçme ve sonuç açıkça okunuyor.
+- Telefondaki fikir ile WeDo'ya kaydedilen içerik aynı.
+- WeDo yazıları, logo, ikonlar ve yerleşim gerçek kaynağa uyuyor.
+- Yamulan telefon, kayan ekran, fazladan parmak, titreyen yazı kabul edilmez.
+- Stok insan videosu veya önceki v3 çekimi kullanılmaz.
+- Son video “AI üretimi insan sahnesi + gerçek ürün akışı” olarak kaydedilir.
+
+ÜCRETSİZ ÜRETİM DURUMU
+10 Aralık Kling hesap kontrolü: 16 kredi.
+Arayüzde görülen Kling 2.5 Turbo / 5 saniye: 25 kredi.
+Arayüzde görülen Kling 4.0 Flash / 720p / 5 saniye: 30 kredi.
+Bunlar kontrol edilen iki ayardır; tüm planların en düşük fiyatı iddiası değildir.
+Yeni video üretimi başlatılmadı. Ödeme, kredi satın alma veya abonelik yapılmadı.
+Yeni referans görseli henüz üretilmedi, WeDo ekranları henüz yüklenmedi.
+Bu dosya uygulanabilir çekim/prompt planıdır; üretilmiş veya onaylanmış video değildir.
+
+TEKNİK BAŞVURU
+https://kling.ai/quickstart/klingai-video-3-model-user-guide
+Resmî kılavuz image-to-video, start/end frame, element reference ve
+multi-shot seçeneklerini açıklıyor. Erişim model ve hesap düzeyine bağlıdır.
+Bu özellikler kusursuz ekran doğruluğu garantisi olarak değerlendirilmez.

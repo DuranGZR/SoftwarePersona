@@ -1,0 +1,12 @@
+WEDO — VİDEOYLA UYUMLU ÜÇ SOSYAL GÖRSEL / V3
+10 Aralık 2026. Kullanıcı tasarım değerlendirmesi bekleniyor.
+Üç ayrı özgün fotoğraf sahnesi yerleşik imagegen aracıyla üretildi.
+Kişiler kurgusaldır; gerçek kullanıcı veya gerçek etkinlik gösterilmez.
+Fotoğraflar 4:5 oranında üretildi ve oran korunarak 1080×1350 ölçeklendi.
+Logo, Türkçe başlık, CTA ve açıklama kodla ayrı katmanda yerleştirildi.
+G03'teki ürün ekranı değiştirilmemiş gerçek demo ekranıdır; cihaz çerçevesi çizimdir.
+G01: telefonda fikir keşfetme. G02: temsili piknik. G03: birlikte planlama.
+Palet: #F6F4F0, #9E7F60; koyu metin. Ana mesaj video ile aynıdır.
+Ödeme veya üçüncü taraf ücretli API kullanılmadı. Yayın yapılmadı.
+Eski Leonardo serisi kaynak arşivi olarak korunur; nihai kabul sayılmaz.
+Bu seri, videonun onaylandığı gerekçesiyle kendiliğinden onaylı sayılmaz.

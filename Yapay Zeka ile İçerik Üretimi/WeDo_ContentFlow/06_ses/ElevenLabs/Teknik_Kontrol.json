@@ -1,0 +1,28 @@
+{
+  "status": "pending_user_listening",
+  "listened": false,
+  "provider": "ElevenLabs",
+  "model": "Eleven v4",
+  "language": "Turkish",
+  "stability": 0.5,
+  "similarity": 0.75,
+  "clone_strength": 0,
+  "free_balance_displayed": 10000,
+  "new_payment": 0,
+  "checks": [
+    {
+      "file": "WeDo_S01_Fatih_V1.mp3",
+      "duration_seconds": 15.07,
+      "peak_dbfs": -0.3,
+      "full_decode": "PASS",
+      "sha256": "aec468f8a46efbef143bd74e487166521d281f056acc4a8c10b41747ed4b2ed8"
+    },
+    {
+      "file": "WeDo_S01_Fatih_V2.mp3",
+      "duration_seconds": 14.99,
+      "peak_dbfs": -0.44,
+      "full_decode": "PASS",
+      "sha256": "1c979be706042c1acd2895ea7070b6ce1db85f87820c384738edf26c47409183"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "duration_seconds": 30,
+  "fps": 30,
+  "frames": 900,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "full_decode": "PASS",
+  "audio_peak_dbfs": -3.78,
+  "voiceover": false,
+  "human_source_speed": 0.6,
+  "human_duration_seconds": 5.5,
+  "product_flow": "real iOS and WeDo recording, followed by real demo screenshots",
+  "AI_phone_save_scene_used": false,
+  "phone_frame": "front-facing code-rendered iPhone-style frame",
+  "privacy": "contact band blurred in the social share menu",
+  "music_listened": false,
+  "payment": 0,
+  "user_approval": "approved 2026-12-10"
+}

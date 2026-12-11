@@ -25,4 +25,5 @@ Görseldeki piknik ve kart verilerinin temsili olduğu paylaşım metnine eklend
 Tüm üretim kaynakları üst klasördeki URETIM_VE_KULLANIM_NOTU.txt içindedir.
 
 Fiziksel cihaz testi veya yayımlama yapılmadı. Aşama 6 tamamlandı.
-Sonraki aşama: 15–20 saniyelik video ve Türkçe TTS seslendirme.
+11 Aralık 2026: A1/A2/A3 kullanıcı tarafından tekrar nihai seçildi.
+Ana video onaylı 30 saniyelik dosyadır. Sıradaki: ayrı TTS ve Canva.
