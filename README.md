@@ -4,7 +4,7 @@
 
 **Veri analizi, belge yapay zekâsı, etkileşimli web ve içerik üretimi**
 
-Dört proje; kaynak kodları, deney sonuçları, raporlar ve sunumlarla birlikte.
+Bu depo, **Software Persona Yapay Zekâ Mesleki Gelişim Programı** kapsamında hazırlanan dört projeyi; kaynak kodları, deney sonuçları, raporları ve sunumlarıyla bir araya getirir.
 
 [Duran Gezer](https://durangezer.com) · [Lens2K canlı demo](https://lens2k.vercel.app) · [WeDo Canva sunumu](https://canva.link/nksa3as26a9u3f8)
 
